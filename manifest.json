@@ -1,0 +1,3336 @@
+{
+  "version": "2026-02-17",
+  "songs": [
+    {
+      "id": "m40",
+      "title": "一帯ゆるき",
+      "yearLabel": "明治四十年寮歌",
+      "credits": [
+        "田中義麿君 作歌",
+        "高松正信君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.034Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/m40.mp3",
+        "pianoMp3Url": "audio/piano/m40.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/m40.html"
+      },
+      "score": {
+        "pdfUrl": "score/m40.pdf"
+      },
+      "order": 1
+    },
+    {
+      "id": "m41",
+      "title": "太虚の齢",
+      "yearLabel": "明治四十一年寮歌",
+      "credits": [
+        "田中義麿君 作歌",
+        "早川直瀬君・前川徳次郎君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.035Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/m41.mp3",
+        "pianoMp3Url": "audio/piano/m41.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/m41.html"
+      },
+      "score": {
+        "pdfUrl": "score/m41.pdf"
+      },
+      "order": 2
+    },
+    {
+      "id": "m42",
+      "title": "希望の光",
+      "yearLabel": "明治四十二年寮歌",
+      "credits": [
+        "加藤茂雄君 作歌",
+        "金原善知君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.037Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/m42.mp3",
+        "pianoMp3Url": "audio/piano/m42.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/m42.html"
+      },
+      "score": {
+        "pdfUrl": "score/m42.pdf"
+      },
+      "order": 3
+    },
+    {
+      "id": "m43",
+      "title": "帝都を北に",
+      "yearLabel": "明治四十三年寮歌",
+      "credits": [
+        "谷村愛之助君 作歌",
+        "柳沢秀雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.037Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/m43.mp3",
+        "pianoMp3Url": "audio/piano/m43.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/m43.html"
+      },
+      "score": {
+        "pdfUrl": "score/m43.pdf"
+      },
+      "order": 4
+    },
+    {
+      "id": "m44",
+      "title": "藻岩の緑",
+      "yearLabel": "明治四十四年寮歌",
+      "credits": [
+        "松山茂助君 作歌",
+        "柳沢秀雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.039Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/m44.mp3",
+        "pianoMp3Url": "audio/piano/m44.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/m44.html"
+      },
+      "score": {
+        "pdfUrl": "score/m44.pdf"
+      },
+      "order": 5
+    },
+    {
+      "id": "m45",
+      "title": "都ぞ弥生",
+      "yearLabel": "明治四十五年寮歌",
+      "credits": [
+        "横山芳介君 作歌",
+        "赤木顕次君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.040Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/m45.mp3",
+        "pianoMp3Url": "audio/piano/m45.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/m45.html"
+      },
+      "score": {
+        "pdfUrl": "score/m45.pdf"
+      },
+      "order": 6
+    },
+    {
+      "id": "t02",
+      "title": "幾世幾年",
+      "yearLabel": "大正二年寮歌",
+      "credits": [
+        "木原均君 作歌",
+        "柳沢秀雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.124Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t02.mp3",
+        "pianoMp3Url": "audio/piano/t02.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t02.html"
+      },
+      "score": {
+        "pdfUrl": "score/t02.pdf"
+      },
+      "order": 7
+    },
+    {
+      "id": "t03",
+      "title": "我が運命こそ",
+      "yearLabel": "大正三年寮歌",
+      "credits": [
+        "樋口桜五君 作歌",
+        "赤木顕次君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.125Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t03.mp3",
+        "pianoMp3Url": "audio/piano/t03.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t03.html"
+      },
+      "score": {
+        "pdfUrl": "score/t03.pdf"
+      },
+      "order": 8
+    },
+    {
+      "id": "t04",
+      "title": "時轍乾坤に",
+      "yearLabel": "大正四年寮歌",
+      "credits": [
+        "沢田退蔵君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.126Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t04.mp3",
+        "pianoMp3Url": "audio/piano/t04.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t04.html"
+      },
+      "score": {
+        "pdfUrl": "score/t04.pdf"
+      },
+      "order": 9
+    },
+    {
+      "id": "t05",
+      "title": "穹蒼高く",
+      "yearLabel": "大正五年南寮々歌",
+      "credits": [
+        "長崎次郎君 作歌",
+        "黒住須賀夫君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.127Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t05.mp3",
+        "pianoMp3Url": "audio/piano/t05.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t05.html"
+      },
+      "score": {
+        "pdfUrl": "score/t05.pdf"
+      },
+      "order": 10
+    },
+    {
+      "id": "t05b",
+      "title": "荒潮繞る",
+      "yearLabel": "大正五年北寮々歌",
+      "credits": [
+        "桜井芳次郎君 作歌",
+        "橋本吉郎君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.128Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t05b.mp3",
+        "pianoMp3Url": "audio/piano/t05b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t05b.html"
+      },
+      "score": {
+        "pdfUrl": "score/t05b.pdf"
+      },
+      "order": 11
+    },
+    {
+      "id": "t06",
+      "title": "魔神の呪",
+      "yearLabel": "大正六年寮歌",
+      "credits": [
+        "佐藤惣之助君 作歌",
+        "植村泰二君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.130Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t06.mp3",
+        "pianoMp3Url": "audio/piano/t06.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t06.html"
+      },
+      "score": {
+        "pdfUrl": "score/t06.pdf"
+      },
+      "order": 12
+    },
+    {
+      "id": "t07",
+      "title": "花を褥",
+      "yearLabel": "大正七年寮歌",
+      "credits": [
+        "松本五六君 作歌",
+        "峰秀雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.131Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t07.mp3",
+        "pianoMp3Url": "audio/piano/t07.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t07.html"
+      },
+      "score": {
+        "pdfUrl": "score/t07.pdf"
+      },
+      "order": 13
+    },
+    {
+      "id": "t08",
+      "title": "暗雲低く",
+      "yearLabel": "大正八年度寮歌",
+      "credits": [
+        "熊谷巌君 作歌"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.132Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t08.mp3",
+        "pianoMp3Url": "audio/piano/t08.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t08.html"
+      },
+      "score": {
+        "pdfUrl": "score/t08.pdf"
+      },
+      "order": 14
+    },
+    {
+      "id": "t09",
+      "title": "無窮の空に",
+      "yearLabel": "大正九年度寮歌",
+      "credits": [
+        "戸田早苗君 作歌",
+        "藤田篤君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.133Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t09.mp3",
+        "pianoMp3Url": "audio/piano/t09.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t09.html"
+      },
+      "score": {
+        "pdfUrl": "score/t09.pdf"
+      },
+      "order": 15
+    },
+    {
+      "id": "t10",
+      "title": "生命の争闘",
+      "yearLabel": "大正十年度寮歌",
+      "credits": [
+        "青野正男君 作歌",
+        "小峰三千男君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.134Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t10.mp3",
+        "pianoMp3Url": "audio/piano/t10.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t10.html"
+      },
+      "score": {
+        "pdfUrl": "score/t10.pdf"
+      },
+      "order": 16
+    },
+    {
+      "id": "t11",
+      "title": "起伏知らぬ",
+      "yearLabel": "大正十一年度寮歌",
+      "credits": [
+        "牧原東洋男君 作歌",
+        "高橋北雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.135Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t11.mp3",
+        "pianoMp3Url": "audio/piano/t11.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t11.html"
+      },
+      "score": {
+        "pdfUrl": "score/t11.pdf"
+      },
+      "order": 17
+    },
+    {
+      "id": "t11b",
+      "title": "かがやく路〜新築された寮のために〜",
+      "yearLabel": "大正十一年新寮記念寮歌",
+      "credits": [
+        "服部光平君 作歌",
+        "山本吉之助君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.136Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t11b.mp3",
+        "pianoMp3Url": "audio/piano/t11b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t11b.html"
+      },
+      "score": {
+        "pdfUrl": "score/t11b.pdf"
+      },
+      "order": 18
+    },
+    {
+      "id": "t12",
+      "title": "春雨に濡る",
+      "yearLabel": "大正十二年度寮歌",
+      "credits": [
+        "高橋北雄君 作歌",
+        "西田貫道君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.137Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t12.mp3",
+        "pianoMp3Url": "audio/piano/t12.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t12.html"
+      },
+      "score": {
+        "pdfUrl": "score/t12.pdf"
+      },
+      "order": 19
+    },
+    {
+      "id": "t13",
+      "title": "茫々はるか",
+      "yearLabel": "大正十三年度寮歌",
+      "credits": [
+        "高野芳雄君 作歌",
+        "神島辰雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.138Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t13.mp3",
+        "pianoMp3Url": "audio/piano/t13.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t13.html"
+      },
+      "score": {
+        "pdfUrl": "score/t13.pdf"
+      },
+      "order": 20
+    },
+    {
+      "id": "t14",
+      "title": "敝れし衣",
+      "yearLabel": "大正十四年度寮歌",
+      "credits": [
+        "外山徳次郎君 作歌",
+        "三溝清美君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.139Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t14.mp3",
+        "pianoMp3Url": "audio/piano/t14.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t14.html"
+      },
+      "score": {
+        "pdfUrl": "score/t14.pdf"
+      },
+      "order": 21
+    },
+    {
+      "id": "t14b",
+      "title": "大地はなごやかに",
+      "yearLabel": "大正十四年開舎二十周年記念寮歌",
+      "credits": [
+        "黒沢徹君 作歌",
+        "三溝清美君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.140Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t14b.mp3",
+        "pianoMp3Url": "audio/piano/t14b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t14b.html"
+      },
+      "score": {
+        "pdfUrl": "score/t14b.pdf"
+      },
+      "order": 22
+    },
+    {
+      "id": "t15",
+      "title": "ああ青春の歓喜を",
+      "yearLabel": "大正十五年度寮歌",
+      "credits": [
+        "木村左京君 作歌",
+        "牧野千代治君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.141Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t15.mp3",
+        "pianoMp3Url": "audio/piano/t15.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t15.html"
+      },
+      "score": {
+        "pdfUrl": "score/t15.pdf"
+      },
+      "order": 23
+    },
+    {
+      "id": "t15b",
+      "title": "爪紅の黎明の風",
+      "yearLabel": "大正十五年開学五十周年記念寮歌",
+      "credits": [
+        "井上哲郎君 作歌",
+        "河口忠雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.142Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t15b.mp3",
+        "pianoMp3Url": "audio/piano/t15b.midi",
+        "vocalAlternates": [
+          {
+            "id": "taiko-nashi",
+            "label": "太鼓なし",
+            "mp3Url": "audio/vocal/t15b__alt_taiko-nashi.mp3"
+          }
+        ],
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t15b.html"
+      },
+      "score": {
+        "pdfUrl": "score/t15b.pdf"
+      },
+      "order": 24
+    },
+    {
+      "id": "s02",
+      "title": "蒼空高く翔らむと",
+      "yearLabel": "昭和二年寮歌",
+      "credits": [
+        "土井恒喜君 作歌",
+        "長谷川吉郎君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.047Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s02.mp3",
+        "pianoMp3Url": "audio/piano/s02.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s02.html"
+      },
+      "score": {
+        "pdfUrl": "score/s02.pdf"
+      },
+      "order": 25
+    },
+    {
+      "id": "s03",
+      "title": "郭公の声に",
+      "yearLabel": "昭和三年度寮歌",
+      "credits": [
+        "古河勝夫君 作歌",
+        "宮本正治君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.049Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s03.mp3",
+        "pianoMp3Url": "audio/piano/s03.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s03.html"
+      },
+      "score": {
+        "pdfUrl": "score/s03.pdf"
+      },
+      "order": 26
+    },
+    {
+      "id": "s04",
+      "title": "黒潮鳴れる",
+      "yearLabel": "昭和四年寮歌",
+      "credits": [
+        "須田政美君 作歌",
+        "森忠文君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.050Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s04.mp3",
+        "pianoMp3Url": "audio/piano/s04.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s04.html"
+      },
+      "score": {
+        "pdfUrl": "score/s04.pdf"
+      },
+      "order": 27
+    },
+    {
+      "id": "s05",
+      "title": "嗚呼青春の",
+      "yearLabel": "昭和五年寮歌",
+      "credits": [
+        "児山信蔵君 作歌",
+        "有村徹君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.051Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s05.mp3",
+        "pianoMp3Url": "audio/piano/s05.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s05.html"
+      },
+      "score": {
+        "pdfUrl": "score/s05.pdf"
+      },
+      "order": 28
+    },
+    {
+      "id": "s06",
+      "title": "平和の光輝ける",
+      "yearLabel": "昭和六年寮歌",
+      "credits": [
+        "広瀬英三君 作歌",
+        "金景洙君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.052Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s06.mp3",
+        "pianoMp3Url": "audio/piano/s06.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s06.html"
+      },
+      "score": {
+        "pdfUrl": "score/s06.pdf"
+      },
+      "order": 29
+    },
+    {
+      "id": "s06b",
+      "title": "別離の歌",
+      "yearLabel": "昭和六年閉寮記念寮歌",
+      "credits": [
+        "大槻均君 作歌",
+        "中村小弥太君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.053Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s06b.mp3",
+        "pianoMp3Url": "audio/piano/s06b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s06b.html"
+      },
+      "score": {
+        "pdfUrl": "score/s06b.pdf"
+      },
+      "order": 30
+    },
+    {
+      "id": "s07",
+      "title": "古城の春は",
+      "yearLabel": "昭和七年寮歌",
+      "credits": [
+        "大槻均君 作歌",
+        "中村小弥太君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.054Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s07.mp3",
+        "pianoMp3Url": "audio/piano/s07.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s07.html"
+      },
+      "score": {
+        "pdfUrl": "score/s07.pdf"
+      },
+      "order": 31
+    },
+    {
+      "id": "s08",
+      "title": "タンネの氷柱",
+      "yearLabel": "昭和八年寮歌",
+      "credits": [
+        "卜部清君 作歌",
+        "白石祐義君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.055Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s08.mp3",
+        "pianoMp3Url": "audio/piano/s08.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s08.html"
+      },
+      "score": {
+        "pdfUrl": "score/s08.pdf"
+      },
+      "order": 32
+    },
+    {
+      "id": "s09",
+      "title": "津軽の海",
+      "yearLabel": "昭和九年寮歌",
+      "credits": [
+        "星勇君 作歌",
+        "白石祐義君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.056Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s09.mp3",
+        "pianoMp3Url": "audio/piano/s09.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s09.html"
+      },
+      "score": {
+        "pdfUrl": "score/s09.pdf"
+      },
+      "order": 33
+    },
+    {
+      "id": "s10",
+      "title": "噫妖雲は",
+      "yearLabel": "昭和十年寮歌",
+      "credits": [
+        "川村真君 作歌",
+        "荻野辰夫君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.057Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s10.mp3",
+        "pianoMp3Url": "audio/piano/s10.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s10.html"
+      },
+      "score": {
+        "pdfUrl": "score/s10.pdf"
+      },
+      "order": 34
+    },
+    {
+      "id": "s11",
+      "title": "嗚呼茫々の",
+      "yearLabel": "昭和十一年寮歌",
+      "credits": [
+        "宍戸昌夫君 作歌",
+        "村岡五郎君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.058Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s11.mp3",
+        "pianoMp3Url": "audio/piano/s11.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s11.html"
+      },
+      "score": {
+        "pdfUrl": "score/s11.pdf"
+      },
+      "order": 35
+    },
+    {
+      "id": "s12",
+      "title": "魂の故郷",
+      "yearLabel": "昭和十二年寮歌",
+      "credits": [
+        "山崎善陽君 作歌",
+        "平城鷹雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.060Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s12.mp3",
+        "pianoMp3Url": "audio/piano/s12.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s12.html"
+      },
+      "score": {
+        "pdfUrl": "score/s12.pdf"
+      },
+      "order": 36
+    },
+    {
+      "id": "s12b",
+      "title": "春未だ浅き",
+      "yearLabel": "昭和十二年第三十回記念祭歌",
+      "credits": [
+        "平城鷹雄君 作歌",
+        "宍戸昌夫君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.061Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s12b.mp3",
+        "pianoMp3Url": "audio/piano/s12b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s12b.html"
+      },
+      "score": {
+        "pdfUrl": "score/s12b.pdf"
+      },
+      "order": 37
+    },
+    {
+      "id": "s13",
+      "title": "津軽の滄海の",
+      "yearLabel": "昭和十三年寮歌",
+      "credits": [
+        "二階堂孝一君 作歌",
+        "高橋寛君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.063Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s13.mp3",
+        "pianoMp3Url": "audio/piano/s13.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s13.html"
+      },
+      "score": {
+        "pdfUrl": "score/s13.pdf"
+      },
+      "order": 38
+    },
+    {
+      "id": "s14",
+      "title": "時潮の流転",
+      "yearLabel": "昭和十四年寮歌",
+      "credits": [
+        "望月真三郎君 作歌",
+        "竹村伸一君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.063Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s14.mp3",
+        "pianoMp3Url": "audio/piano/s14.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s14.html"
+      },
+      "score": {
+        "pdfUrl": "score/s14.pdf"
+      },
+      "order": 39
+    },
+    {
+      "id": "s15",
+      "title": "弥生の空に",
+      "yearLabel": "昭和十五年寮歌",
+      "credits": [
+        "大井徹夫君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.065Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s15.mp3",
+        "pianoMp3Url": "audio/piano/s15.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s15.html"
+      },
+      "score": {
+        "pdfUrl": "score/s15.pdf"
+      },
+      "order": 40
+    },
+    {
+      "id": "s16",
+      "title": "湖に星の散るなり",
+      "yearLabel": "昭和十六年寮歌",
+      "credits": [
+        "切替辰哉君 作歌",
+        "岡田和雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.066Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s16.mp3",
+        "pianoMp3Url": "audio/piano/s16.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s16.html"
+      },
+      "score": {
+        "pdfUrl": "score/s16.pdf"
+      },
+      "order": 41
+    },
+    {
+      "id": "s17",
+      "title": "春来にけらし",
+      "yearLabel": "昭和十七年寮歌",
+      "credits": [
+        "橋爪秀雄君 作歌",
+        "杢子一雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.068Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s17.mp3",
+        "pianoMp3Url": "audio/piano/s17.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s17.html"
+      },
+      "score": {
+        "pdfUrl": "score/s17.pdf"
+      },
+      "order": 42
+    },
+    {
+      "id": "s17b",
+      "title": "あますなく拓きゆく道",
+      "yearLabel": "昭和十七年大東亜戦争頌歌",
+      "credits": [
+        "切替辰哉君 作歌",
+        "池田政晴君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.070Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s17b.mp3",
+        "pianoMp3Url": "audio/piano/s17b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s17b.html"
+      },
+      "score": {
+        "pdfUrl": "score/s17b.pdf"
+      },
+      "order": 43
+    },
+    {
+      "id": "s18",
+      "title": "天地の奥に",
+      "yearLabel": "昭和十八年寮歌",
+      "credits": [
+        "橋爪秀雄君 作歌",
+        "池田政晴君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.071Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s18.mp3",
+        "pianoMp3Url": "audio/piano/s18.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s18.html"
+      },
+      "score": {
+        "pdfUrl": "score/s18.pdf"
+      },
+      "order": 44
+    },
+    {
+      "id": "s19",
+      "title": "雪解の楡陵の",
+      "yearLabel": "昭和十九年寮歌",
+      "credits": [
+        "鈴木信夫君 作歌",
+        "竹山賢治君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.073Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s19.mp3",
+        "pianoMp3Url": "audio/piano/s19.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s19.html"
+      },
+      "score": {
+        "pdfUrl": "score/s19.pdf"
+      },
+      "order": 45
+    },
+    {
+      "id": "s20",
+      "title": "生命の旅路—輝かしき首途のときに—",
+      "yearLabel": "昭和二十年寮歌",
+      "credits": [
+        "幸坂彪君 作歌",
+        "新井忠雄 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.074Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s20.mp3",
+        "pianoMp3Url": "audio/piano/s20.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s20.html"
+      },
+      "score": {
+        "pdfUrl": "score/s20.pdf"
+      },
+      "order": 46
+    },
+    {
+      "id": "s21",
+      "title": "時潮の波の",
+      "yearLabel": "昭和二十一年寮歌",
+      "credits": [
+        "渋谷富業君 作歌",
+        "寺井幸夫君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.075Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s21.mp3",
+        "pianoMp3Url": "audio/piano/s21.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s21.html"
+      },
+      "score": {
+        "pdfUrl": "score/s21.pdf"
+      },
+      "order": 47
+    },
+    {
+      "id": "s22",
+      "title": "暁の渚離りて",
+      "yearLabel": "昭和二十二年寮歌",
+      "credits": [
+        "篠原昭壽君 作歌",
+        "竹内五男君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.077Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s22.mp3",
+        "pianoMp3Url": "audio/piano/s22.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s22.html"
+      },
+      "score": {
+        "pdfUrl": "score/s22.pdf"
+      },
+      "order": 48
+    },
+    {
+      "id": "s22b",
+      "title": "浅緑燃ゆる",
+      "yearLabel": "昭和二十二年第四十回記念祭歌",
+      "credits": [
+        "山家貫之君 作歌",
+        "堀井洵君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.078Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s22b.mp3",
+        "pianoMp3Url": "audio/piano/s22b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s22b.html"
+      },
+      "score": {
+        "pdfUrl": "score/s22b.pdf"
+      },
+      "order": 49
+    },
+    {
+      "id": "s23",
+      "title": "饗宴の杯に",
+      "yearLabel": "昭和二十三年寮歌",
+      "credits": [
+        "中坪清八君 作歌",
+        "堀井洵君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.079Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s23.mp3",
+        "pianoMp3Url": "audio/piano/s23.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s23.html"
+      },
+      "score": {
+        "pdfUrl": "score/s23.pdf"
+      },
+      "order": 50
+    },
+    {
+      "id": "s23b",
+      "title": "春静寂なる",
+      "yearLabel": "昭和二十三年逍遙歌",
+      "credits": [
+        "中島通雄君 作歌",
+        "佐々木淳君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.081Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s23b.mp3",
+        "pianoMp3Url": "audio/piano/s23b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s23b.html"
+      },
+      "score": {
+        "pdfUrl": "score/s23b.pdf"
+      },
+      "order": 51
+    },
+    {
+      "id": "s24",
+      "title": "彷徨へる心のままに",
+      "yearLabel": "昭和二十四年寮歌",
+      "credits": [
+        "池田基君 作歌",
+        "伊東嘉弘君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.082Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s24.mp3",
+        "pianoMp3Url": "audio/piano/s24.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s24.html"
+      },
+      "score": {
+        "pdfUrl": "score/s24.pdf"
+      },
+      "order": 52
+    },
+    {
+      "id": "s25",
+      "title": "悠遠き日にあこがれて",
+      "yearLabel": "昭和二十五年度寮歌",
+      "credits": [
+        "高倉和昭君 作歌",
+        "金井倶光君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.083Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s25.mp3",
+        "pianoMp3Url": "audio/piano/s25.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s25.html"
+      },
+      "score": {
+        "pdfUrl": "score/s25.pdf"
+      },
+      "order": 53
+    },
+    {
+      "id": "s26",
+      "title": "新らたなり天地",
+      "yearLabel": "昭和二十六年寮歌",
+      "credits": [
+        "長尾久司君 作歌",
+        "小林滋宗君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.084Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s26.mp3",
+        "pianoMp3Url": "audio/piano/s26.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s26.html"
+      },
+      "score": {
+        "pdfUrl": "score/s26.pdf"
+      },
+      "order": 54
+    },
+    {
+      "id": "s27",
+      "title": "永遠の水のひろごり",
+      "yearLabel": "昭和二十七年度寮歌",
+      "credits": [
+        "村上啓司君 作歌",
+        "田畑実君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.085Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s27.mp3",
+        "pianoMp3Url": "audio/piano/s27.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s27.html"
+      },
+      "score": {
+        "pdfUrl": "score/s27.pdf"
+      },
+      "order": 55
+    },
+    {
+      "id": "s28",
+      "title": "手をとりて美しき国を",
+      "yearLabel": "昭和二十八年度寮歌",
+      "credits": [
+        "山本玉樹君 作歌",
+        "三河勝彦君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.085Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s28.mp3",
+        "pianoMp3Url": "audio/piano/s28.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s28.html"
+      },
+      "score": {
+        "pdfUrl": "score/s28.pdf"
+      },
+      "order": 56
+    },
+    {
+      "id": "s30",
+      "title": "悲歌に血吐きし",
+      "yearLabel": "昭和三十年寮歌",
+      "credits": [
+        "柳田和朗君 作歌",
+        "菅原幸雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.087Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s30.mp3",
+        "pianoMp3Url": "audio/piano/s30.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s30.html"
+      },
+      "score": {
+        "pdfUrl": "score/s30.pdf"
+      },
+      "order": 57
+    },
+    {
+      "id": "s32",
+      "title": "花繚乱の",
+      "yearLabel": "昭和三十二年寮歌",
+      "credits": [
+        "前島一淑君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.087Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s32.mp3",
+        "pianoMp3Url": "audio/piano/s32.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s32.html"
+      },
+      "score": {
+        "pdfUrl": "score/s32.pdf"
+      },
+      "order": 58
+    },
+    {
+      "id": "s32b",
+      "title": "花咲き散りて",
+      "yearLabel": "昭和三十二年第五十回記念祭歌",
+      "credits": [
+        "佐伯政英君 作歌",
+        "小椋進君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.088Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s32b.mp3",
+        "pianoMp3Url": "audio/piano/s32b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s32b.html"
+      },
+      "score": {
+        "pdfUrl": "score/s32b.pdf"
+      },
+      "order": 59
+    },
+    {
+      "id": "s33",
+      "title": "吾れ憧れし",
+      "yearLabel": "昭和三十三年寮歌",
+      "credits": [
+        "佐伯政英君 作歌",
+        "佐藤一正君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.089Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s33.mp3",
+        "pianoMp3Url": "audio/piano/s33.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s33.html"
+      },
+      "score": {
+        "pdfUrl": "score/s33.pdf"
+      },
+      "order": 60
+    },
+    {
+      "id": "s34",
+      "title": "清き生命の",
+      "yearLabel": "昭和三十四年寮歌",
+      "credits": [
+        "吉野生壮君 作歌",
+        "中川清吾君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.090Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s34.mp3",
+        "pianoMp3Url": "audio/piano/s34.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s34.html"
+      },
+      "score": {
+        "pdfUrl": "score/s34.pdf"
+      },
+      "order": 61
+    },
+    {
+      "id": "s35",
+      "title": "茫洋の海",
+      "yearLabel": "昭和三十五年寮歌",
+      "credits": [
+        "三浦清一郎君 作歌",
+        "前野紀一君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.091Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s35.mp3",
+        "pianoMp3Url": "audio/piano/s35.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s35.html"
+      },
+      "score": {
+        "pdfUrl": "score/s35.pdf"
+      },
+      "order": 62
+    },
+    {
+      "id": "s36",
+      "title": "甦えれ白き辛夷よ",
+      "yearLabel": "昭和三十六年度寮歌",
+      "credits": [
+        "小川徳人君 作歌",
+        "脇地炯君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.093Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s36.mp3",
+        "pianoMp3Url": "audio/piano/s36.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s36.html"
+      },
+      "score": {
+        "pdfUrl": "score/s36.pdf"
+      },
+      "order": 63
+    },
+    {
+      "id": "s37",
+      "title": "壁歌は語る",
+      "yearLabel": "昭和三十七年寮歌",
+      "credits": [
+        "執行洋視君 作歌",
+        "助川秀三郎君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.093Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s37.mp3",
+        "pianoMp3Url": "audio/piano/s37.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s37.html"
+      },
+      "score": {
+        "pdfUrl": "score/s37.pdf"
+      },
+      "order": 64
+    },
+    {
+      "id": "s38",
+      "title": "凋落正に秋深し",
+      "yearLabel": "昭和三十八年度寮歌",
+      "credits": [
+        "諏訪正明君 作歌",
+        "宮田睦彦君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.094Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s38.mp3",
+        "pianoMp3Url": "audio/piano/s38.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s38.html"
+      },
+      "score": {
+        "pdfUrl": "score/s38.pdf"
+      },
+      "order": 65
+    },
+    {
+      "id": "s39",
+      "title": "偉大なる北溟の自然",
+      "yearLabel": "昭和三十九年度寮歌",
+      "credits": [
+        "司馬威彦君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.095Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s39.mp3",
+        "pianoMp3Url": "audio/piano/s39.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s39.html"
+      },
+      "score": {
+        "pdfUrl": "score/s39.pdf"
+      },
+      "order": 66
+    },
+    {
+      "id": "s40",
+      "title": "新しき陽は",
+      "yearLabel": "昭和四十年度寮歌",
+      "credits": [
+        "金子公良君 作歌",
+        "西雪弘光君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.096Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s40.mp3",
+        "pianoMp3Url": "audio/piano/s40.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s40.html"
+      },
+      "score": {
+        "pdfUrl": "score/s40.pdf"
+      },
+      "order": 67
+    },
+    {
+      "id": "s41",
+      "title": "いつの日か生命結ばん",
+      "yearLabel": "昭和四十一年寮歌",
+      "credits": [
+        "須藤洋一君 作歌",
+        "吉川正文君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.097Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s41.mp3",
+        "pianoMp3Url": "audio/piano/s41.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s41.html"
+      },
+      "score": {
+        "pdfUrl": "score/s41.pdf"
+      },
+      "order": 68
+    },
+    {
+      "id": "s42",
+      "title": "寒気身を刺す",
+      "yearLabel": "昭和四十二年寮歌",
+      "credits": [
+        "岡田雄三君 作歌",
+        "森田弘彦君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.099Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s42.mp3",
+        "pianoMp3Url": "audio/piano/s42.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s42.html"
+      },
+      "score": {
+        "pdfUrl": "score/s42.pdf"
+      },
+      "order": 69
+    },
+    {
+      "id": "s42b",
+      "title": "芳香漂う",
+      "yearLabel": "昭和四十二年第六十回記念祭歌",
+      "credits": [
+        "稲田雅久君 作歌",
+        "名田正信君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.100Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s42b.mp3",
+        "pianoMp3Url": "audio/piano/s42b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s42b.html"
+      },
+      "score": {
+        "pdfUrl": "score/s42b.pdf"
+      },
+      "order": 70
+    },
+    {
+      "id": "s43",
+      "title": "樹梢霧海に",
+      "yearLabel": "昭和四十三年寮歌",
+      "credits": [
+        "新橋登君 作歌",
+        "佐藤菊男君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.101Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s43.mp3",
+        "pianoMp3Url": "audio/piano/s43.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s43.html"
+      },
+      "score": {
+        "pdfUrl": "score/s43.pdf"
+      },
+      "order": 71
+    },
+    {
+      "id": "s44",
+      "title": "孤独に満てる",
+      "yearLabel": "昭和四十四年寮歌",
+      "credits": [
+        "山崎芳行君 作歌",
+        "服部泰明君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.102Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s44.mp3",
+        "pianoMp3Url": "audio/piano/s44.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s44.html"
+      },
+      "score": {
+        "pdfUrl": "score/s44.pdf"
+      },
+      "order": 72
+    },
+    {
+      "id": "s45",
+      "title": "秋逍遙",
+      "yearLabel": "昭和四十五年寮歌",
+      "credits": [
+        "熊野芳明君 作歌",
+        "吉田守男君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.104Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s45.mp3",
+        "pianoMp3Url": "audio/piano/s45.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s45.html"
+      },
+      "score": {
+        "pdfUrl": "score/s45.pdf"
+      },
+      "order": 73
+    },
+    {
+      "id": "s46",
+      "title": "朔北に",
+      "yearLabel": "昭和四十六年寮歌",
+      "credits": [
+        "伊藤正朗君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.105Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s46.mp3",
+        "pianoMp3Url": "audio/piano/s46.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s46.html"
+      },
+      "score": {
+        "pdfUrl": "score/s46.pdf"
+      },
+      "order": 74
+    },
+    {
+      "id": "s47",
+      "title": "楡陵に月は",
+      "yearLabel": "昭和四十七年寮歌",
+      "credits": [
+        "加藤秀弘君 作歌",
+        "矢野哲憲君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.106Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s47.mp3",
+        "pianoMp3Url": "audio/piano/s47.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s47.html"
+      },
+      "score": {
+        "pdfUrl": "score/s47.pdf"
+      },
+      "order": 75
+    },
+    {
+      "id": "s48",
+      "title": "冬の大地に",
+      "yearLabel": "昭和四十八年寮歌",
+      "credits": [
+        "伊藤潤平君 作歌",
+        "矢野哲憲君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.107Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s48.mp3",
+        "pianoMp3Url": "audio/piano/s48.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s48.html"
+      },
+      "score": {
+        "pdfUrl": "score/s48.pdf"
+      },
+      "order": 76
+    },
+    {
+      "id": "s49",
+      "title": "北の都は",
+      "yearLabel": "昭和四十九年寮歌",
+      "credits": [
+        "大森秀治君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.108Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s49.mp3",
+        "pianoMp3Url": "audio/piano/s49.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s49.html"
+      },
+      "score": {
+        "pdfUrl": "score/s49.pdf"
+      },
+      "order": 77
+    },
+    {
+      "id": "s50",
+      "title": "憧憬の故郷",
+      "yearLabel": "昭和五十年寮歌",
+      "credits": [
+        "佐藤守君 作歌",
+        "関川哲夫君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.109Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s50.mp3",
+        "pianoMp3Url": "audio/piano/s50.midi",
+        "vocalAlternates": [
+          {
+            "id": "guitar",
+            "label": "ギター",
+            "mp3Url": "audio/vocal/s50__alt_guitar.mp3"
+          }
+        ],
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s50.html"
+      },
+      "score": {
+        "pdfUrl": "score/s50.pdf"
+      },
+      "order": 78
+    },
+    {
+      "id": "s51",
+      "title": "いつの日にか",
+      "yearLabel": "昭和五十一年寮歌",
+      "credits": [
+        "小嶋茂君 作歌",
+        "真鍋利徳君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.110Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s51.mp3",
+        "pianoMp3Url": "audio/piano/s51.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s51.html"
+      },
+      "score": {
+        "pdfUrl": "score/s51.pdf"
+      },
+      "order": 79
+    },
+    {
+      "id": "s52",
+      "title": "新な燈火",
+      "yearLabel": "昭和五十二年寮歌",
+      "credits": [
+        "石川徹君 作歌",
+        "元辻毅君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.111Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s52.mp3",
+        "pianoMp3Url": "audio/piano/s52.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s52.html"
+      },
+      "score": {
+        "pdfUrl": "score/s52.pdf"
+      },
+      "order": 80
+    },
+    {
+      "id": "s53",
+      "title": "恵迪節",
+      "yearLabel": "昭和五十三年寮歌",
+      "credits": [
+        "甲斐陽輔君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.112Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s53.mp3",
+        "pianoMp3Url": "audio/piano/s53.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s53.html"
+      },
+      "score": {
+        "pdfUrl": "score/s53.pdf"
+      },
+      "order": 81
+    },
+    {
+      "id": "s53b",
+      "title": "草は萠え出で",
+      "yearLabel": "昭和五十三年第七十回記念祭歌",
+      "credits": [
+        "朝倉仁樹君 作歌",
+        "田坂幸平君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.113Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s53b.mp3",
+        "pianoMp3Url": "audio/piano/s53b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s53b.html"
+      },
+      "score": {
+        "pdfUrl": "score/s53b.pdf"
+      },
+      "order": 82
+    },
+    {
+      "id": "s54",
+      "title": "うす紅の",
+      "yearLabel": "昭和五十四年寮歌",
+      "credits": [
+        "鶴原文孝君 作歌",
+        "高田和重君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.114Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s54.mp3",
+        "pianoMp3Url": "audio/piano/s54.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s54.html"
+      },
+      "score": {
+        "pdfUrl": "score/s54.pdf"
+      },
+      "order": 83
+    },
+    {
+      "id": "s55",
+      "title": "楡は枯れず",
+      "yearLabel": "昭和五十五年寮歌",
+      "credits": [
+        "新井桂二君 作歌",
+        "奥田和人君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.115Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s55.mp3",
+        "pianoMp3Url": "audio/piano/s55.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s55.html"
+      },
+      "score": {
+        "pdfUrl": "score/s55.pdf"
+      },
+      "order": 84
+    },
+    {
+      "id": "s56",
+      "title": "汝と我の",
+      "yearLabel": "昭和五十六年寮歌",
+      "credits": [
+        "山根誠君 作歌",
+        "長谷部健君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.116Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s56.mp3",
+        "pianoMp3Url": "audio/piano/s56.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s56.html"
+      },
+      "score": {
+        "pdfUrl": "score/s56.pdf"
+      },
+      "order": 85
+    },
+    {
+      "id": "s57",
+      "title": "東雲はるか",
+      "yearLabel": "昭和五十七年寮歌",
+      "credits": [
+        "青木崇君 作歌",
+        "栗田成裕君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.116Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s57.mp3",
+        "pianoMp3Url": "audio/piano/s57.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s57.html"
+      },
+      "score": {
+        "pdfUrl": "score/s57.pdf"
+      },
+      "order": 86
+    },
+    {
+      "id": "s57b",
+      "title": "寮友よ永遠に謳歌わん",
+      "yearLabel": "昭和五十七年閉寮記念寮歌",
+      "credits": [
+        "植木貴昭君 作歌",
+        "串田厚司君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.117Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s57b.mp3",
+        "pianoMp3Url": "audio/piano/s57b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s57b.html"
+      },
+      "score": {
+        "pdfUrl": "score/s57b.pdf"
+      },
+      "order": 87
+    },
+    {
+      "id": "s58",
+      "title": "寮生の道",
+      "yearLabel": "昭和五十八年度寮歌",
+      "credits": [
+        "泉進介君 作歌",
+        "島倉朝雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.118Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s58.mp3",
+        "pianoMp3Url": "audio/piano/s58.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s58.html"
+      },
+      "score": {
+        "pdfUrl": "score/s58.pdf"
+      },
+      "order": 88
+    },
+    {
+      "id": "s58b",
+      "title": "北に恵めし",
+      "yearLabel": "昭和五十八年新寮記念寮歌",
+      "credits": [
+        "大崎益孝君 作歌",
+        "竹中秀文君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.119Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s58b.mp3",
+        "pianoMp3Url": "audio/piano/s58b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s58b.html"
+      },
+      "score": {
+        "pdfUrl": "score/s58b.pdf"
+      },
+      "order": 89
+    },
+    {
+      "id": "s59",
+      "title": "雪の白さに",
+      "yearLabel": "昭和五十九年度寮歌",
+      "credits": [
+        "濱田和雄君 作歌",
+        "青木毅君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.120Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s59.mp3",
+        "pianoMp3Url": "audio/piano/s59.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s59.html"
+      },
+      "score": {
+        "pdfUrl": "score/s59.pdf"
+      },
+      "order": 90
+    },
+    {
+      "id": "s60",
+      "title": "沈黙の杜に",
+      "yearLabel": "昭和六十年度寮歌",
+      "credits": [
+        "角田勤君 作歌",
+        "佐々木徹也君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.121Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s60.mp3",
+        "pianoMp3Url": "audio/piano/s60.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s60.html"
+      },
+      "score": {
+        "pdfUrl": "score/s60.pdf"
+      },
+      "order": 91
+    },
+    {
+      "id": "s61",
+      "title": "陽春新しき",
+      "yearLabel": "昭和六十一年度寮歌",
+      "credits": [
+        "原澤辰明君 作歌",
+        "山森聡君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.122Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s61.mp3",
+        "pianoMp3Url": "audio/piano/s61.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s61.html"
+      },
+      "score": {
+        "pdfUrl": "score/s61.pdf"
+      },
+      "order": 92
+    },
+    {
+      "id": "s62",
+      "title": "北斗遙かに",
+      "yearLabel": "昭和六十二年度寮歌",
+      "credits": [
+        "佐久間朗君 作歌",
+        "吉田崇君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.123Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s62.mp3",
+        "pianoMp3Url": "audio/piano/s62.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s62.html"
+      },
+      "score": {
+        "pdfUrl": "score/s62.pdf"
+      },
+      "order": 93
+    },
+    {
+      "id": "h01",
+      "title": "惡魔死す瞬間",
+      "yearLabel": "平成元年度寮歌",
+      "credits": [
+        "宜寿次盛生君 作歌",
+        "田口拓君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.997Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h01.mp3",
+        "pianoMp3Url": "audio/piano/h01.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h01.html"
+      },
+      "score": {
+        "pdfUrl": "score/h01.pdf"
+      },
+      "order": 94
+    },
+    {
+      "id": "h02",
+      "title": "我楡陵に—行秋哀歌—",
+      "yearLabel": "平成二年度寮歌",
+      "credits": [
+        "木村政明君 作歌",
+        "田口拓君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.999Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h02.mp3",
+        "pianoMp3Url": "audio/piano/h02.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h02.html"
+      },
+      "score": {
+        "pdfUrl": "score/h02.pdf"
+      },
+      "order": 95
+    },
+    {
+      "id": "h03",
+      "title": "若芽の出づる",
+      "yearLabel": "平成三年度寮歌",
+      "credits": [
+        "柴田一君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h03.mp3",
+        "pianoMp3Url": "audio/piano/h03.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h03.html"
+      },
+      "score": {
+        "pdfUrl": "score/h03.pdf"
+      },
+      "order": 96
+    },
+    {
+      "id": "h04",
+      "title": "熱き街",
+      "yearLabel": "平成四年度寮歌",
+      "credits": [
+        "美濃成夫君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.001Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h04.mp3",
+        "pianoMp3Url": "audio/piano/h04.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h04.html"
+      },
+      "score": {
+        "pdfUrl": "score/h04.pdf"
+      },
+      "order": 97
+    },
+    {
+      "id": "h05",
+      "title": "今日の寮歌",
+      "yearLabel": "平成五年度寮歌",
+      "credits": [
+        "小川太郎君 作歌",
+        "柳谷信吾君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.001Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h05.mp3",
+        "pianoMp3Url": "audio/piano/h05.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h05.html"
+      },
+      "score": {
+        "pdfUrl": "score/h05.pdf"
+      },
+      "order": 98
+    },
+    {
+      "id": "h07",
+      "title": "六華ぞ窓に",
+      "yearLabel": "平成七年度寮歌",
+      "credits": [
+        "宇野直哉君 作歌",
+        "永田将人君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.002Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h07.mp3",
+        "pianoMp3Url": "audio/piano/h07.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h07.html"
+      },
+      "score": {
+        "pdfUrl": "score/h07.pdf"
+      },
+      "order": 99
+    },
+    {
+      "id": "h08",
+      "title": "若き力",
+      "yearLabel": "平成八年度寮歌",
+      "credits": [
+        "長谷川健君 作歌",
+        "石井英一君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.003Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h08.mp3",
+        "pianoMp3Url": "audio/piano/h08.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h08.html"
+      },
+      "score": {
+        "pdfUrl": "score/h08.pdf"
+      },
+      "order": 100
+    },
+    {
+      "id": "h09",
+      "title": "昇龍の夢",
+      "yearLabel": "平成九年度寮歌",
+      "credits": [
+        "長谷川健君 作歌",
+        "石井英一君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.004Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h09.mp3",
+        "pianoMp3Url": "audio/piano/h09.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h09.html"
+      },
+      "score": {
+        "pdfUrl": "score/h09.pdf"
+      },
+      "order": 101
+    },
+    {
+      "id": "h10",
+      "title": "天地人",
+      "yearLabel": "平成十年第九十回記念祭歌",
+      "credits": [
+        "一谷英樹君 作歌",
+        "長谷川健君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.005Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h10.mp3",
+        "pianoMp3Url": "audio/piano/h10.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h10.html"
+      },
+      "score": {
+        "pdfUrl": "score/h10.pdf"
+      },
+      "order": 102
+    },
+    {
+      "id": "h10b",
+      "title": "生命萌え出で",
+      "yearLabel": "平成十年度寮歌",
+      "credits": [
+        "小日山輝泉君 作歌",
+        "長谷川健君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.006Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h10b.mp3",
+        "pianoMp3Url": "audio/piano/h10b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h10b.html"
+      },
+      "score": {
+        "pdfUrl": "score/h10b.pdf"
+      },
+      "order": 103
+    },
+    {
+      "id": "h11",
+      "title": "清華の誓",
+      "yearLabel": "平成十一年度寮歌",
+      "credits": [
+        "荒木洋祐君 作歌",
+        "小出隆広君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.007Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h11.mp3",
+        "pianoMp3Url": "audio/piano/h11.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h11.html"
+      },
+      "score": {
+        "pdfUrl": "score/h11.pdf"
+      },
+      "order": 104
+    },
+    {
+      "id": "h12",
+      "title": "若人よ",
+      "yearLabel": "平成十二年度寮歌",
+      "credits": [
+        "野路直之君 作歌",
+        "村中剛洋君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.008Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h12.mp3",
+        "pianoMp3Url": "audio/piano/h12.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h12.html"
+      },
+      "score": {
+        "pdfUrl": "score/h12.pdf"
+      },
+      "order": 105
+    },
+    {
+      "id": "h14",
+      "title": "蒼天へ",
+      "yearLabel": "平成十四年度寮歌",
+      "credits": [
+        "上川雄之君 作歌",
+        "千葉直樹君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.009Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h14.mp3",
+        "pianoMp3Url": "audio/piano/h14.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h14.html"
+      },
+      "score": {
+        "pdfUrl": "score/h14.pdf"
+      },
+      "order": 106
+    },
+    {
+      "id": "h15",
+      "title": "ああグッと",
+      "yearLabel": "平成十五年度寮歌",
+      "credits": [
+        "井口拓君 作歌",
+        "持田翼君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.011Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h15.mp3",
+        "pianoMp3Url": "audio/piano/h15.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h15.html"
+      },
+      "score": {
+        "pdfUrl": "score/h15.pdf"
+      },
+      "order": 107
+    },
+    {
+      "id": "h16",
+      "title": "折れたポプラよ",
+      "yearLabel": "平成十六年度寮歌",
+      "credits": [
+        "高橋直樹君 作歌",
+        "山口駿君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.012Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h16.mp3",
+        "pianoMp3Url": "audio/piano/h16.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h16.html"
+      },
+      "score": {
+        "pdfUrl": "score/h16.pdf"
+      },
+      "order": 108
+    },
+    {
+      "id": "h17",
+      "title": "遙かなる迪",
+      "yearLabel": "平成十七年度寮歌",
+      "credits": [
+        "加藤信泰君 作歌",
+        "福岡萌君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.013Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h17.mp3",
+        "pianoMp3Url": "audio/piano/h17.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h17.html"
+      },
+      "score": {
+        "pdfUrl": "score/h17.pdf"
+      },
+      "order": 109
+    },
+    {
+      "id": "h18",
+      "title": "ただ一心に",
+      "yearLabel": "平成十八年度寮歌",
+      "credits": [
+        "岩崎良平君 作歌",
+        "吉田和史君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.014Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h18.mp3",
+        "pianoMp3Url": "audio/piano/h18.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h18.html"
+      },
+      "score": {
+        "pdfUrl": "score/h18.pdf"
+      },
+      "order": 110
+    },
+    {
+      "id": "h19",
+      "title": "恵迪小唄",
+      "yearLabel": "平成十九年度寮歌",
+      "credits": [
+        "井関俊介君 作歌",
+        "八城雄太君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.015Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h19.mp3",
+        "pianoMp3Url": "audio/piano/h19.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h19.html"
+      },
+      "score": {
+        "pdfUrl": "score/h19.pdf"
+      },
+      "order": 111
+    },
+    {
+      "id": "h20",
+      "title": "星の舟唄",
+      "yearLabel": "平成二十年度寮歌",
+      "credits": [
+        "黒瀬智子君 作歌・ 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.017Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h20.mp3",
+        "pianoMp3Url": "audio/piano/h20.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h20.html"
+      },
+      "score": {
+        "pdfUrl": "score/h20.pdf"
+      },
+      "order": 112
+    },
+    {
+      "id": "h20b",
+      "title": "雲海貫く",
+      "yearLabel": "平成二十年第百回記念祭歌",
+      "credits": [
+        "石井翔君 作歌",
+        "木川明音君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.018Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h20b.mp3",
+        "pianoMp3Url": "audio/piano/h20b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h20b.html"
+      },
+      "score": {
+        "pdfUrl": "score/h20b.pdf"
+      },
+      "order": 113
+    },
+    {
+      "id": "h21",
+      "title": "六華雪解に",
+      "yearLabel": "平成二十一年度寮歌",
+      "credits": [
+        "丸田潤君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.018Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h21.mp3",
+        "pianoMp3Url": "audio/piano/h21.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h21.html"
+      },
+      "score": {
+        "pdfUrl": "score/h21.pdf"
+      },
+      "order": 114
+    },
+    {
+      "id": "h22",
+      "title": "野性に吠えろ",
+      "yearLabel": "平成二十二年度寮歌",
+      "credits": [
+        "林祥史君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.021Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h22.mp3",
+        "pianoMp3Url": "audio/piano/h22.midi",
+        "vocalAlternates": [
+          {
+            "id": "old",
+            "label": "旧録音",
+            "mp3Url": "audio/vocal/h22__alt_old.mp3"
+          }
+        ],
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h22.html"
+      },
+      "score": {
+        "pdfUrl": "score/h22.pdf"
+      },
+      "order": 115
+    },
+    {
+      "id": "h23",
+      "title": "広がるはただ青き旅路ぞ",
+      "yearLabel": "平成二十三年度寮歌",
+      "credits": [
+        "安田龍平君 作歌",
+        "我如古弥司君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.022Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h23.mp3",
+        "pianoMp3Url": "audio/piano/h23.midi",
+        "vocalAlternates": [
+          {
+            "id": "old",
+            "label": "旧録音",
+            "mp3Url": "audio/vocal/h23__alt_old.mp3"
+          }
+        ],
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h23.html"
+      },
+      "score": {
+        "pdfUrl": "score/h23.pdf"
+      },
+      "order": 116
+    },
+    {
+      "id": "h24",
+      "title": "快速エアポート",
+      "yearLabel": "平成二十四年度寮歌",
+      "credits": [
+        "丸田潤君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.023Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h24.mp3",
+        "pianoMp3Url": "audio/piano/h24.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h24.html"
+      },
+      "score": {
+        "pdfUrl": "score/h24.pdf"
+      },
+      "order": 117
+    },
+    {
+      "id": "h25",
+      "title": "北溟の我らぞ",
+      "yearLabel": "平成二十五年新々寮三十周年記念寮歌",
+      "credits": [
+        "森貝聡恵君 作歌",
+        "菊池玄之介君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.024Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h25.mp3",
+        "pianoMp3Url": "audio/piano/h25.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h25.html"
+      },
+      "score": {
+        "pdfUrl": "score/h25.pdf"
+      },
+      "order": 118
+    },
+    {
+      "id": "h25b",
+      "title": "二つの春",
+      "yearLabel": "平成二十五年度寮歌",
+      "credits": [
+        "丸田潤君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.025Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h25b.mp3",
+        "pianoMp3Url": "audio/piano/h25b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h25b.html"
+      },
+      "score": {
+        "pdfUrl": "score/h25b.pdf"
+      },
+      "order": 119
+    },
+    {
+      "id": "h26",
+      "title": "姫月に重ねて",
+      "yearLabel": "平成二十六年度寮歌",
+      "credits": [
+        "松元一平君 作歌",
+        "寺尾佳隆君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.027Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h26.mp3",
+        "pianoMp3Url": "audio/piano/h26.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h26.html"
+      },
+      "score": {
+        "pdfUrl": "score/h26.pdf"
+      },
+      "order": 120
+    },
+    {
+      "id": "h27",
+      "title": "咲く六華よ",
+      "yearLabel": "平成二十七年度寮歌",
+      "credits": [
+        "鈴木美奈君 作歌",
+        "小松遼貴君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.028Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h27.mp3",
+        "pianoMp3Url": "audio/piano/h27.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h27.html"
+      },
+      "score": {
+        "pdfUrl": "score/h27.pdf"
+      },
+      "order": 121
+    },
+    {
+      "id": "h28",
+      "title": "此の寮よりの児",
+      "yearLabel": "平成二十八年度寮歌",
+      "credits": [
+        "小松遼貴君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.029Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h28.mp3",
+        "pianoMp3Url": "audio/piano/h28.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h28.html"
+      },
+      "score": {
+        "pdfUrl": "score/h28.pdf"
+      },
+      "order": 122
+    },
+    {
+      "id": "h29",
+      "title": "不香の花ぞ",
+      "yearLabel": "平成二十九年度寮歌",
+      "credits": [
+        "冠花君 作歌",
+        "佐藤亮君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.031Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h29.mp3",
+        "pianoMp3Url": "audio/piano/h29.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h29.html"
+      },
+      "score": {
+        "pdfUrl": "score/h29.pdf"
+      },
+      "order": 123
+    },
+    {
+      "id": "h30",
+      "title": "蔦壁照らす",
+      "yearLabel": "平成三十年第百十回記念祭歌",
+      "credits": [
+        "小田嶋元哉君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.032Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h30.mp3",
+        "pianoMp3Url": "audio/piano/h30.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h30.html"
+      },
+      "score": {
+        "pdfUrl": "score/h30.pdf"
+      },
+      "order": 124
+    },
+    {
+      "id": "h30b",
+      "title": "広がりし海原に",
+      "yearLabel": "平成三十年度寮歌",
+      "credits": [
+        "樋浦一希君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.033Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h30b.mp3",
+        "pianoMp3Url": "audio/piano/h30b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h30b.html"
+      },
+      "score": {
+        "pdfUrl": "score/h30b.pdf"
+      },
+      "order": 125
+    },
+    {
+      "id": "r01",
+      "title": "奔る流れ",
+      "yearLabel": "令和元年第百十一回記念祭歌",
+      "credits": [
+        "樋浦一希君 作歌",
+        "伊藤小雪君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.041Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/r01.mp3",
+        "pianoMp3Url": "audio/piano/r01.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r01.html"
+      },
+      "score": {
+        "pdfUrl": "score/r01.pdf"
+      },
+      "order": 126
+    },
+    {
+      "id": "r01b",
+      "title": "楡陵を仰いで",
+      "yearLabel": "令和元年度寮歌",
+      "credits": [
+        "佐藤亮君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.042Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/r01b.mp3",
+        "pianoMp3Url": "audio/piano/r01b.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r01b.html"
+      },
+      "score": {
+        "pdfUrl": "score/r01b.pdf"
+      },
+      "order": 127
+    },
+    {
+      "id": "r02",
+      "title": "鴉翼の影",
+      "yearLabel": "令和2年度寮歌",
+      "credits": [
+        "落合海宇君 作歌",
+        "加納央都君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.042Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/r02.mp3",
+        "pianoMp3Url": "audio/piano/r02.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r02.html"
+      },
+      "score": {
+        "pdfUrl": "score/r02.pdf"
+      },
+      "order": 128
+    },
+    {
+      "id": "r03",
+      "title": "北嵐",
+      "yearLabel": "令和3年度寮歌",
+      "credits": [
+        "吉野萌君 作歌",
+        "加納央都君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.043Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/r03.mp3",
+        "pianoMp3Url": "audio/piano/r03.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r03.html"
+      },
+      "score": {
+        "pdfUrl": "score/r03.pdf"
+      },
+      "order": 129
+    },
+    {
+      "id": "r04",
+      "title": "星よ色褪せよ",
+      "yearLabel": "令和4年度寮歌",
+      "credits": [
+        "上野颯太君 作歌",
+        "渡辺麗菜君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.044Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/r04.mp3",
+        "pianoMp3Url": "audio/piano/r04.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r04.html"
+      },
+      "score": {
+        "pdfUrl": "score/r04.pdf"
+      },
+      "order": 130
+    },
+    {
+      "id": "r05",
+      "title": "空よ涯てなく",
+      "yearLabel": "令和5年度寮歌",
+      "credits": [
+        "田中裕人君 作歌",
+        "渡辺麗菜君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.045Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/r05.mp3",
+        "pianoMp3Url": "audio/piano/r05.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r05.html"
+      },
+      "score": {
+        "pdfUrl": "score/r05.pdf"
+      },
+      "order": 131
+    },
+    {
+      "id": "r06",
+      "title": "浪の旅路の",
+      "yearLabel": "令和6年度寮歌",
+      "credits": [
+        "島圭次郎君 作歌",
+        "三石颯太君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.046Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/r06.mp3",
+        "pianoMp3Url": "audio/piano/r06.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r06.html"
+      },
+      "score": {
+        "pdfUrl": "score/r06.pdf"
+      },
+      "order": 132
+    },
+    {
+      "id": "a000",
+      "title": "永遠の幸",
+      "yearLabel": "札幌農学校校歌",
+      "credits": [
+        "大和田建樹氏 校閲",
+        "有島武朗君 作歌",
+        "納所弁次郎氏 選曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.975Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a000.mp3",
+        "pianoMp3Url": "audio/piano/a000.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a000.html"
+      },
+      "score": {
+        "pdfUrl": "score/a000.pdf"
+      },
+      "order": 133
+    },
+    {
+      "id": "a001",
+      "title": "あらうれし",
+      "yearLabel": "大正元年桜星会歌",
+      "credits": [
+        "横山芳介君 作歌",
+        "柳沢秀雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.976Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a001.mp3",
+        "pianoMp3Url": "audio/piano/a001.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a001.html"
+      },
+      "score": {
+        "pdfUrl": "score/a001.pdf"
+      },
+      "order": 134
+    },
+    {
+      "id": "a002",
+      "title": "朝葉末の",
+      "yearLabel": "第三期卒業生贈桜星会歌",
+      "credits": [
+        "加藤義夫君 作曲",
+        "角倉邦彦君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.978Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a002.mp3",
+        "pianoMp3Url": "audio/piano/a002.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a002.html"
+      },
+      "score": {
+        "pdfUrl": "score/a002.pdf"
+      },
+      "order": 135
+    },
+    {
+      "id": "a003",
+      "title": "島浪かへる",
+      "yearLabel": "大正三年桜星会歌",
+      "credits": [
+        "木原均君 作歌",
+        "岩崎直砥君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.979Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a003.mp3",
+        "pianoMp3Url": "audio/piano/a003.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a003.html"
+      },
+      "score": {
+        "pdfUrl": "score/a003.pdf"
+      },
+      "order": 136
+    },
+    {
+      "id": "a004",
+      "title": "流るる光途",
+      "yearLabel": "大正七年桜星会歌",
+      "credits": [],
+      "updatedAt": "2026-02-16T14:32:59.981Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a004.mp3",
+        "pianoMp3Url": "audio/piano/a004.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a004.html"
+      },
+      "score": {
+        "pdfUrl": "score/a004.pdf"
+      },
+      "order": 137
+    },
+    {
+      "id": "a005",
+      "title": "瓔珞みがく",
+      "yearLabel": "大正九年桜星会歌",
+      "credits": [
+        "佐藤一雄君 作歌",
+        "置塩奇君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.982Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a005.mp3",
+        "pianoMp3Url": "audio/piano/a005.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a005.html"
+      },
+      "score": {
+        "pdfUrl": "score/a005.pdf"
+      },
+      "order": 138
+    },
+    {
+      "id": "a006",
+      "title": "心の故郷",
+      "yearLabel": "大正十一年桜星会歌",
+      "credits": [],
+      "updatedAt": "2026-02-16T14:32:59.983Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a006.mp3",
+        "pianoMp3Url": "audio/piano/a006.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a006.html"
+      },
+      "score": {
+        "pdfUrl": "score/a006.pdf"
+      },
+      "order": 139
+    },
+    {
+      "id": "a007",
+      "title": "桑楡哺紅に",
+      "yearLabel": "大正十四年桜星会優勝歌",
+      "credits": [
+        "木村英男君 作歌",
+        "宗知康君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.984Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a007.mp3",
+        "pianoMp3Url": "audio/piano/a007.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a007.html"
+      },
+      "score": {
+        "pdfUrl": "score/a007.pdf"
+      },
+      "order": 140
+    },
+    {
+      "id": "a008",
+      "title": "清き郷石狩の",
+      "yearLabel": "昭和十五年桜星会三十周年記念歌",
+      "credits": [
+        "岩崎五郎君 作歌",
+        "呉泰次郎氏 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.985Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a008.mp3",
+        "pianoMp3Url": "audio/piano/a008.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a008.html"
+      },
+      "score": {
+        "pdfUrl": "score/a008.pdf"
+      },
+      "order": 141
+    },
+    {
+      "id": "a009",
+      "title": "Bye-Bye!",
+      "yearLabel": "Bye-Bye!",
+      "credits": [
+        "水野渉君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-17T04:14:56.883Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a009.mp3",
+        "pianoMp3Url": "audio/piano/a009.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a009.html"
+      },
+      "score": {
+        "pdfUrl": "score/a009.pdf"
+      },
+      "order": 142
+    },
+    {
+      "id": "a010",
+      "title": "ストームの歌",
+      "yearLabel": "ストームの歌",
+      "credits": [],
+      "updatedAt": "2026-02-17T04:14:56.884Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a010.mp3",
+        "pianoMp3Url": "audio/piano/a010.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a010.html"
+      },
+      "score": {
+        "pdfUrl": "score/a010.pdf"
+      },
+      "order": 143
+    },
+    {
+      "id": "a011",
+      "title": "不老の青春",
+      "yearLabel": "恵迪寮百周年記念寄贈寮歌",
+      "credits": [
+        "千川浩治君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.987Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a011.mp3",
+        "pianoMp3Url": "audio/piano/a011.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a011.html"
+      },
+      "score": {
+        "pdfUrl": "score/a011.pdf"
+      },
+      "order": 144
+    },
+    {
+      "id": "a012",
+      "title": "東北帝国大学農科大学となりし時",
+      "yearLabel": "明治四十年札幌農学校より",
+      "credits": [
+        "開校祝賀の歌"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.989Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a012.mp3",
+        "pianoMp3Url": "audio/piano/a012.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a012.html"
+      },
+      "score": {
+        "pdfUrl": "score/a012.pdf"
+      },
+      "order": 145
+    },
+    {
+      "id": "a013",
+      "title": "北海道帝国大学独立記念歌",
+      "yearLabel": "大正七年",
+      "credits": [],
+      "updatedAt": "2026-02-16T14:32:59.990Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a013.mp3",
+        "pianoMp3Url": "audio/piano/a013.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a013.html"
+      },
+      "score": {
+        "pdfUrl": "score/a013.pdf"
+      },
+      "order": 146
+    },
+    {
+      "id": "a022",
+      "title": "ラグビー部部歌",
+      "yearLabel": "昭和九年",
+      "credits": [
+        "坂井稔君 作歌",
+        "飯田毅君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.991Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a022.mp3",
+        "pianoMp3Url": "audio/piano/a022.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a022.html"
+      },
+      "score": {
+        "pdfUrl": "score/a022.pdf"
+      },
+      "order": 147
+    },
+    {
+      "id": "a023",
+      "title": "ラグビー部賛歌",
+      "yearLabel": "ラグビー部賛歌",
+      "credits": [
+        "村岡五郎君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-17T04:14:56.884Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a023.mp3",
+        "pianoMp3Url": "audio/piano/a023.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a023.html"
+      },
+      "score": {
+        "pdfUrl": "score/a023.pdf"
+      },
+      "order": 148
+    },
+    {
+      "id": "a025",
+      "title": "山岳部部歌 -山の四季-",
+      "yearLabel": "昭和十四年頃",
+      "credits": [
+        "朝比奈英三君 作歌",
+        "渡辺良一君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.993Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a025.mp3",
+        "pianoMp3Url": "audio/piano/a025.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a025.html"
+      },
+      "score": {
+        "pdfUrl": "score/a025.pdf"
+      },
+      "order": 149
+    },
+    {
+      "id": "a026",
+      "title": "漕艇部部歌 -春三月の（茨戸の歌）-",
+      "yearLabel": "昭和三十年",
+      "credits": [
+        "木原慎一君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.994Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a026.mp3",
+        "pianoMp3Url": "audio/piano/a026.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a026.html"
+      },
+      "score": {
+        "pdfUrl": "score/a026.pdf"
+      },
+      "order": 150
+    },
+    {
+      "id": "a029",
+      "title": "ヨットマンの歌",
+      "yearLabel": "ヨットマンの歌",
+      "credits": [],
+      "updatedAt": "2026-02-17T04:14:56.886Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a029.mp3",
+        "pianoMp3Url": "audio/piano/a029.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a029.html"
+      },
+      "score": {
+        "pdfUrl": "score/a029.pdf"
+      },
+      "order": 151
+    },
+    {
+      "id": "a054",
+      "title": "水産放浪歌",
+      "yearLabel": "水産放浪歌",
+      "credits": [],
+      "updatedAt": "2026-02-17T04:14:56.886Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a054.mp3",
+        "pianoMp3Url": "audio/piano/a054.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a054.html"
+      },
+      "score": {
+        "pdfUrl": "score/a054.pdf"
+      },
+      "order": 152
+    }
+  ]
+}
