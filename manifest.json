@@ -19,7 +19,10 @@
         "htmlUrl": "lyrics/m40.html"
       },
       "score": {
-        "pdfUrl": "score/m40.pdf"
+        "pdfUrl": "score/m40.pdf",
+        "imageUrls": [
+          "score/img/m40-1.png"
+        ]
       },
       "order": 1
     },
@@ -41,7 +44,10 @@
         "htmlUrl": "lyrics/m41.html"
       },
       "score": {
-        "pdfUrl": "score/m41.pdf"
+        "pdfUrl": "score/m41.pdf",
+        "imageUrls": [
+          "score/img/m41-1.png"
+        ]
       },
       "order": 2
     },
@@ -63,7 +69,10 @@
         "htmlUrl": "lyrics/m42.html"
       },
       "score": {
-        "pdfUrl": "score/m42.pdf"
+        "pdfUrl": "score/m42.pdf",
+        "imageUrls": [
+          "score/img/m42-1.png"
+        ]
       },
       "order": 3
     },
@@ -85,7 +94,10 @@
         "htmlUrl": "lyrics/m43.html"
       },
       "score": {
-        "pdfUrl": "score/m43.pdf"
+        "pdfUrl": "score/m43.pdf",
+        "imageUrls": [
+          "score/img/m43-1.png"
+        ]
       },
       "order": 4
     },
@@ -107,7 +119,10 @@
         "htmlUrl": "lyrics/m44.html"
       },
       "score": {
-        "pdfUrl": "score/m44.pdf"
+        "pdfUrl": "score/m44.pdf",
+        "imageUrls": [
+          "score/img/m44-1.png"
+        ]
       },
       "order": 5
     },
@@ -129,7 +144,10 @@
         "htmlUrl": "lyrics/m45.html"
       },
       "score": {
-        "pdfUrl": "score/m45.pdf"
+        "pdfUrl": "score/m45.pdf",
+        "imageUrls": [
+          "score/img/m45-1.png"
+        ]
       },
       "order": 6
     },
@@ -151,7 +169,10 @@
         "htmlUrl": "lyrics/t02.html"
       },
       "score": {
-        "pdfUrl": "score/t02.pdf"
+        "pdfUrl": "score/t02.pdf",
+        "imageUrls": [
+          "score/img/t02-1.png"
+        ]
       },
       "order": 7
     },
@@ -173,7 +194,10 @@
         "htmlUrl": "lyrics/t03.html"
       },
       "score": {
-        "pdfUrl": "score/t03.pdf"
+        "pdfUrl": "score/t03.pdf",
+        "imageUrls": [
+          "score/img/t03-1.png"
+        ]
       },
       "order": 8
     },
@@ -194,7 +218,10 @@
         "htmlUrl": "lyrics/t04.html"
       },
       "score": {
-        "pdfUrl": "score/t04.pdf"
+        "pdfUrl": "score/t04.pdf",
+        "imageUrls": [
+          "score/img/t04-1.png"
+        ]
       },
       "order": 9
     },
@@ -216,7 +243,10 @@
         "htmlUrl": "lyrics/t05.html"
       },
       "score": {
-        "pdfUrl": "score/t05.pdf"
+        "pdfUrl": "score/t05.pdf",
+        "imageUrls": [
+          "score/img/t05-1.png"
+        ]
       },
       "order": 10
     },
@@ -238,7 +268,10 @@
         "htmlUrl": "lyrics/t05b.html"
       },
       "score": {
-        "pdfUrl": "score/t05b.pdf"
+        "pdfUrl": "score/t05b.pdf",
+        "imageUrls": [
+          "score/img/t05b-1.png"
+        ]
       },
       "order": 11
     },
@@ -260,7 +293,10 @@
         "htmlUrl": "lyrics/t06.html"
       },
       "score": {
-        "pdfUrl": "score/t06.pdf"
+        "pdfUrl": "score/t06.pdf",
+        "imageUrls": [
+          "score/img/t06-1.png"
+        ]
       },
       "order": 12
     },
@@ -282,7 +318,10 @@
         "htmlUrl": "lyrics/t07.html"
       },
       "score": {
-        "pdfUrl": "score/t07.pdf"
+        "pdfUrl": "score/t07.pdf",
+        "imageUrls": [
+          "score/img/t07-1.png"
+        ]
       },
       "order": 13
     },
@@ -303,7 +342,10 @@
         "htmlUrl": "lyrics/t08.html"
       },
       "score": {
-        "pdfUrl": "score/t08.pdf"
+        "pdfUrl": "score/t08.pdf",
+        "imageUrls": [
+          "score/img/t08-1.png"
+        ]
       },
       "order": 14
     },
@@ -325,7 +367,10 @@
         "htmlUrl": "lyrics/t09.html"
       },
       "score": {
-        "pdfUrl": "score/t09.pdf"
+        "pdfUrl": "score/t09.pdf",
+        "imageUrls": [
+          "score/img/t09-1.png"
+        ]
       },
       "order": 15
     },
@@ -347,7 +392,10 @@
         "htmlUrl": "lyrics/t10.html"
       },
       "score": {
-        "pdfUrl": "score/t10.pdf"
+        "pdfUrl": "score/t10.pdf",
+        "imageUrls": [
+          "score/img/t10-1.png"
+        ]
       },
       "order": 16
     },
@@ -369,7 +417,10 @@
         "htmlUrl": "lyrics/t11.html"
       },
       "score": {
-        "pdfUrl": "score/t11.pdf"
+        "pdfUrl": "score/t11.pdf",
+        "imageUrls": [
+          "score/img/t11-1.png"
+        ]
       },
       "order": 17
     },
@@ -391,7 +442,10 @@
         "htmlUrl": "lyrics/t11b.html"
       },
       "score": {
-        "pdfUrl": "score/t11b.pdf"
+        "pdfUrl": "score/t11b.pdf",
+        "imageUrls": [
+          "score/img/t11b-1.png"
+        ]
       },
       "order": 18
     },
@@ -413,7 +467,10 @@
         "htmlUrl": "lyrics/t12.html"
       },
       "score": {
-        "pdfUrl": "score/t12.pdf"
+        "pdfUrl": "score/t12.pdf",
+        "imageUrls": [
+          "score/img/t12-1.png"
+        ]
       },
       "order": 19
     },
@@ -435,7 +492,10 @@
         "htmlUrl": "lyrics/t13.html"
       },
       "score": {
-        "pdfUrl": "score/t13.pdf"
+        "pdfUrl": "score/t13.pdf",
+        "imageUrls": [
+          "score/img/t13-1.png"
+        ]
       },
       "order": 20
     },
@@ -457,7 +517,10 @@
         "htmlUrl": "lyrics/t14.html"
       },
       "score": {
-        "pdfUrl": "score/t14.pdf"
+        "pdfUrl": "score/t14.pdf",
+        "imageUrls": [
+          "score/img/t14-1.png"
+        ]
       },
       "order": 21
     },
@@ -479,7 +542,10 @@
         "htmlUrl": "lyrics/t14b.html"
       },
       "score": {
-        "pdfUrl": "score/t14b.pdf"
+        "pdfUrl": "score/t14b.pdf",
+        "imageUrls": [
+          "score/img/t14b-1.png"
+        ]
       },
       "order": 22
     },
@@ -501,7 +567,10 @@
         "htmlUrl": "lyrics/t15.html"
       },
       "score": {
-        "pdfUrl": "score/t15.pdf"
+        "pdfUrl": "score/t15.pdf",
+        "imageUrls": [
+          "score/img/t15-1.png"
+        ]
       },
       "order": 23
     },
@@ -530,7 +599,10 @@
         "htmlUrl": "lyrics/t15b.html"
       },
       "score": {
-        "pdfUrl": "score/t15b.pdf"
+        "pdfUrl": "score/t15b.pdf",
+        "imageUrls": [
+          "score/img/t15b-1.png"
+        ]
       },
       "order": 24
     },
@@ -552,7 +624,10 @@
         "htmlUrl": "lyrics/s02.html"
       },
       "score": {
-        "pdfUrl": "score/s02.pdf"
+        "pdfUrl": "score/s02.pdf",
+        "imageUrls": [
+          "score/img/s02-1.png"
+        ]
       },
       "order": 25
     },
@@ -574,7 +649,10 @@
         "htmlUrl": "lyrics/s03.html"
       },
       "score": {
-        "pdfUrl": "score/s03.pdf"
+        "pdfUrl": "score/s03.pdf",
+        "imageUrls": [
+          "score/img/s03-1.png"
+        ]
       },
       "order": 26
     },
@@ -596,7 +674,10 @@
         "htmlUrl": "lyrics/s04.html"
       },
       "score": {
-        "pdfUrl": "score/s04.pdf"
+        "pdfUrl": "score/s04.pdf",
+        "imageUrls": [
+          "score/img/s04-1.png"
+        ]
       },
       "order": 27
     },
@@ -618,7 +699,10 @@
         "htmlUrl": "lyrics/s05.html"
       },
       "score": {
-        "pdfUrl": "score/s05.pdf"
+        "pdfUrl": "score/s05.pdf",
+        "imageUrls": [
+          "score/img/s05-1.png"
+        ]
       },
       "order": 28
     },
@@ -640,7 +724,10 @@
         "htmlUrl": "lyrics/s06.html"
       },
       "score": {
-        "pdfUrl": "score/s06.pdf"
+        "pdfUrl": "score/s06.pdf",
+        "imageUrls": [
+          "score/img/s06-1.png"
+        ]
       },
       "order": 29
     },
@@ -662,7 +749,10 @@
         "htmlUrl": "lyrics/s06b.html"
       },
       "score": {
-        "pdfUrl": "score/s06b.pdf"
+        "pdfUrl": "score/s06b.pdf",
+        "imageUrls": [
+          "score/img/s06b-1.png"
+        ]
       },
       "order": 30
     },
@@ -684,7 +774,10 @@
         "htmlUrl": "lyrics/s07.html"
       },
       "score": {
-        "pdfUrl": "score/s07.pdf"
+        "pdfUrl": "score/s07.pdf",
+        "imageUrls": [
+          "score/img/s07-1.png"
+        ]
       },
       "order": 31
     },
@@ -706,7 +799,10 @@
         "htmlUrl": "lyrics/s08.html"
       },
       "score": {
-        "pdfUrl": "score/s08.pdf"
+        "pdfUrl": "score/s08.pdf",
+        "imageUrls": [
+          "score/img/s08-1.png"
+        ]
       },
       "order": 32
     },
@@ -728,7 +824,10 @@
         "htmlUrl": "lyrics/s09.html"
       },
       "score": {
-        "pdfUrl": "score/s09.pdf"
+        "pdfUrl": "score/s09.pdf",
+        "imageUrls": [
+          "score/img/s09-1.png"
+        ]
       },
       "order": 33
     },
@@ -750,7 +849,10 @@
         "htmlUrl": "lyrics/s10.html"
       },
       "score": {
-        "pdfUrl": "score/s10.pdf"
+        "pdfUrl": "score/s10.pdf",
+        "imageUrls": [
+          "score/img/s10-1.png"
+        ]
       },
       "order": 34
     },
@@ -772,7 +874,10 @@
         "htmlUrl": "lyrics/s11.html"
       },
       "score": {
-        "pdfUrl": "score/s11.pdf"
+        "pdfUrl": "score/s11.pdf",
+        "imageUrls": [
+          "score/img/s11-1.png"
+        ]
       },
       "order": 35
     },
@@ -794,7 +899,10 @@
         "htmlUrl": "lyrics/s12.html"
       },
       "score": {
-        "pdfUrl": "score/s12.pdf"
+        "pdfUrl": "score/s12.pdf",
+        "imageUrls": [
+          "score/img/s12-1.png"
+        ]
       },
       "order": 36
     },
@@ -816,7 +924,10 @@
         "htmlUrl": "lyrics/s12b.html"
       },
       "score": {
-        "pdfUrl": "score/s12b.pdf"
+        "pdfUrl": "score/s12b.pdf",
+        "imageUrls": [
+          "score/img/s12b-1.png"
+        ]
       },
       "order": 37
     },
@@ -838,7 +949,10 @@
         "htmlUrl": "lyrics/s13.html"
       },
       "score": {
-        "pdfUrl": "score/s13.pdf"
+        "pdfUrl": "score/s13.pdf",
+        "imageUrls": [
+          "score/img/s13-1.png"
+        ]
       },
       "order": 38
     },
@@ -860,7 +974,10 @@
         "htmlUrl": "lyrics/s14.html"
       },
       "score": {
-        "pdfUrl": "score/s14.pdf"
+        "pdfUrl": "score/s14.pdf",
+        "imageUrls": [
+          "score/img/s14-1.png"
+        ]
       },
       "order": 39
     },
@@ -881,7 +998,10 @@
         "htmlUrl": "lyrics/s15.html"
       },
       "score": {
-        "pdfUrl": "score/s15.pdf"
+        "pdfUrl": "score/s15.pdf",
+        "imageUrls": [
+          "score/img/s15-1.png"
+        ]
       },
       "order": 40
     },
@@ -903,7 +1023,10 @@
         "htmlUrl": "lyrics/s16.html"
       },
       "score": {
-        "pdfUrl": "score/s16.pdf"
+        "pdfUrl": "score/s16.pdf",
+        "imageUrls": [
+          "score/img/s16-1.png"
+        ]
       },
       "order": 41
     },
@@ -925,7 +1048,10 @@
         "htmlUrl": "lyrics/s17.html"
       },
       "score": {
-        "pdfUrl": "score/s17.pdf"
+        "pdfUrl": "score/s17.pdf",
+        "imageUrls": [
+          "score/img/s17-1.png"
+        ]
       },
       "order": 42
     },
@@ -947,7 +1073,10 @@
         "htmlUrl": "lyrics/s17b.html"
       },
       "score": {
-        "pdfUrl": "score/s17b.pdf"
+        "pdfUrl": "score/s17b.pdf",
+        "imageUrls": [
+          "score/img/s17b-1.png"
+        ]
       },
       "order": 43
     },
@@ -969,7 +1098,10 @@
         "htmlUrl": "lyrics/s18.html"
       },
       "score": {
-        "pdfUrl": "score/s18.pdf"
+        "pdfUrl": "score/s18.pdf",
+        "imageUrls": [
+          "score/img/s18-1.png"
+        ]
       },
       "order": 44
     },
@@ -991,7 +1123,10 @@
         "htmlUrl": "lyrics/s19.html"
       },
       "score": {
-        "pdfUrl": "score/s19.pdf"
+        "pdfUrl": "score/s19.pdf",
+        "imageUrls": [
+          "score/img/s19-1.png"
+        ]
       },
       "order": 45
     },
@@ -1013,7 +1148,10 @@
         "htmlUrl": "lyrics/s20.html"
       },
       "score": {
-        "pdfUrl": "score/s20.pdf"
+        "pdfUrl": "score/s20.pdf",
+        "imageUrls": [
+          "score/img/s20-1.png"
+        ]
       },
       "order": 46
     },
@@ -1035,7 +1173,11 @@
         "htmlUrl": "lyrics/s21.html"
       },
       "score": {
-        "pdfUrl": "score/s21.pdf"
+        "pdfUrl": "score/s21.pdf",
+        "imageUrls": [
+          "score/img/s21-1.png",
+          "score/img/s21-2.png"
+        ]
       },
       "order": 47
     },
@@ -1057,7 +1199,10 @@
         "htmlUrl": "lyrics/s22.html"
       },
       "score": {
-        "pdfUrl": "score/s22.pdf"
+        "pdfUrl": "score/s22.pdf",
+        "imageUrls": [
+          "score/img/s22-1.png"
+        ]
       },
       "order": 48
     },
@@ -1079,7 +1224,10 @@
         "htmlUrl": "lyrics/s22b.html"
       },
       "score": {
-        "pdfUrl": "score/s22b.pdf"
+        "pdfUrl": "score/s22b.pdf",
+        "imageUrls": [
+          "score/img/s22b-1.png"
+        ]
       },
       "order": 49
     },
@@ -1101,7 +1249,10 @@
         "htmlUrl": "lyrics/s23.html"
       },
       "score": {
-        "pdfUrl": "score/s23.pdf"
+        "pdfUrl": "score/s23.pdf",
+        "imageUrls": [
+          "score/img/s23-1.png"
+        ]
       },
       "order": 50
     },
@@ -1123,7 +1274,10 @@
         "htmlUrl": "lyrics/s23b.html"
       },
       "score": {
-        "pdfUrl": "score/s23b.pdf"
+        "pdfUrl": "score/s23b.pdf",
+        "imageUrls": [
+          "score/img/s23b-1.png"
+        ]
       },
       "order": 51
     },
@@ -1145,7 +1299,10 @@
         "htmlUrl": "lyrics/s24.html"
       },
       "score": {
-        "pdfUrl": "score/s24.pdf"
+        "pdfUrl": "score/s24.pdf",
+        "imageUrls": [
+          "score/img/s24-1.png"
+        ]
       },
       "order": 52
     },
@@ -1167,7 +1324,10 @@
         "htmlUrl": "lyrics/s25.html"
       },
       "score": {
-        "pdfUrl": "score/s25.pdf"
+        "pdfUrl": "score/s25.pdf",
+        "imageUrls": [
+          "score/img/s25-1.png"
+        ]
       },
       "order": 53
     },
@@ -1189,7 +1349,10 @@
         "htmlUrl": "lyrics/s26.html"
       },
       "score": {
-        "pdfUrl": "score/s26.pdf"
+        "pdfUrl": "score/s26.pdf",
+        "imageUrls": [
+          "score/img/s26-1.png"
+        ]
       },
       "order": 54
     },
@@ -1211,7 +1374,10 @@
         "htmlUrl": "lyrics/s27.html"
       },
       "score": {
-        "pdfUrl": "score/s27.pdf"
+        "pdfUrl": "score/s27.pdf",
+        "imageUrls": [
+          "score/img/s27-1.png"
+        ]
       },
       "order": 55
     },
@@ -1233,7 +1399,10 @@
         "htmlUrl": "lyrics/s28.html"
       },
       "score": {
-        "pdfUrl": "score/s28.pdf"
+        "pdfUrl": "score/s28.pdf",
+        "imageUrls": [
+          "score/img/s28-1.png"
+        ]
       },
       "order": 56
     },
@@ -1255,7 +1424,10 @@
         "htmlUrl": "lyrics/s30.html"
       },
       "score": {
-        "pdfUrl": "score/s30.pdf"
+        "pdfUrl": "score/s30.pdf",
+        "imageUrls": [
+          "score/img/s30-1.png"
+        ]
       },
       "order": 57
     },
@@ -1276,7 +1448,10 @@
         "htmlUrl": "lyrics/s32.html"
       },
       "score": {
-        "pdfUrl": "score/s32.pdf"
+        "pdfUrl": "score/s32.pdf",
+        "imageUrls": [
+          "score/img/s32-1.png"
+        ]
       },
       "order": 58
     },
@@ -1298,7 +1473,10 @@
         "htmlUrl": "lyrics/s32b.html"
       },
       "score": {
-        "pdfUrl": "score/s32b.pdf"
+        "pdfUrl": "score/s32b.pdf",
+        "imageUrls": [
+          "score/img/s32b-1.png"
+        ]
       },
       "order": 59
     },
@@ -1320,7 +1498,10 @@
         "htmlUrl": "lyrics/s33.html"
       },
       "score": {
-        "pdfUrl": "score/s33.pdf"
+        "pdfUrl": "score/s33.pdf",
+        "imageUrls": [
+          "score/img/s33-1.png"
+        ]
       },
       "order": 60
     },
@@ -1342,7 +1523,10 @@
         "htmlUrl": "lyrics/s34.html"
       },
       "score": {
-        "pdfUrl": "score/s34.pdf"
+        "pdfUrl": "score/s34.pdf",
+        "imageUrls": [
+          "score/img/s34-1.png"
+        ]
       },
       "order": 61
     },
@@ -1364,7 +1548,10 @@
         "htmlUrl": "lyrics/s35.html"
       },
       "score": {
-        "pdfUrl": "score/s35.pdf"
+        "pdfUrl": "score/s35.pdf",
+        "imageUrls": [
+          "score/img/s35-1.png"
+        ]
       },
       "order": 62
     },
@@ -1386,7 +1573,10 @@
         "htmlUrl": "lyrics/s36.html"
       },
       "score": {
-        "pdfUrl": "score/s36.pdf"
+        "pdfUrl": "score/s36.pdf",
+        "imageUrls": [
+          "score/img/s36-1.png"
+        ]
       },
       "order": 63
     },
@@ -1408,7 +1598,10 @@
         "htmlUrl": "lyrics/s37.html"
       },
       "score": {
-        "pdfUrl": "score/s37.pdf"
+        "pdfUrl": "score/s37.pdf",
+        "imageUrls": [
+          "score/img/s37-1.png"
+        ]
       },
       "order": 64
     },
@@ -1430,7 +1623,10 @@
         "htmlUrl": "lyrics/s38.html"
       },
       "score": {
-        "pdfUrl": "score/s38.pdf"
+        "pdfUrl": "score/s38.pdf",
+        "imageUrls": [
+          "score/img/s38-1.png"
+        ]
       },
       "order": 65
     },
@@ -1451,7 +1647,11 @@
         "htmlUrl": "lyrics/s39.html"
       },
       "score": {
-        "pdfUrl": "score/s39.pdf"
+        "pdfUrl": "score/s39.pdf",
+        "imageUrls": [
+          "score/img/s39-1.png",
+          "score/img/s39-2.png"
+        ]
       },
       "order": 66
     },
@@ -1473,7 +1673,10 @@
         "htmlUrl": "lyrics/s40.html"
       },
       "score": {
-        "pdfUrl": "score/s40.pdf"
+        "pdfUrl": "score/s40.pdf",
+        "imageUrls": [
+          "score/img/s40-1.png"
+        ]
       },
       "order": 67
     },
@@ -1495,7 +1698,10 @@
         "htmlUrl": "lyrics/s41.html"
       },
       "score": {
-        "pdfUrl": "score/s41.pdf"
+        "pdfUrl": "score/s41.pdf",
+        "imageUrls": [
+          "score/img/s41-1.png"
+        ]
       },
       "order": 68
     },
@@ -1517,7 +1723,10 @@
         "htmlUrl": "lyrics/s42.html"
       },
       "score": {
-        "pdfUrl": "score/s42.pdf"
+        "pdfUrl": "score/s42.pdf",
+        "imageUrls": [
+          "score/img/s42-1.png"
+        ]
       },
       "order": 69
     },
@@ -1539,7 +1748,10 @@
         "htmlUrl": "lyrics/s42b.html"
       },
       "score": {
-        "pdfUrl": "score/s42b.pdf"
+        "pdfUrl": "score/s42b.pdf",
+        "imageUrls": [
+          "score/img/s42b-1.png"
+        ]
       },
       "order": 70
     },
@@ -1561,7 +1773,10 @@
         "htmlUrl": "lyrics/s43.html"
       },
       "score": {
-        "pdfUrl": "score/s43.pdf"
+        "pdfUrl": "score/s43.pdf",
+        "imageUrls": [
+          "score/img/s43-1.png"
+        ]
       },
       "order": 71
     },
@@ -1583,7 +1798,10 @@
         "htmlUrl": "lyrics/s44.html"
       },
       "score": {
-        "pdfUrl": "score/s44.pdf"
+        "pdfUrl": "score/s44.pdf",
+        "imageUrls": [
+          "score/img/s44-1.png"
+        ]
       },
       "order": 72
     },
@@ -1605,7 +1823,10 @@
         "htmlUrl": "lyrics/s45.html"
       },
       "score": {
-        "pdfUrl": "score/s45.pdf"
+        "pdfUrl": "score/s45.pdf",
+        "imageUrls": [
+          "score/img/s45-1.png"
+        ]
       },
       "order": 73
     },
@@ -1626,7 +1847,10 @@
         "htmlUrl": "lyrics/s46.html"
       },
       "score": {
-        "pdfUrl": "score/s46.pdf"
+        "pdfUrl": "score/s46.pdf",
+        "imageUrls": [
+          "score/img/s46-1.png"
+        ]
       },
       "order": 74
     },
@@ -1648,7 +1872,10 @@
         "htmlUrl": "lyrics/s47.html"
       },
       "score": {
-        "pdfUrl": "score/s47.pdf"
+        "pdfUrl": "score/s47.pdf",
+        "imageUrls": [
+          "score/img/s47-1.png"
+        ]
       },
       "order": 75
     },
@@ -1670,7 +1897,10 @@
         "htmlUrl": "lyrics/s48.html"
       },
       "score": {
-        "pdfUrl": "score/s48.pdf"
+        "pdfUrl": "score/s48.pdf",
+        "imageUrls": [
+          "score/img/s48-1.png"
+        ]
       },
       "order": 76
     },
@@ -1691,7 +1921,10 @@
         "htmlUrl": "lyrics/s49.html"
       },
       "score": {
-        "pdfUrl": "score/s49.pdf"
+        "pdfUrl": "score/s49.pdf",
+        "imageUrls": [
+          "score/img/s49-1.png"
+        ]
       },
       "order": 77
     },
@@ -1720,7 +1953,10 @@
         "htmlUrl": "lyrics/s50.html"
       },
       "score": {
-        "pdfUrl": "score/s50.pdf"
+        "pdfUrl": "score/s50.pdf",
+        "imageUrls": [
+          "score/img/s50-1.png"
+        ]
       },
       "order": 78
     },
@@ -1742,7 +1978,10 @@
         "htmlUrl": "lyrics/s51.html"
       },
       "score": {
-        "pdfUrl": "score/s51.pdf"
+        "pdfUrl": "score/s51.pdf",
+        "imageUrls": [
+          "score/img/s51-1.png"
+        ]
       },
       "order": 79
     },
@@ -1764,7 +2003,10 @@
         "htmlUrl": "lyrics/s52.html"
       },
       "score": {
-        "pdfUrl": "score/s52.pdf"
+        "pdfUrl": "score/s52.pdf",
+        "imageUrls": [
+          "score/img/s52-1.png"
+        ]
       },
       "order": 80
     },
@@ -1785,7 +2027,10 @@
         "htmlUrl": "lyrics/s53.html"
       },
       "score": {
-        "pdfUrl": "score/s53.pdf"
+        "pdfUrl": "score/s53.pdf",
+        "imageUrls": [
+          "score/img/s53-1.png"
+        ]
       },
       "order": 81
     },
@@ -1807,7 +2052,10 @@
         "htmlUrl": "lyrics/s53b.html"
       },
       "score": {
-        "pdfUrl": "score/s53b.pdf"
+        "pdfUrl": "score/s53b.pdf",
+        "imageUrls": [
+          "score/img/s53b-1.png"
+        ]
       },
       "order": 82
     },
@@ -1829,7 +2077,10 @@
         "htmlUrl": "lyrics/s54.html"
       },
       "score": {
-        "pdfUrl": "score/s54.pdf"
+        "pdfUrl": "score/s54.pdf",
+        "imageUrls": [
+          "score/img/s54-1.png"
+        ]
       },
       "order": 83
     },
@@ -1851,7 +2102,10 @@
         "htmlUrl": "lyrics/s55.html"
       },
       "score": {
-        "pdfUrl": "score/s55.pdf"
+        "pdfUrl": "score/s55.pdf",
+        "imageUrls": [
+          "score/img/s55-1.png"
+        ]
       },
       "order": 84
     },
@@ -1873,7 +2127,10 @@
         "htmlUrl": "lyrics/s56.html"
       },
       "score": {
-        "pdfUrl": "score/s56.pdf"
+        "pdfUrl": "score/s56.pdf",
+        "imageUrls": [
+          "score/img/s56-1.png"
+        ]
       },
       "order": 85
     },
@@ -1895,7 +2152,10 @@
         "htmlUrl": "lyrics/s57.html"
       },
       "score": {
-        "pdfUrl": "score/s57.pdf"
+        "pdfUrl": "score/s57.pdf",
+        "imageUrls": [
+          "score/img/s57-1.png"
+        ]
       },
       "order": 86
     },
@@ -1917,7 +2177,10 @@
         "htmlUrl": "lyrics/s57b.html"
       },
       "score": {
-        "pdfUrl": "score/s57b.pdf"
+        "pdfUrl": "score/s57b.pdf",
+        "imageUrls": [
+          "score/img/s57b-1.png"
+        ]
       },
       "order": 87
     },
@@ -1939,7 +2202,10 @@
         "htmlUrl": "lyrics/s58.html"
       },
       "score": {
-        "pdfUrl": "score/s58.pdf"
+        "pdfUrl": "score/s58.pdf",
+        "imageUrls": [
+          "score/img/s58-1.png"
+        ]
       },
       "order": 88
     },
@@ -1961,7 +2227,10 @@
         "htmlUrl": "lyrics/s58b.html"
       },
       "score": {
-        "pdfUrl": "score/s58b.pdf"
+        "pdfUrl": "score/s58b.pdf",
+        "imageUrls": [
+          "score/img/s58b-1.png"
+        ]
       },
       "order": 89
     },
@@ -1983,7 +2252,10 @@
         "htmlUrl": "lyrics/s59.html"
       },
       "score": {
-        "pdfUrl": "score/s59.pdf"
+        "pdfUrl": "score/s59.pdf",
+        "imageUrls": [
+          "score/img/s59-1.png"
+        ]
       },
       "order": 90
     },
@@ -2005,7 +2277,10 @@
         "htmlUrl": "lyrics/s60.html"
       },
       "score": {
-        "pdfUrl": "score/s60.pdf"
+        "pdfUrl": "score/s60.pdf",
+        "imageUrls": [
+          "score/img/s60-1.png"
+        ]
       },
       "order": 91
     },
@@ -2027,7 +2302,10 @@
         "htmlUrl": "lyrics/s61.html"
       },
       "score": {
-        "pdfUrl": "score/s61.pdf"
+        "pdfUrl": "score/s61.pdf",
+        "imageUrls": [
+          "score/img/s61-1.png"
+        ]
       },
       "order": 92
     },
@@ -2049,7 +2327,10 @@
         "htmlUrl": "lyrics/s62.html"
       },
       "score": {
-        "pdfUrl": "score/s62.pdf"
+        "pdfUrl": "score/s62.pdf",
+        "imageUrls": [
+          "score/img/s62-1.png"
+        ]
       },
       "order": 93
     },
@@ -2071,7 +2352,10 @@
         "htmlUrl": "lyrics/h01.html"
       },
       "score": {
-        "pdfUrl": "score/h01.pdf"
+        "pdfUrl": "score/h01.pdf",
+        "imageUrls": [
+          "score/img/h01-1.png"
+        ]
       },
       "order": 94
     },
@@ -2093,7 +2377,10 @@
         "htmlUrl": "lyrics/h02.html"
       },
       "score": {
-        "pdfUrl": "score/h02.pdf"
+        "pdfUrl": "score/h02.pdf",
+        "imageUrls": [
+          "score/img/h02-1.png"
+        ]
       },
       "order": 95
     },
@@ -2114,7 +2401,10 @@
         "htmlUrl": "lyrics/h03.html"
       },
       "score": {
-        "pdfUrl": "score/h03.pdf"
+        "pdfUrl": "score/h03.pdf",
+        "imageUrls": [
+          "score/img/h03-1.png"
+        ]
       },
       "order": 96
     },
@@ -2135,7 +2425,10 @@
         "htmlUrl": "lyrics/h04.html"
       },
       "score": {
-        "pdfUrl": "score/h04.pdf"
+        "pdfUrl": "score/h04.pdf",
+        "imageUrls": [
+          "score/img/h04-1.png"
+        ]
       },
       "order": 97
     },
@@ -2157,7 +2450,10 @@
         "htmlUrl": "lyrics/h05.html"
       },
       "score": {
-        "pdfUrl": "score/h05.pdf"
+        "pdfUrl": "score/h05.pdf",
+        "imageUrls": [
+          "score/img/h05-1.png"
+        ]
       },
       "order": 98
     },
@@ -2179,7 +2475,10 @@
         "htmlUrl": "lyrics/h07.html"
       },
       "score": {
-        "pdfUrl": "score/h07.pdf"
+        "pdfUrl": "score/h07.pdf",
+        "imageUrls": [
+          "score/img/h07-1.png"
+        ]
       },
       "order": 99
     },
@@ -2201,7 +2500,10 @@
         "htmlUrl": "lyrics/h08.html"
       },
       "score": {
-        "pdfUrl": "score/h08.pdf"
+        "pdfUrl": "score/h08.pdf",
+        "imageUrls": [
+          "score/img/h08-1.png"
+        ]
       },
       "order": 100
     },
@@ -2223,7 +2525,12 @@
         "htmlUrl": "lyrics/h09.html"
       },
       "score": {
-        "pdfUrl": "score/h09.pdf"
+        "pdfUrl": "score/h09.pdf",
+        "imageUrls": [
+          "score/img/h09-1.png",
+          "score/img/h09-2.png",
+          "score/img/h09-3.png"
+        ]
       },
       "order": 101
     },
@@ -2245,7 +2552,10 @@
         "htmlUrl": "lyrics/h10.html"
       },
       "score": {
-        "pdfUrl": "score/h10.pdf"
+        "pdfUrl": "score/h10.pdf",
+        "imageUrls": [
+          "score/img/h10-1.png"
+        ]
       },
       "order": 102
     },
@@ -2267,7 +2577,10 @@
         "htmlUrl": "lyrics/h10b.html"
       },
       "score": {
-        "pdfUrl": "score/h10b.pdf"
+        "pdfUrl": "score/h10b.pdf",
+        "imageUrls": [
+          "score/img/h10b-1.png"
+        ]
       },
       "order": 103
     },
@@ -2289,7 +2602,10 @@
         "htmlUrl": "lyrics/h11.html"
       },
       "score": {
-        "pdfUrl": "score/h11.pdf"
+        "pdfUrl": "score/h11.pdf",
+        "imageUrls": [
+          "score/img/h11-1.png"
+        ]
       },
       "order": 104
     },
@@ -2311,7 +2627,10 @@
         "htmlUrl": "lyrics/h12.html"
       },
       "score": {
-        "pdfUrl": "score/h12.pdf"
+        "pdfUrl": "score/h12.pdf",
+        "imageUrls": [
+          "score/img/h12-1.png"
+        ]
       },
       "order": 105
     },
@@ -2333,7 +2652,10 @@
         "htmlUrl": "lyrics/h14.html"
       },
       "score": {
-        "pdfUrl": "score/h14.pdf"
+        "pdfUrl": "score/h14.pdf",
+        "imageUrls": [
+          "score/img/h14-1.png"
+        ]
       },
       "order": 106
     },
@@ -2355,7 +2677,10 @@
         "htmlUrl": "lyrics/h15.html"
       },
       "score": {
-        "pdfUrl": "score/h15.pdf"
+        "pdfUrl": "score/h15.pdf",
+        "imageUrls": [
+          "score/img/h15-1.png"
+        ]
       },
       "order": 107
     },
@@ -2377,7 +2702,10 @@
         "htmlUrl": "lyrics/h16.html"
       },
       "score": {
-        "pdfUrl": "score/h16.pdf"
+        "pdfUrl": "score/h16.pdf",
+        "imageUrls": [
+          "score/img/h16-1.png"
+        ]
       },
       "order": 108
     },
@@ -2399,7 +2727,10 @@
         "htmlUrl": "lyrics/h17.html"
       },
       "score": {
-        "pdfUrl": "score/h17.pdf"
+        "pdfUrl": "score/h17.pdf",
+        "imageUrls": [
+          "score/img/h17-1.png"
+        ]
       },
       "order": 109
     },
@@ -2421,7 +2752,10 @@
         "htmlUrl": "lyrics/h18.html"
       },
       "score": {
-        "pdfUrl": "score/h18.pdf"
+        "pdfUrl": "score/h18.pdf",
+        "imageUrls": [
+          "score/img/h18-1.png"
+        ]
       },
       "order": 110
     },
@@ -2443,7 +2777,10 @@
         "htmlUrl": "lyrics/h19.html"
       },
       "score": {
-        "pdfUrl": "score/h19.pdf"
+        "pdfUrl": "score/h19.pdf",
+        "imageUrls": [
+          "score/img/h19-1.png"
+        ]
       },
       "order": 111
     },
@@ -2464,7 +2801,10 @@
         "htmlUrl": "lyrics/h20.html"
       },
       "score": {
-        "pdfUrl": "score/h20.pdf"
+        "pdfUrl": "score/h20.pdf",
+        "imageUrls": [
+          "score/img/h20-1.png"
+        ]
       },
       "order": 112
     },
@@ -2486,7 +2826,10 @@
         "htmlUrl": "lyrics/h20b.html"
       },
       "score": {
-        "pdfUrl": "score/h20b.pdf"
+        "pdfUrl": "score/h20b.pdf",
+        "imageUrls": [
+          "score/img/h20b-1.png"
+        ]
       },
       "order": 113
     },
@@ -2507,7 +2850,10 @@
         "htmlUrl": "lyrics/h21.html"
       },
       "score": {
-        "pdfUrl": "score/h21.pdf"
+        "pdfUrl": "score/h21.pdf",
+        "imageUrls": [
+          "score/img/h21-1.png"
+        ]
       },
       "order": 114
     },
@@ -2535,7 +2881,10 @@
         "htmlUrl": "lyrics/h22.html"
       },
       "score": {
-        "pdfUrl": "score/h22.pdf"
+        "pdfUrl": "score/h22.pdf",
+        "imageUrls": [
+          "score/img/h22-1.png"
+        ]
       },
       "order": 115
     },
@@ -2564,7 +2913,10 @@
         "htmlUrl": "lyrics/h23.html"
       },
       "score": {
-        "pdfUrl": "score/h23.pdf"
+        "pdfUrl": "score/h23.pdf",
+        "imageUrls": [
+          "score/img/h23-1.png"
+        ]
       },
       "order": 116
     },
@@ -2585,7 +2937,10 @@
         "htmlUrl": "lyrics/h24.html"
       },
       "score": {
-        "pdfUrl": "score/h24.pdf"
+        "pdfUrl": "score/h24.pdf",
+        "imageUrls": [
+          "score/img/h24-1.png"
+        ]
       },
       "order": 117
     },
@@ -2607,7 +2962,10 @@
         "htmlUrl": "lyrics/h25.html"
       },
       "score": {
-        "pdfUrl": "score/h25.pdf"
+        "pdfUrl": "score/h25.pdf",
+        "imageUrls": [
+          "score/img/h25-1.png"
+        ]
       },
       "order": 118
     },
@@ -2628,7 +2986,10 @@
         "htmlUrl": "lyrics/h25b.html"
       },
       "score": {
-        "pdfUrl": "score/h25b.pdf"
+        "pdfUrl": "score/h25b.pdf",
+        "imageUrls": [
+          "score/img/h25b-1.png"
+        ]
       },
       "order": 119
     },
@@ -2650,7 +3011,10 @@
         "htmlUrl": "lyrics/h26.html"
       },
       "score": {
-        "pdfUrl": "score/h26.pdf"
+        "pdfUrl": "score/h26.pdf",
+        "imageUrls": [
+          "score/img/h26-1.png"
+        ]
       },
       "order": 120
     },
@@ -2672,7 +3036,10 @@
         "htmlUrl": "lyrics/h27.html"
       },
       "score": {
-        "pdfUrl": "score/h27.pdf"
+        "pdfUrl": "score/h27.pdf",
+        "imageUrls": [
+          "score/img/h27-1.png"
+        ]
       },
       "order": 121
     },
@@ -2693,7 +3060,10 @@
         "htmlUrl": "lyrics/h28.html"
       },
       "score": {
-        "pdfUrl": "score/h28.pdf"
+        "pdfUrl": "score/h28.pdf",
+        "imageUrls": [
+          "score/img/h28-1.png"
+        ]
       },
       "order": 122
     },
@@ -2715,7 +3085,10 @@
         "htmlUrl": "lyrics/h29.html"
       },
       "score": {
-        "pdfUrl": "score/h29.pdf"
+        "pdfUrl": "score/h29.pdf",
+        "imageUrls": [
+          "score/img/h29-1.png"
+        ]
       },
       "order": 123
     },
@@ -2736,7 +3109,10 @@
         "htmlUrl": "lyrics/h30.html"
       },
       "score": {
-        "pdfUrl": "score/h30.pdf"
+        "pdfUrl": "score/h30.pdf",
+        "imageUrls": [
+          "score/img/h30-1.png"
+        ]
       },
       "order": 124
     },
@@ -2757,7 +3133,10 @@
         "htmlUrl": "lyrics/h30b.html"
       },
       "score": {
-        "pdfUrl": "score/h30b.pdf"
+        "pdfUrl": "score/h30b.pdf",
+        "imageUrls": [
+          "score/img/h30b-1.png"
+        ]
       },
       "order": 125
     },
@@ -2779,7 +3158,10 @@
         "htmlUrl": "lyrics/r01.html"
       },
       "score": {
-        "pdfUrl": "score/r01.pdf"
+        "pdfUrl": "score/r01.pdf",
+        "imageUrls": [
+          "score/img/r01-1.png"
+        ]
       },
       "order": 126
     },
@@ -2800,7 +3182,10 @@
         "htmlUrl": "lyrics/r01b.html"
       },
       "score": {
-        "pdfUrl": "score/r01b.pdf"
+        "pdfUrl": "score/r01b.pdf",
+        "imageUrls": [
+          "score/img/r01b-1.png"
+        ]
       },
       "order": 127
     },
@@ -2822,7 +3207,10 @@
         "htmlUrl": "lyrics/r02.html"
       },
       "score": {
-        "pdfUrl": "score/r02.pdf"
+        "pdfUrl": "score/r02.pdf",
+        "imageUrls": [
+          "score/img/r02-1.png"
+        ]
       },
       "order": 128
     },
@@ -2933,7 +3321,10 @@
         "htmlUrl": "lyrics/a000.html"
       },
       "score": {
-        "pdfUrl": "score/a000.pdf"
+        "pdfUrl": "score/a000.pdf",
+        "imageUrls": [
+          "score/img/a000-1.png"
+        ]
       },
       "order": 133
     },
@@ -2955,7 +3346,10 @@
         "htmlUrl": "lyrics/a001.html"
       },
       "score": {
-        "pdfUrl": "score/a001.pdf"
+        "pdfUrl": "score/a001.pdf",
+        "imageUrls": [
+          "score/img/a001-1.png"
+        ]
       },
       "order": 134
     },
@@ -2977,7 +3371,10 @@
         "htmlUrl": "lyrics/a002.html"
       },
       "score": {
-        "pdfUrl": "score/a002.pdf"
+        "pdfUrl": "score/a002.pdf",
+        "imageUrls": [
+          "score/img/a002-1.png"
+        ]
       },
       "order": 135
     },
@@ -2999,7 +3396,10 @@
         "htmlUrl": "lyrics/a003.html"
       },
       "score": {
-        "pdfUrl": "score/a003.pdf"
+        "pdfUrl": "score/a003.pdf",
+        "imageUrls": [
+          "score/img/a003-1.png"
+        ]
       },
       "order": 136
     },
@@ -3018,7 +3418,10 @@
         "htmlUrl": "lyrics/a004.html"
       },
       "score": {
-        "pdfUrl": "score/a004.pdf"
+        "pdfUrl": "score/a004.pdf",
+        "imageUrls": [
+          "score/img/a004-1.png"
+        ]
       },
       "order": 137
     },
@@ -3040,7 +3443,10 @@
         "htmlUrl": "lyrics/a005.html"
       },
       "score": {
-        "pdfUrl": "score/a005.pdf"
+        "pdfUrl": "score/a005.pdf",
+        "imageUrls": [
+          "score/img/a005-1.png"
+        ]
       },
       "order": 138
     },
@@ -3059,7 +3465,10 @@
         "htmlUrl": "lyrics/a006.html"
       },
       "score": {
-        "pdfUrl": "score/a006.pdf"
+        "pdfUrl": "score/a006.pdf",
+        "imageUrls": [
+          "score/img/a006-1.png"
+        ]
       },
       "order": 139
     },
@@ -3081,7 +3490,10 @@
         "htmlUrl": "lyrics/a007.html"
       },
       "score": {
-        "pdfUrl": "score/a007.pdf"
+        "pdfUrl": "score/a007.pdf",
+        "imageUrls": [
+          "score/img/a007-1.png"
+        ]
       },
       "order": 140
     },
@@ -3103,7 +3515,10 @@
         "htmlUrl": "lyrics/a008.html"
       },
       "score": {
-        "pdfUrl": "score/a008.pdf"
+        "pdfUrl": "score/a008.pdf",
+        "imageUrls": [
+          "score/img/a008-1.png"
+        ]
       },
       "order": 141
     },
@@ -3124,7 +3539,10 @@
         "htmlUrl": "lyrics/a009.html"
       },
       "score": {
-        "pdfUrl": "score/a009.pdf"
+        "pdfUrl": "score/a009.pdf",
+        "imageUrls": [
+          "score/img/a009-1.png"
+        ]
       },
       "order": 142
     },
@@ -3164,7 +3582,10 @@
         "htmlUrl": "lyrics/a011.html"
       },
       "score": {
-        "pdfUrl": "score/a011.pdf"
+        "pdfUrl": "score/a011.pdf",
+        "imageUrls": [
+          "score/img/a011-1.png"
+        ]
       },
       "order": 144
     },
@@ -3185,7 +3606,10 @@
         "htmlUrl": "lyrics/a012.html"
       },
       "score": {
-        "pdfUrl": "score/a012.pdf"
+        "pdfUrl": "score/a012.pdf",
+        "imageUrls": [
+          "score/img/a012-1.png"
+        ]
       },
       "order": 145
     },
@@ -3204,7 +3628,10 @@
         "htmlUrl": "lyrics/a013.html"
       },
       "score": {
-        "pdfUrl": "score/a013.pdf"
+        "pdfUrl": "score/a013.pdf",
+        "imageUrls": [
+          "score/img/a013-1.png"
+        ]
       },
       "order": 146
     },
@@ -3226,7 +3653,10 @@
         "htmlUrl": "lyrics/a022.html"
       },
       "score": {
-        "pdfUrl": "score/a022.pdf"
+        "pdfUrl": "score/a022.pdf",
+        "imageUrls": [
+          "score/img/a022-1.png"
+        ]
       },
       "order": 147
     },
@@ -3247,7 +3677,10 @@
         "htmlUrl": "lyrics/a023.html"
       },
       "score": {
-        "pdfUrl": "score/a023.pdf"
+        "pdfUrl": "score/a023.pdf",
+        "imageUrls": [
+          "score/img/a023-1.png"
+        ]
       },
       "order": 148
     },
@@ -3269,7 +3702,10 @@
         "htmlUrl": "lyrics/a025.html"
       },
       "score": {
-        "pdfUrl": "score/a025.pdf"
+        "pdfUrl": "score/a025.pdf",
+        "imageUrls": [
+          "score/img/a025-1.png"
+        ]
       },
       "order": 149
     },
@@ -3290,7 +3726,10 @@
         "htmlUrl": "lyrics/a026.html"
       },
       "score": {
-        "pdfUrl": "score/a026.pdf"
+        "pdfUrl": "score/a026.pdf",
+        "imageUrls": [
+          "score/img/a026-1.png"
+        ]
       },
       "order": 150
     },
@@ -3309,7 +3748,10 @@
         "htmlUrl": "lyrics/a029.html"
       },
       "score": {
-        "pdfUrl": "score/a029.pdf"
+        "pdfUrl": "score/a029.pdf",
+        "imageUrls": [
+          "score/img/a029-1.png"
+        ]
       },
       "order": 151
     },
@@ -3328,7 +3770,10 @@
         "htmlUrl": "lyrics/a054.html"
       },
       "score": {
-        "pdfUrl": "score/a054.pdf"
+        "pdfUrl": "score/a054.pdf",
+        "imageUrls": [
+          "score/img/a054-1.png"
+        ]
       },
       "order": 152
     }

@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { scoreImageUrls } = require('./score-images');
 
 const root = __dirname;
 const manifestPath = path.join(root, 'manifest.json');
@@ -206,7 +207,10 @@ const songs = files.map((name, index) => {
       defaultSource: (current.audio && current.audio.defaultSource) || 'vocal',
     },
     lyrics: { htmlUrl: `lyrics/${id}.html` },
-    score: { pdfUrl: `score/${id}.pdf` },
+    score: {
+      pdfUrl: `score/${id}.pdf`,
+      ...(scoreImageUrls(id).length > 0 ? { imageUrls: scoreImageUrls(id) } : {}),
+    },
     order: index + 1,
   };
 });

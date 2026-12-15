@@ -18,6 +18,17 @@
 - `lyrics/<songId>.html`
 - `lyrics/_template.v2.html`
 - `score/<songId>.pdf`
+- `score/img/<songId>-<ページ>.png`（楽譜PDFを画像にしたもの。アプリの再生画面で使う）
+
+## 楽譜の画像
+
+楽譜PDFを追加・差し替えたら、画像を作り直して manifest に載せる:
+
+```bash
+bash render-score-images.sh        # 新しくなったPDFだけ（--all で全部）
+```
+
+必要なもの: pdftoppm（poppler-utils と、日本語用の poppler-data）と pngquant。
 
 ## manifest 再生成
 
