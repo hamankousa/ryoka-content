@@ -9,7 +9,8 @@
 
 ## ファイル
 
-- `manifest.json`
+- `manifest.v2.json`（アプリが読む曲一覧。実在するファイルだけを、大きさとハッシュ付きで載せる）
+- `manifest.json`（古い形式の曲一覧。すでに入っている古いアプリのために残す）
 - `rebuild-manifest.js`
 - `docs/lyrics-html-structure-v2.md`
 - `audio/vocal/<songId>.mp3`
@@ -22,7 +23,7 @@
 
 ## 楽譜の画像
 
-楽譜PDFを追加・差し替えたら、画像を作り直して manifest に載せる:
+楽譜PDFを追加・差し替えたら、画像を作り直して manifest に載せる（最後に `rebuild-manifest.js` を呼ぶ）:
 
 ```bash
 bash render-score-images.sh        # 新しくなったPDFだけ（--all で全部）
@@ -36,8 +37,16 @@ bash render-score-images.sh        # 新しくなったPDFだけ（--all で全�
 node rebuild-manifest.js
 ```
 
+`manifest.v2.json` と `manifest.json` の両方を作り直す。音源・歌詞・楽譜を足したり差し替えたりしたら、必ず実行する。
+
 再生成時のルール:
 
+- `manifest.v2.json` には実在するファイルだけを載せ、各ファイルの `sizeBytes` と `sha256` を付ける。
+  - 歌（`vocalMp3Url`）・ピアノ（`pianoMp3Url`）・楽譜（`pdfUrl` / `imageUrls`）がない曲は、その項目を省く。アプリは「ありません」と表示する。
+  - 載せなかったファイルは、実行したときに一覧で表示される。
+- `manifest.json` は古いアプリ用。古いアプリは4つの URL（歌・ピアノ・歌詞・楽譜PDF）がそろっていないと曲一覧ごと読めなくなるため、ファイルがなくても URL を載せたままにする。
+- `updatedAt` は、その曲のファイル（追加・削除・中身の変化）が変わったときだけ、実行した時刻に進む。変わっていなければ前の値を保つ（取り直したばかりのフォルダで実行しても、全曲が「更新あり」にならない）。
+- `version` は、どちらかの一覧が変わったときだけ、実行した日付になる。
 - `title`: `body` の2行目
 - `yearLabel`: `body` の1行目
 - `credits`: 3行目以降の作歌/作曲者行（歌詞開始前まで）

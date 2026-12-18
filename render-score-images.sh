@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Turn each score PDF into page images (score/img/<songId>-<page>.png) for the app,
-# then list them in manifest.json (score.imageUrls).
+# then list them in the manifests (score.imageUrls) by rebuilding them.
 #
 # Needs: pdftoppm (poppler-utils + poppler-data for the Japanese text) and pngquant.
 #   Ubuntu: sudo apt install poppler-utils poppler-data pngquant
@@ -33,4 +33,4 @@ for pdf in score/*.pdf; do
   echo "$id: $pages page(s)"
 done
 
-node update-score-images.js
+node rebuild-manifest.js

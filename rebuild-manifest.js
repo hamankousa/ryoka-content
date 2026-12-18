@@ -1,14 +1,33 @@
+// Rebuilds the song lists the app reads:
+//
+// - manifest.v2.json: what the app reads from now on. Lists only files that exist, each with
+//   its size and SHA-256, so the app can check a download and skip a song's missing parts
+//   (no vocal, no piano, no score).
+// - manifest.json: the older format, kept for app builds already installed. Those require every
+//   URL (vocal, piano, lyrics, score PDF) on every song and stop loading the whole list when one
+//   is missing, so this file keeps naming them even when the file does not exist.
+//
+// updatedAt of a song only moves when its files change (a file added, removed or with other
+// content), so rebuilding on a fresh checkout does not mark every song as updated in the app.
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 const { scoreImageUrls } = require('./score-images');
 
 const root = __dirname;
 const manifestPath = path.join(root, 'manifest.json');
+const manifestV2Path = path.join(root, 'manifest.v2.json');
 const lyricsDir = path.join(root, 'lyrics');
 const vocalDir = path.join(root, 'audio', 'vocal');
 
-const existing = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+const readJsonIfExists = (filePath) =>
+  fs.existsSync(filePath) ? JSON.parse(fs.readFileSync(filePath, 'utf8')) : null;
+
+const existing = readJsonIfExists(manifestPath) || { songs: [] };
 const existingMap = new Map((existing.songs || []).map((song) => [song.id, song]));
+const existingV2 = readJsonIfExists(manifestV2Path);
+const existingV2Map = new Map(((existingV2 && existingV2.songs) || []).map((song) => [song.id, song]));
+const nowIso = new Date().toISOString();
 
 const eraOrder = ['m', 't', 's', 'h', 'r', 'a'];
 const eraRank = (id) => {
@@ -181,9 +200,69 @@ files.sort((leftName, rightName) => {
   return left.localeCompare(right, 'ja');
 });
 
+// A file of this folder, given as a path relative to it (as the manifest lists it).
+// Returns its size and hash, or null when it is not there.
+const describeFile = (relativePath) => {
+  if (typeof relativePath !== 'string' || /^[a-z][a-z0-9+.-]*:|^\/|(^|\/)\.\.(\/|$)/i.test(relativePath)) {
+    return null;
+  }
+  const fullPath = path.join(root, relativePath);
+  if (!fs.existsSync(fullPath) || !fs.statSync(fullPath).isFile()) {
+    return null;
+  }
+  const bytes = fs.readFileSync(fullPath);
+  if (bytes.length === 0) {
+    return null;
+  }
+  return {
+    sizeBytes: bytes.length,
+    sha256: crypto.createHash('sha256').update(bytes).digest('hex'),
+  };
+};
+
+const missing = [];
+const describeOrNote = (id, relativePath) => {
+  const info = describeFile(relativePath);
+  if (!info) {
+    missing.push(`${id}: ${relativePath}`);
+  }
+  return info;
+};
+
+// Every file of a song with its content, to see whether anything changed since the last build.
+const fingerprint = (song) => {
+  const entries = [];
+  const add = (url, sha256) => {
+    if (url) entries.push(`${url}=${sha256 || ''}`);
+  };
+  const audio = song.audio || {};
+  add(audio.vocalMp3Url, audio.vocalSha256);
+  add(audio.pianoMp3Url, audio.pianoSha256);
+  for (const alternate of audio.vocalAlternates || []) add(alternate.mp3Url, alternate.sha256);
+  add(song.lyrics && song.lyrics.htmlUrl, song.lyrics && song.lyrics.sha256);
+  const score = song.score || {};
+  add(score.pdfUrl, score.sha256);
+  (score.imageUrls || []).forEach((url, index) => add(url, (score.imageSha256 || [])[index]));
+  return entries.sort().join('\n');
+};
+
+const pickUpdatedAt = (id, nextSong) => {
+  const previousV2 = existingV2Map.get(id);
+  if (previousV2) {
+    return fingerprint(previousV2) === fingerprint(nextSong) ? previousV2.updatedAt : nowIso;
+  }
+  // First build with file hashes: keep the date the song already had.
+  const previous = existingMap.get(id);
+  if (previous && previous.updatedAt) {
+    return previous.updatedAt;
+  }
+  return nowIso;
+};
+
 const songs = files.map((name, index) => {
   const id = path.basename(name, '.html');
   const current = existingMap.get(id) || {};
+  const currentAudio = current.audio || {};
   const html = fs.readFileSync(path.join(lyricsDir, name), 'utf8');
   const v2 = parseV2Metadata(html);
   const v1 = parseV1Metadata(html, id);
@@ -191,34 +270,99 @@ const songs = files.map((name, index) => {
   const title = v2 ? v2.title || v1.title : v1.title;
   const credits = v2 ? v2.credits : v1.credits;
 
-  const stat = fs.statSync(path.join(lyricsDir, name));
-  const vocalAlternates = collectVocalAlternates(id);
+  const vocalUrl = currentAudio.vocalMp3Url || `audio/vocal/${id}.mp3`;
+  const pianoUrl = currentAudio.pianoMp3Url || `audio/piano/${id}.midi`;
+  const lyricsUrl = `lyrics/${id}.html`;
+  const pdfUrl = `score/${id}.pdf`;
+  const imageUrls = scoreImageUrls(id);
 
-  return {
+  const vocal = describeOrNote(id, vocalUrl);
+  const piano = describeOrNote(id, pianoUrl);
+  const lyrics = describeFile(lyricsUrl);
+  const pdf = describeOrNote(id, pdfUrl);
+  const images = imageUrls.map((url) => describeFile(url));
+  const vocalAlternates = collectVocalAlternates(id)
+    .map((alternate) => ({ alternate, info: describeFile(alternate.mp3Url) }))
+    .filter(({ info }) => info)
+    .map(({ alternate, info }) => ({ ...alternate, ...info }));
+
+  const wantedSource = currentAudio.defaultSource || 'vocal';
+  const available = { vocal: Boolean(vocal), piano: Boolean(piano) };
+  const defaultSource = available[wantedSource]
+    ? wantedSource
+    : available.vocal
+      ? 'vocal'
+      : available.piano
+        ? 'piano'
+        : undefined;
+
+  const v2Song = {
     id,
     title,
     yearLabel,
     credits,
-    updatedAt: new Date(stat.mtimeMs).toISOString().replace('.000Z', 'Z'),
+    updatedAt: '',
     audio: {
-      vocalMp3Url: (current.audio && current.audio.vocalMp3Url) || `audio/vocal/${id}.mp3`,
-      pianoMp3Url: (current.audio && current.audio.pianoMp3Url) || `audio/piano/${id}.midi`,
+      ...(vocal ? { vocalMp3Url: vocalUrl, vocalSizeBytes: vocal.sizeBytes, vocalSha256: vocal.sha256 } : {}),
+      ...(piano ? { pianoMp3Url: pianoUrl, pianoSizeBytes: piano.sizeBytes, pianoSha256: piano.sha256 } : {}),
       ...(vocalAlternates.length > 0 ? { vocalAlternates } : {}),
-      defaultSource: (current.audio && current.audio.defaultSource) || 'vocal',
+      ...(defaultSource ? { defaultSource } : {}),
     },
-    lyrics: { htmlUrl: `lyrics/${id}.html` },
+    lyrics: { htmlUrl: lyricsUrl, ...lyrics },
     score: {
-      pdfUrl: `score/${id}.pdf`,
-      ...(scoreImageUrls(id).length > 0 ? { imageUrls: scoreImageUrls(id) } : {}),
+      ...(pdf ? { pdfUrl, sizeBytes: pdf.sizeBytes, sha256: pdf.sha256 } : {}),
+      ...(imageUrls.length > 0 && images.every(Boolean)
+        ? {
+            imageUrls,
+            imageSizeBytes: images.map((info) => info.sizeBytes),
+            imageSha256: images.map((info) => info.sha256),
+          }
+        : {}),
     },
     order: index + 1,
   };
+  v2Song.updatedAt = pickUpdatedAt(id, v2Song);
+
+  // The older format: every URL present, as installed app builds require.
+  const legacySong = {
+    id,
+    title,
+    yearLabel,
+    credits,
+    updatedAt: v2Song.updatedAt,
+    audio: {
+      vocalMp3Url: vocalUrl,
+      pianoMp3Url: pianoUrl,
+      ...(vocalAlternates.length > 0
+        ? { vocalAlternates: vocalAlternates.map(({ id: altId, label, mp3Url }) => ({ id: altId, label, mp3Url })) }
+        : {}),
+      defaultSource: currentAudio.defaultSource || 'vocal',
+    },
+    lyrics: { htmlUrl: lyricsUrl },
+    score: {
+      pdfUrl,
+      ...(v2Song.score.imageUrls ? { imageUrls: v2Song.score.imageUrls } : {}),
+    },
+    order: index + 1,
+  };
+
+  return { v2Song, legacySong };
 });
 
-const nextManifest = {
-  version: new Date().toISOString().slice(0, 10),
-  songs,
-};
+const v2Songs = songs.map(({ v2Song }) => v2Song);
+const legacySongs = songs.map(({ legacySong }) => legacySong);
 
-fs.writeFileSync(manifestPath, JSON.stringify(nextManifest, null, 2) + '\n', 'utf8');
-console.log(`Updated manifest.json with ${songs.length} songs.`);
+// The data version only moves when something in the list changed.
+const unchanged =
+  existingV2 &&
+  JSON.stringify(existingV2.songs) === JSON.stringify(v2Songs) &&
+  JSON.stringify(existing.songs) === JSON.stringify(legacySongs);
+const version = unchanged ? existingV2.version : nowIso.slice(0, 10);
+
+fs.writeFileSync(manifestV2Path, JSON.stringify({ version, songs: v2Songs }, null, 2) + '\n', 'utf8');
+fs.writeFileSync(manifestPath, JSON.stringify({ version, songs: legacySongs }, null, 2) + '\n', 'utf8');
+console.log(`Updated manifest.v2.json and manifest.json with ${songs.length} songs (version ${version}).`);
+if (missing.length > 0) {
+  console.log(`Not in manifest.v2.json (no such file): ${missing.length}`);
+  for (const line of missing) console.log(`  ${line}`);
+}

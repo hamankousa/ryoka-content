@@ -1,0 +1,5769 @@
+{
+  "version": "2026-12-18",
+  "songs": [
+    {
+      "id": "m40",
+      "title": "一帯ゆるき",
+      "yearLabel": "明治四十年寮歌",
+      "credits": [
+        "田中義麿君 作歌",
+        "高松正信君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.034Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/m40.mp3",
+        "vocalSizeBytes": 1603323,
+        "vocalSha256": "a171951c25bd1faf92ec5971687ffffd298cefcb39ce763e99709338e08edbc9",
+        "pianoMp3Url": "audio/piano/m40.midi",
+        "pianoSizeBytes": 1835,
+        "pianoSha256": "336ea0a7e6199efbf20f95c87c8147eff0329ae10c4ba29c216579d31604938e",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/m40.html",
+        "sizeBytes": 12530,
+        "sha256": "593f0e5b80928d341b3dacad7c1d5d66a7fc826a1e6480a29084501c4c88e9f5"
+      },
+      "score": {
+        "pdfUrl": "score/m40.pdf",
+        "sizeBytes": 155956,
+        "sha256": "a184223a6886c1fee8b85429e858c0de90c2121723b14b5a78c2fee39ef17590",
+        "imageUrls": [
+          "score/img/m40-1.png"
+        ],
+        "imageSizeBytes": [
+          61572
+        ],
+        "imageSha256": [
+          "51ff724989571c0082a4ac3fbc6bd491557b5b5507a6b8f165eef561bdb7df37"
+        ]
+      },
+      "order": 1
+    },
+    {
+      "id": "m41",
+      "title": "太虚の齢",
+      "yearLabel": "明治四十一年寮歌",
+      "credits": [
+        "田中義麿君 作歌",
+        "早川直瀬君・前川徳次郎君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.035Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/m41.mp3",
+        "vocalSizeBytes": 2123682,
+        "vocalSha256": "dfc0af09ccebdb53af9f39c779f8f58765426ce5ce4d681a3218850af689c13a",
+        "pianoMp3Url": "audio/piano/m41.midi",
+        "pianoSizeBytes": 1423,
+        "pianoSha256": "61ca5d45f88d25ed6e1c0e3898c8c700dfb94d1d57e3dba01648d6fcfb85c1fb",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/m41.html",
+        "sizeBytes": 12038,
+        "sha256": "f206423afea97d3b8125e136112a5be8d1a116cce6f811898f2e772c8218c324"
+      },
+      "score": {
+        "pdfUrl": "score/m41.pdf",
+        "sizeBytes": 143595,
+        "sha256": "89d4ebb7ad6b886ad2c6d95972021f888bae52ced6f671d5f577a3d8161860d4",
+        "imageUrls": [
+          "score/img/m41-1.png"
+        ],
+        "imageSizeBytes": [
+          54733
+        ],
+        "imageSha256": [
+          "61664b63dee0b3e0386047cfa3c84d43827a1f9cc70f7e7a4ba9b3c4424b8f6f"
+        ]
+      },
+      "order": 2
+    },
+    {
+      "id": "m42",
+      "title": "希望の光",
+      "yearLabel": "明治四十二年寮歌",
+      "credits": [
+        "加藤茂雄君 作歌",
+        "金原善知君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.037Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/m42.mp3",
+        "vocalSizeBytes": 1460799,
+        "vocalSha256": "f83abed29f2c163a396ae3382bb7afb48c85d8cdf817ad48fe38972b240745b2",
+        "pianoMp3Url": "audio/piano/m42.midi",
+        "pianoSizeBytes": 1378,
+        "pianoSha256": "87003eb2fda213e9eda99e4945f4a5b3be0bd953b424069de9c956ad323b3217",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/m42.html",
+        "sizeBytes": 12729,
+        "sha256": "467811e006998f55ca4334c4cdd50fa1c3bb6846f3ea6e7db959b2a8eae655b1"
+      },
+      "score": {
+        "pdfUrl": "score/m42.pdf",
+        "sizeBytes": 133857,
+        "sha256": "83009616c15c810d328a31b6e80d523fad1497b3896d59708d9374b2a3ef1a71",
+        "imageUrls": [
+          "score/img/m42-1.png"
+        ],
+        "imageSizeBytes": [
+          54921
+        ],
+        "imageSha256": [
+          "db24b5595c6361325da9717a5245c6d61daa266679a26ff29a107a583c372196"
+        ]
+      },
+      "order": 3
+    },
+    {
+      "id": "m43",
+      "title": "帝都を北に",
+      "yearLabel": "明治四十三年寮歌",
+      "credits": [
+        "谷村愛之助君 作歌",
+        "柳沢秀雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.037Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/m43.mp3",
+        "vocalSizeBytes": 1714918,
+        "vocalSha256": "6ba09489330065a45007049cfdeb7bad9c87b7b1f97568b7958c76105382d786",
+        "pianoMp3Url": "audio/piano/m43.midi",
+        "pianoSizeBytes": 1377,
+        "pianoSha256": "71e76fb1502483d27348f463e20c5ba4101a5ba7401278047b9c7a6a92e07b76",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/m43.html",
+        "sizeBytes": 13093,
+        "sha256": "9b47f2e289a79af454179c2b9d848518f0f23462b358907fe480a30d2a10567e"
+      },
+      "score": {
+        "pdfUrl": "score/m43.pdf",
+        "sizeBytes": 139620,
+        "sha256": "8a23ea5667218df05febe57a7a1e4fddcb416992164458c072cf390964027625",
+        "imageUrls": [
+          "score/img/m43-1.png"
+        ],
+        "imageSizeBytes": [
+          52330
+        ],
+        "imageSha256": [
+          "14053470f94abff93b7318c0bc74aa3fc25a79fb5c2b1c67a3b053453cf0b1ee"
+        ]
+      },
+      "order": 4
+    },
+    {
+      "id": "m44",
+      "title": "藻岩の緑",
+      "yearLabel": "明治四十四年寮歌",
+      "credits": [
+        "松山茂助君 作歌",
+        "柳沢秀雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.039Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/m44.mp3",
+        "vocalSizeBytes": 4776051,
+        "vocalSha256": "0f582b37b36cf7e987adcc3d0b6cd6684bab686c1edd87959cf59e9112c75e33",
+        "pianoMp3Url": "audio/piano/m44.midi",
+        "pianoSizeBytes": 1354,
+        "pianoSha256": "6d70804b08ff7cfe14aca0b0b560221401138cddde8beaea44ccd1808d3a368a",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/m44.html",
+        "sizeBytes": 12858,
+        "sha256": "d71e6b865c887b53563dde25d770957bda2f720843d6839c6fbc0b29767ac624"
+      },
+      "score": {
+        "pdfUrl": "score/m44.pdf",
+        "sizeBytes": 132619,
+        "sha256": "1ce437fcbc5aef4c3c318f12daa5a561cbcf3aaa16a8de6d84f21d122a66f3e0",
+        "imageUrls": [
+          "score/img/m44-1.png"
+        ],
+        "imageSizeBytes": [
+          54670
+        ],
+        "imageSha256": [
+          "a213572450af8192146118f0ae51544eae71fdbf1ba4a29b24939401d8386712"
+        ]
+      },
+      "order": 5
+    },
+    {
+      "id": "m45",
+      "title": "都ぞ弥生",
+      "yearLabel": "明治四十五年寮歌",
+      "credits": [
+        "横山芳介君 作歌",
+        "赤木顕次君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.040Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/m45.mp3",
+        "vocalSizeBytes": 2776116,
+        "vocalSha256": "8d541fa46bcf6d3254b6c77ba4a39501e79c3f58ee6867df273a070fd41962e6",
+        "pianoMp3Url": "audio/piano/m45.midi",
+        "pianoSizeBytes": 2487,
+        "pianoSha256": "46ba5931ea59bd4b7ec0e12eaa321c74ecf9c4ab72ff44e71c000555cebe4872",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/m45.html",
+        "sizeBytes": 15139,
+        "sha256": "42083cb0bb97c64fd974f19aa8d4ec8a89edde92e7d884dd186d632266490490"
+      },
+      "score": {
+        "pdfUrl": "score/m45.pdf",
+        "sizeBytes": 154128,
+        "sha256": "b946ed0140bccce3b93c8783de29cf7530fce473e142b1e7eac388f354c38557",
+        "imageUrls": [
+          "score/img/m45-1.png"
+        ],
+        "imageSizeBytes": [
+          93322
+        ],
+        "imageSha256": [
+          "de3c5b836e498a3ca1593e0d370ceecece408cf6e62e0a483e05f454dd1c6c6c"
+        ]
+      },
+      "order": 6
+    },
+    {
+      "id": "t02",
+      "title": "幾世幾年",
+      "yearLabel": "大正二年寮歌",
+      "credits": [
+        "木原均君 作歌",
+        "柳沢秀雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.124Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t02.mp3",
+        "vocalSizeBytes": 1706141,
+        "vocalSha256": "077a07043b097a0865bd2fccda28a1e50b46c56d21426e8986c57d2513271c9e",
+        "pianoMp3Url": "audio/piano/t02.midi",
+        "pianoSizeBytes": 1443,
+        "pianoSha256": "f2fcb85c114270cc51852f89d8aad57789466b18049937236b12ca08457662b9",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t02.html",
+        "sizeBytes": 10601,
+        "sha256": "e7be092b173ce4c0bf6c64a5e300a96d9c3906887f479686e99e6e40b797a0f7"
+      },
+      "score": {
+        "pdfUrl": "score/t02.pdf",
+        "sizeBytes": 135881,
+        "sha256": "e06e3e55fe8b48fe867a48c1a717588625316fe1532ba50b855a705c5bd007ba",
+        "imageUrls": [
+          "score/img/t02-1.png"
+        ],
+        "imageSizeBytes": [
+          53595
+        ],
+        "imageSha256": [
+          "c0a957d808d894d3555a7430e8eddfd0113522bb05a346817b95d86b6889e761"
+        ]
+      },
+      "order": 7
+    },
+    {
+      "id": "t03",
+      "title": "我が運命こそ",
+      "yearLabel": "大正三年寮歌",
+      "credits": [
+        "樋口桜五君 作歌",
+        "赤木顕次君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.125Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t03.mp3",
+        "vocalSizeBytes": 2397027,
+        "vocalSha256": "6e934402d5dce51c9e2e8fa17389782f7328d4325101fdd1425f27324a51214a",
+        "pianoMp3Url": "audio/piano/t03.midi",
+        "pianoSizeBytes": 1455,
+        "pianoSha256": "4224c3ddc89ffeadad2e8e13e9f74929685b343b88507bff8fedf9f9496e5724",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t03.html",
+        "sizeBytes": 9382,
+        "sha256": "652369f67bc03f34facf58737d79a073d02db85cbaff5a8e6cebb46958c64d0e"
+      },
+      "score": {
+        "pdfUrl": "score/t03.pdf",
+        "sizeBytes": 134825,
+        "sha256": "2b52fdb663708ce717fd3cfb733c60f97d7579e49994e2550e1f4e68d0359133",
+        "imageUrls": [
+          "score/img/t03-1.png"
+        ],
+        "imageSizeBytes": [
+          53001
+        ],
+        "imageSha256": [
+          "d9ca72a92d13202926073cd7ae2bb9e86570927c7fb202f0a4703813f6802e0a"
+        ]
+      },
+      "order": 8
+    },
+    {
+      "id": "t04",
+      "title": "時轍乾坤に",
+      "yearLabel": "大正四年寮歌",
+      "credits": [
+        "沢田退蔵君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.126Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t04.mp3",
+        "vocalSizeBytes": 2552926,
+        "vocalSha256": "20a8e641fed69a1c2f8a76d5e36e9367e06c7b3be5b80f68cc2e7b3fe151a40a",
+        "pianoMp3Url": "audio/piano/t04.midi",
+        "pianoSizeBytes": 1315,
+        "pianoSha256": "f467c760ab73939f36f4dfdf0a5f18db231722edf4da89083237cea9ac4a062b",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t04.html",
+        "sizeBytes": 12369,
+        "sha256": "3c4b41e97ac986ce85592d8206811747de871694f482594dd6faf34802068310"
+      },
+      "score": {
+        "pdfUrl": "score/t04.pdf",
+        "sizeBytes": 136551,
+        "sha256": "0b6589ee18c8f879b3619ecf31697ab3f0b6c99454fdd92d859f1a283f8f7987",
+        "imageUrls": [
+          "score/img/t04-1.png"
+        ],
+        "imageSizeBytes": [
+          52902
+        ],
+        "imageSha256": [
+          "0bc04f23d40862d7bbae2a52b61f514153ca7146a526e636ba4c7370de670976"
+        ]
+      },
+      "order": 9
+    },
+    {
+      "id": "t05",
+      "title": "穹蒼高く",
+      "yearLabel": "大正五年南寮々歌",
+      "credits": [
+        "長崎次郎君 作歌",
+        "黒住須賀夫君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.127Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t05.mp3",
+        "vocalSizeBytes": 1949811,
+        "vocalSha256": "ddfcb24d24cb868cb382c5d7bb3489ef2788c7ad3ad7942eea50cae9ec469b0f",
+        "pianoMp3Url": "audio/piano/t05.midi",
+        "pianoSizeBytes": 1951,
+        "pianoSha256": "e7b226a3a62c3edd5f281081176c797a3a5f65937a8f3a3277cd95352ebfe062",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t05.html",
+        "sizeBytes": 11549,
+        "sha256": "6587843476d0fd2d23d8670e1a7f5d615c49466fe6d418a86d13f7eef0ef59da"
+      },
+      "score": {
+        "pdfUrl": "score/t05.pdf",
+        "sizeBytes": 157408,
+        "sha256": "3693733e6b37c4b4618993ec7721c76a92782bcc99d564dc9126dcf55646b1f6",
+        "imageUrls": [
+          "score/img/t05-1.png"
+        ],
+        "imageSizeBytes": [
+          62771
+        ],
+        "imageSha256": [
+          "c1cf8408cffcc8d58cb5f558c80b99f7fa0573ecebf4410c9042f8c7e383f1d2"
+        ]
+      },
+      "order": 10
+    },
+    {
+      "id": "t05b",
+      "title": "荒潮繞る",
+      "yearLabel": "大正五年北寮々歌",
+      "credits": [
+        "桜井芳次郎君 作歌",
+        "橋本吉郎君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.128Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t05b.mp3",
+        "vocalSizeBytes": 2970467,
+        "vocalSha256": "0ce0d59c51a25cfb16cffd644a8d4d647a8bf6f3745b45d3cacb113d92b83fab",
+        "pianoMp3Url": "audio/piano/t05b.midi",
+        "pianoSizeBytes": 984,
+        "pianoSha256": "a8ab461ce0a0533b2ff71c7930d57d59f51f96bf8fdd63b3290bf177566eb70f",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t05b.html",
+        "sizeBytes": 10867,
+        "sha256": "e4a4bcd11df09bafb03acfe02c2b96a8c4947044a8d5687dd5d810fe9600c6e2"
+      },
+      "score": {
+        "pdfUrl": "score/t05b.pdf",
+        "sizeBytes": 129019,
+        "sha256": "b8b171d90206227fdf332883e20bc71c84c53e53d7e74a10ea6aaf5e2c92c8d4",
+        "imageUrls": [
+          "score/img/t05b-1.png"
+        ],
+        "imageSizeBytes": [
+          43441
+        ],
+        "imageSha256": [
+          "d68dbd19820e63535ac7d5cbcf65db6a011550e649b4a721883dd0d503d72c64"
+        ]
+      },
+      "order": 11
+    },
+    {
+      "id": "t06",
+      "title": "魔神の呪",
+      "yearLabel": "大正六年寮歌",
+      "credits": [
+        "佐藤惣之助君 作歌",
+        "植村泰二君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.130Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t06.mp3",
+        "vocalSizeBytes": 3235036,
+        "vocalSha256": "7bac2586ca572d0b4135d557d91bd25cf50caec8327b23c6215497cd073a3bbe",
+        "pianoMp3Url": "audio/piano/t06.midi",
+        "pianoSizeBytes": 1363,
+        "pianoSha256": "51efec34d9c18a94e3f0098853d048b0ed48f793410245aeda533338415d4080",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t06.html",
+        "sizeBytes": 12818,
+        "sha256": "2ca73b3a02ac9873fc8d7342317a818e35a268f29961dafd7ad324012c2708e6"
+      },
+      "score": {
+        "pdfUrl": "score/t06.pdf",
+        "sizeBytes": 140163,
+        "sha256": "19fc872ef065a8c87ca917b3b47113c5bace4cc58e5ad01314255627e6325b38",
+        "imageUrls": [
+          "score/img/t06-1.png"
+        ],
+        "imageSizeBytes": [
+          53070
+        ],
+        "imageSha256": [
+          "02c4ebf9e74291750081f1477064036d1c81b65ec546e85904878a9b04b5b697"
+        ]
+      },
+      "order": 12
+    },
+    {
+      "id": "t07",
+      "title": "花を褥",
+      "yearLabel": "大正七年寮歌",
+      "credits": [
+        "松本五六君 作歌",
+        "峰秀雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.131Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t07.mp3",
+        "vocalSizeBytes": 1016508,
+        "vocalSha256": "8e31ecd1e1569c73e8854a6d92823533e9c7a574f9fbfc40d9b683277f7a94d1",
+        "pianoMp3Url": "audio/piano/t07.midi",
+        "pianoSizeBytes": 1835,
+        "pianoSha256": "3e9acb24c15e230eae18d981af2f527b95eac835b06413f2d55ea13b3e26f451",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t07.html",
+        "sizeBytes": 16473,
+        "sha256": "f4332b3498bd0e361c541fb75bcf5f319835a011e8d3ac7d20f4b4c85e662635"
+      },
+      "score": {
+        "pdfUrl": "score/t07.pdf",
+        "sizeBytes": 147476,
+        "sha256": "ea6bcde3871975cedf16e323ef7f3718e3e88ab84379618e3e515fb29b26bb9d",
+        "imageUrls": [
+          "score/img/t07-1.png"
+        ],
+        "imageSizeBytes": [
+          67000
+        ],
+        "imageSha256": [
+          "39f41ae86f00a043ace723f4b37eceaba1c9a221e56209b106f22dc627e9c246"
+        ]
+      },
+      "order": 13
+    },
+    {
+      "id": "t08",
+      "title": "暗雲低く",
+      "yearLabel": "大正八年度寮歌",
+      "credits": [
+        "熊谷巌君 作歌"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.132Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t08.mp3",
+        "vocalSizeBytes": 1518895,
+        "vocalSha256": "c5116cd6c972861ea5684ee603550db4a06d30211c6fa0f05a4cbed1afa84dfc",
+        "pianoMp3Url": "audio/piano/t08.midi",
+        "pianoSizeBytes": 1384,
+        "pianoSha256": "caafc75d4a56da5159a37612b9d973123564a430eb4d969232f77c5197451d99",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t08.html",
+        "sizeBytes": 12302,
+        "sha256": "d80acd265868694917f1a736e06a782c716f399848f5796e473238c3fdaffbd0"
+      },
+      "score": {
+        "pdfUrl": "score/t08.pdf",
+        "sizeBytes": 134105,
+        "sha256": "508c47a2056a15f29ac00887c5b232f18b9cb8d99c54f182ce9ce798d5de8401",
+        "imageUrls": [
+          "score/img/t08-1.png"
+        ],
+        "imageSizeBytes": [
+          53741
+        ],
+        "imageSha256": [
+          "f264d983d2c1be39d7f379dd1e732eea1a3c958eb8f0e9ced86ea5b43c985bde"
+        ]
+      },
+      "order": 14
+    },
+    {
+      "id": "t09",
+      "title": "無窮の空に",
+      "yearLabel": "大正九年度寮歌",
+      "credits": [
+        "戸田早苗君 作歌",
+        "藤田篤君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.133Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t09.mp3",
+        "vocalSizeBytes": 1337501,
+        "vocalSha256": "f161e271b2a7be7ba70cce0d25fe13f7658f4cb4caa8313c9515590fd6a9075b",
+        "pianoMp3Url": "audio/piano/t09.midi",
+        "pianoSizeBytes": 949,
+        "pianoSha256": "1be41a46b235267b163ef2218deeffb3ed64e5184f2525c8e8855d89c92637f3",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t09.html",
+        "sizeBytes": 10334,
+        "sha256": "5b911c1679a90445c1da4db3636e0019d2e7b677c17e75188b52ed97b7326072"
+      },
+      "score": {
+        "pdfUrl": "score/t09.pdf",
+        "sizeBytes": 125844,
+        "sha256": "72b308c1fbc5f0796d9998c1d8ee9e7950aef2b6b07ee065a6af9e268ec80ed7",
+        "imageUrls": [
+          "score/img/t09-1.png"
+        ],
+        "imageSizeBytes": [
+          43077
+        ],
+        "imageSha256": [
+          "c4c41f2369a132c811fe2c435c495d576d68b5b03c72a865d1d57c4e8368d740"
+        ]
+      },
+      "order": 15
+    },
+    {
+      "id": "t10",
+      "title": "生命の争闘",
+      "yearLabel": "大正十年度寮歌",
+      "credits": [
+        "青野正男君 作歌",
+        "小峰三千男君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.134Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t10.mp3",
+        "vocalSizeBytes": 2080632,
+        "vocalSha256": "257e449a7aa1bd5c75fa0a5854ef578cc8ad1a3de635cb365365755d032c4b40",
+        "pianoMp3Url": "audio/piano/t10.midi",
+        "pianoSizeBytes": 1337,
+        "pianoSha256": "ce5cd7ea0456f7efcda8b8d85a3984424fbd22685b4bb571e93b3e225a97f9c3",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t10.html",
+        "sizeBytes": 12416,
+        "sha256": "3544930599d09e19d59d3dd4f70be1d6fd13b55ee2933c7152879e1548224aad"
+      },
+      "score": {
+        "pdfUrl": "score/t10.pdf",
+        "sizeBytes": 131369,
+        "sha256": "5e24046e0ba88bda5dd49204b9adc8f346e6cc258135ed6d8ddc5c7097bbdc6d",
+        "imageUrls": [
+          "score/img/t10-1.png"
+        ],
+        "imageSizeBytes": [
+          53608
+        ],
+        "imageSha256": [
+          "9e8454441d6458d488534008f0b14319ba013ff6fe104a403dbe4eba19698d27"
+        ]
+      },
+      "order": 16
+    },
+    {
+      "id": "t11",
+      "title": "起伏知らぬ",
+      "yearLabel": "大正十一年度寮歌",
+      "credits": [
+        "牧原東洋男君 作歌",
+        "高橋北雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.135Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t11.mp3",
+        "vocalSizeBytes": 3010592,
+        "vocalSha256": "8e42365de0b524a60d9e02860295ee0cb28a4dbf38c09577ed732f0619915883",
+        "pianoMp3Url": "audio/piano/t11.midi",
+        "pianoSizeBytes": 1028,
+        "pianoSha256": "c27efa77c405b6559a958015d69b5d8da9f110e95e07ee2a2c03f7407576bfca",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t11.html",
+        "sizeBytes": 9067,
+        "sha256": "1ba538a1856b6c4410a7702c0aa15d8a50b71bc9790aa4cc4ad14c3ee5ecb89a"
+      },
+      "score": {
+        "pdfUrl": "score/t11.pdf",
+        "sizeBytes": 138463,
+        "sha256": "6da085486a1471d558384d214cbd24a6a4285565769a0e1b679d7b5ba55d625b",
+        "imageUrls": [
+          "score/img/t11-1.png"
+        ],
+        "imageSizeBytes": [
+          44236
+        ],
+        "imageSha256": [
+          "4a21727ca43daa478abcec9ba04a3ca3ee0975159cd25bc1699eb8fc80074f9f"
+        ]
+      },
+      "order": 17
+    },
+    {
+      "id": "t11b",
+      "title": "かがやく路〜新築された寮のために〜",
+      "yearLabel": "大正十一年新寮記念寮歌",
+      "credits": [
+        "服部光平君 作歌",
+        "山本吉之助君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.136Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t11b.mp3",
+        "vocalSizeBytes": 2071437,
+        "vocalSha256": "85a0728d28757e3f9153e0ce806b99e5b8120d463b0e756703c2f17cee6cbd63",
+        "pianoMp3Url": "audio/piano/t11b.midi",
+        "pianoSizeBytes": 1011,
+        "pianoSha256": "d9f920fa730ccf933de7fed1aaa89a7e9b637c7ff8f7844766faeae81e2f9572",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t11b.html",
+        "sizeBytes": 6988,
+        "sha256": "c42a7a77b7f10d27b4fe5014baac81c35acd68c0c03f98b717922304ed660fa8"
+      },
+      "score": {
+        "pdfUrl": "score/t11b.pdf",
+        "sizeBytes": 121639,
+        "sha256": "49dc61ef66829612c6a2ae323cc7ad34b53769cd36075b2da6c8dc3451f44771",
+        "imageUrls": [
+          "score/img/t11b-1.png"
+        ],
+        "imageSizeBytes": [
+          43598
+        ],
+        "imageSha256": [
+          "e9d9b9d40a912f1e105a03787bede0f65abe8bff93f4a2fed7da85807d174633"
+        ]
+      },
+      "order": 18
+    },
+    {
+      "id": "t12",
+      "title": "春雨に濡る",
+      "yearLabel": "大正十二年度寮歌",
+      "credits": [
+        "高橋北雄君 作歌",
+        "西田貫道君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.137Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t12.mp3",
+        "vocalSizeBytes": 2903594,
+        "vocalSha256": "d2ae4d49a6350f53a3f753ef75ac619637f6f55c2e1ff6f7d51e8ce14ba24a6b",
+        "pianoMp3Url": "audio/piano/t12.midi",
+        "pianoSizeBytes": 1361,
+        "pianoSha256": "f319fef93571afbbacc607c9f21b6a8438188b90c7828912968d64c570addb07",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t12.html",
+        "sizeBytes": 9315,
+        "sha256": "04e8fcb317e4cbd19e0b3d766d989bb8f6028ad66068b9a99ae6e8aa58e0a1ae"
+      },
+      "score": {
+        "pdfUrl": "score/t12.pdf",
+        "sizeBytes": 132607,
+        "sha256": "e4d70cd7703ae8fb618c82f942630f59ed963418a12b881e9fd17573389bd806",
+        "imageUrls": [
+          "score/img/t12-1.png"
+        ],
+        "imageSizeBytes": [
+          50431
+        ],
+        "imageSha256": [
+          "a585d9af468eed30e7dda18b0cc30b13b13f1c643aef83bdbd973948f514aa9e"
+        ]
+      },
+      "order": 19
+    },
+    {
+      "id": "t13",
+      "title": "茫々はるか",
+      "yearLabel": "大正十三年度寮歌",
+      "credits": [
+        "高野芳雄君 作歌",
+        "神島辰雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.138Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t13.mp3",
+        "vocalSizeBytes": 1709067,
+        "vocalSha256": "62463f370c60a37335c5e3b2324baf4dd8222443fd98fa876d3cb727457cb01b",
+        "pianoMp3Url": "audio/piano/t13.midi",
+        "pianoSizeBytes": 1505,
+        "pianoSha256": "5dae9ad8ae4d55ab576002b511b9a11f62d29b61f48535aa7e2931154e12972d",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t13.html",
+        "sizeBytes": 11602,
+        "sha256": "52fe1916906f541763b24652a6942c535cd0e8070d19217a5d25c86b24c1c5b3"
+      },
+      "score": {
+        "pdfUrl": "score/t13.pdf",
+        "sizeBytes": 143080,
+        "sha256": "e888a99603c6e004f52ef2fc991092065ab088959c9ef0a63efd0858884dd79a",
+        "imageUrls": [
+          "score/img/t13-1.png"
+        ],
+        "imageSizeBytes": [
+          56346
+        ],
+        "imageSha256": [
+          "2b9511673608e65951d99805f824712dabfe5bd106b16b4bfc526033a2fab8b4"
+        ]
+      },
+      "order": 20
+    },
+    {
+      "id": "t14",
+      "title": "敝れし衣",
+      "yearLabel": "大正十四年度寮歌",
+      "credits": [
+        "外山徳次郎君 作歌",
+        "三溝清美君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.139Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t14.mp3",
+        "vocalSizeBytes": 1677720,
+        "vocalSha256": "80db15224e0b9f0a984956085bb8f65d354e552f687271c65e3285f07777ac11",
+        "pianoMp3Url": "audio/piano/t14.midi",
+        "pianoSizeBytes": 963,
+        "pianoSha256": "9e72fc5c427ea95677b4d5c0019a075a8eb256d0ca6682a6f856176982ae9f06",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t14.html",
+        "sizeBytes": 8323,
+        "sha256": "a758fadf17e79c2e4f9b87109c7c287561269b5a231eb43b63deea0ced6f3c6c"
+      },
+      "score": {
+        "pdfUrl": "score/t14.pdf",
+        "sizeBytes": 120641,
+        "sha256": "a2d84c69e8acd4fc82109e436eb9e5c9155ffa5c2ce48a565c4ae39af0972a39",
+        "imageUrls": [
+          "score/img/t14-1.png"
+        ],
+        "imageSizeBytes": [
+          39884
+        ],
+        "imageSha256": [
+          "07329323d335db3305bdb1bbc4762e280510514b7e9936106ca2b7e19656328d"
+        ]
+      },
+      "order": 21
+    },
+    {
+      "id": "t14b",
+      "title": "大地はなごやかに",
+      "yearLabel": "大正十四年開舎二十周年記念寮歌",
+      "credits": [
+        "黒沢徹君 作歌",
+        "三溝清美君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.140Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t14b.mp3",
+        "vocalSizeBytes": 1493400,
+        "vocalSha256": "5ef1d3723356b20544f33b9cffb56cfa4b460243485e1e4f2e70318a2dbd635a",
+        "pianoMp3Url": "audio/piano/t14b.midi",
+        "pianoSizeBytes": 1718,
+        "pianoSha256": "4c450bb6954ed167d05f41e403807a44f4bd3f36d1b17fa7f67781c9286f2e4f",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t14b.html",
+        "sizeBytes": 10765,
+        "sha256": "f0a9e95cc4fa47ecd7eda608795dbf758dcd52820082135d66c4bf0e3e667e30"
+      },
+      "score": {
+        "pdfUrl": "score/t14b.pdf",
+        "sizeBytes": 159195,
+        "sha256": "ace1cd1704b44e0dc5add8dd57f88b815602e8df6e19f7b9a01055b0704fd21c",
+        "imageUrls": [
+          "score/img/t14b-1.png"
+        ],
+        "imageSizeBytes": [
+          61545
+        ],
+        "imageSha256": [
+          "9e0aaad699c9dd2e45eafbaec28d1207404f902a52729ef4503434c27630e477"
+        ]
+      },
+      "order": 22
+    },
+    {
+      "id": "t15",
+      "title": "ああ青春の歓喜を",
+      "yearLabel": "大正十五年度寮歌",
+      "credits": [
+        "木村左京君 作歌",
+        "牧野千代治君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.141Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t15.mp3",
+        "vocalSizeBytes": 1686079,
+        "vocalSha256": "98f536f6c2de491beb9ff988ebe9684cb0a48ebcfadd8b307f97d54fd786eb24",
+        "pianoMp3Url": "audio/piano/t15.midi",
+        "pianoSizeBytes": 1380,
+        "pianoSha256": "a7b945add99ed380101f8fba231b2d6a9ed949fcaac301b48ff54fe12702a7fa",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t15.html",
+        "sizeBytes": 10834,
+        "sha256": "4ca97e89db30c5c3802718ee3a1f94f8b86069abe9ae3e3fe86f54e41a319cb6"
+      },
+      "score": {
+        "pdfUrl": "score/t15.pdf",
+        "sizeBytes": 140850,
+        "sha256": "d37ccc3fc97e9b1fe40fed2df79aad725e97900cc8033de1f03352ba71718deb",
+        "imageUrls": [
+          "score/img/t15-1.png"
+        ],
+        "imageSizeBytes": [
+          53115
+        ],
+        "imageSha256": [
+          "29ef123391beb4e6bf482b938f57f3e416bb2393fd90b79af78f846b04aa22be"
+        ]
+      },
+      "order": 23
+    },
+    {
+      "id": "t15b",
+      "title": "爪紅の黎明の風",
+      "yearLabel": "大正十五年開学五十周年記念寮歌",
+      "credits": [
+        "井上哲郎君 作歌",
+        "河口忠雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.142Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/t15b.mp3",
+        "vocalSizeBytes": 1121615,
+        "vocalSha256": "e47bf7669a9473af9cea0a1972b45822112ebb93eed1e20b19194af4e85498c6",
+        "pianoMp3Url": "audio/piano/t15b.midi",
+        "pianoSizeBytes": 1373,
+        "pianoSha256": "84bf3ddf805b098b355a8238fc9405f6467370e6b9e8d8457c18e756c936473c",
+        "vocalAlternates": [
+          {
+            "id": "taiko-nashi",
+            "label": "太鼓なし",
+            "mp3Url": "audio/vocal/t15b__alt_taiko-nashi.mp3",
+            "sizeBytes": 1155023,
+            "sha256": "2f7b79e1fa19940cd123d56992712a1e8b9a6052e6e66ce30ef73f8e2f36d1a4"
+          }
+        ],
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/t15b.html",
+        "sizeBytes": 13353,
+        "sha256": "8777fab08c072a82be52a20d61b736b589a0a122d827c1a963e875d048488da1"
+      },
+      "score": {
+        "pdfUrl": "score/t15b.pdf",
+        "sizeBytes": 139680,
+        "sha256": "0f1888696dff43822b978e154e20727ba676e7e13096d85c14cee95d4a8518f1",
+        "imageUrls": [
+          "score/img/t15b-1.png"
+        ],
+        "imageSizeBytes": [
+          55860
+        ],
+        "imageSha256": [
+          "a1d8327c9123fb7e7c33f908ca77062ec8891a081a1b182650e3bfd21823fb93"
+        ]
+      },
+      "order": 24
+    },
+    {
+      "id": "s02",
+      "title": "蒼空高く翔らむと",
+      "yearLabel": "昭和二年寮歌",
+      "credits": [
+        "土井恒喜君 作歌",
+        "長谷川吉郎君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.047Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s02.mp3",
+        "vocalSizeBytes": 1910105,
+        "vocalSha256": "a7be65afb8228a6ef44e8fbcc0b27c0033cdae0474d1fd38e664e5c34f6e8d65",
+        "pianoMp3Url": "audio/piano/s02.midi",
+        "pianoSizeBytes": 1161,
+        "pianoSha256": "28e8414cef8afd131ee6b085ea871fbdd2b21483e3fc69bf49b035c36bee64fd",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s02.html",
+        "sizeBytes": 13108,
+        "sha256": "89fba4df62af39686b268724b8aa4e87db6a183e094cc48f9b521d52a1c6d0e7"
+      },
+      "score": {
+        "pdfUrl": "score/s02.pdf",
+        "sizeBytes": 169977,
+        "sha256": "626a2c0d493fa163268a9c442970dab192d67e75283c28dfbfc87fd007ea3dd9",
+        "imageUrls": [
+          "score/img/s02-1.png"
+        ],
+        "imageSizeBytes": [
+          44814
+        ],
+        "imageSha256": [
+          "e7afab70c31ddef72b7e8c60064ab601e676778b8587d32e1eb120ca04a27360"
+        ]
+      },
+      "order": 25
+    },
+    {
+      "id": "s03",
+      "title": "郭公の声に",
+      "yearLabel": "昭和三年度寮歌",
+      "credits": [
+        "古河勝夫君 作歌",
+        "宮本正治君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.049Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s03.mp3",
+        "vocalSizeBytes": 2425031,
+        "vocalSha256": "5bc8552288b393848e172a1bbd5ea0333add245bf3eb1ca68a19398b2b61313f",
+        "pianoMp3Url": "audio/piano/s03.midi",
+        "pianoSizeBytes": 1740,
+        "pianoSha256": "c7bbe4c58358e859795d490e8e23250c2ddae6a488c308090a0ff8dadee2dd86",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s03.html",
+        "sizeBytes": 15550,
+        "sha256": "29ec47f2f1e02946fe5716afe091e7e3e4aee25e7fec9abba82e7429fbee9ebb"
+      },
+      "score": {
+        "pdfUrl": "score/s03.pdf",
+        "sizeBytes": 154932,
+        "sha256": "67283c07ce6e7d526a20e86aff7e6e2a5e40db7cd52754047cd2497a92259e6b",
+        "imageUrls": [
+          "score/img/s03-1.png"
+        ],
+        "imageSizeBytes": [
+          63693
+        ],
+        "imageSha256": [
+          "828cb4addb9a20dc7080925e9b69c561e63d9affb9338c26249ddaaf68339d64"
+        ]
+      },
+      "order": 26
+    },
+    {
+      "id": "s04",
+      "title": "黒潮鳴れる",
+      "yearLabel": "昭和四年寮歌",
+      "credits": [
+        "須田政美君 作歌",
+        "森忠文君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.050Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s04.mp3",
+        "vocalSizeBytes": 4150366,
+        "vocalSha256": "d6ea8de3c60469dc5f53ce1590d6d15ae209b20ae85b9e2e9edccfec956e5d22",
+        "pianoMp3Url": "audio/piano/s04.midi",
+        "pianoSizeBytes": 1153,
+        "pianoSha256": "61f898eba2a1058051a4f6af80006d1900bffdc71405e97a78ebdd294b360079",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s04.html",
+        "sizeBytes": 10488,
+        "sha256": "fae63f9bc0f61e536b9ff54eb86506f439fc0236bbbe4f5cb7ed20633aeb2444"
+      },
+      "score": {
+        "pdfUrl": "score/s04.pdf",
+        "sizeBytes": 133446,
+        "sha256": "216b7d5cb19fd48916d221c76e7d123bd06938e8766c2bbc849f4399e0e17982",
+        "imageUrls": [
+          "score/img/s04-1.png"
+        ],
+        "imageSizeBytes": [
+          45652
+        ],
+        "imageSha256": [
+          "00031ceaab52d1b6e70cfcd3f284af6f2eefc2f79a9f2523cc519911097bcaf7"
+        ]
+      },
+      "order": 27
+    },
+    {
+      "id": "s05",
+      "title": "嗚呼青春の",
+      "yearLabel": "昭和五年寮歌",
+      "credits": [
+        "児山信蔵君 作歌",
+        "有村徹君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.051Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s05.mp3",
+        "vocalSizeBytes": 1606249,
+        "vocalSha256": "3427a859168d3ee0d362d9f3ed17131b519d354f8a072234b909c184f961b88d",
+        "pianoMp3Url": "audio/piano/s05.midi",
+        "pianoSizeBytes": 1374,
+        "pianoSha256": "23d030814df5e6490bf394480051cbf826a079de9dab83ae6d1b22a7ca293e58",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s05.html",
+        "sizeBytes": 11299,
+        "sha256": "2b003660aa7433769cb1b71299b5c338c5f2eee0208b95577ba6d6539f04920a"
+      },
+      "score": {
+        "pdfUrl": "score/s05.pdf",
+        "sizeBytes": 138878,
+        "sha256": "b20aaf7731d3f4314c07a1383a90b69a1917fa72bc965d8adda45e94780eddf2",
+        "imageUrls": [
+          "score/img/s05-1.png"
+        ],
+        "imageSizeBytes": [
+          52412
+        ],
+        "imageSha256": [
+          "92918c8b304f63ad759c9513cb20e076f99d1733d9164bebcb66aee093eea5bd"
+        ]
+      },
+      "order": 28
+    },
+    {
+      "id": "s06",
+      "title": "平和の光輝ける",
+      "yearLabel": "昭和六年寮歌",
+      "credits": [
+        "広瀬英三君 作歌",
+        "金景洙君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.052Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s06.mp3",
+        "vocalSizeBytes": 1862040,
+        "vocalSha256": "a2af6a4343afd58d57bd45e14950e93fbcf9b96ec54d3e105b30c16f13cde841",
+        "pianoMp3Url": "audio/piano/s06.midi",
+        "pianoSizeBytes": 1341,
+        "pianoSha256": "905496ad362e075e7c0bd4265a9c93962abee06d3cff580593109463664749ae",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s06.html",
+        "sizeBytes": 10712,
+        "sha256": "2b39720206cf638c42221b923aaccc81d4e565a2b1698f42235aff3073f0728b"
+      },
+      "score": {
+        "pdfUrl": "score/s06.pdf",
+        "sizeBytes": 138529,
+        "sha256": "acfa5c4d3639e42359dcbefaba557ead3dd979f6f6222a70eff1380309ef2972",
+        "imageUrls": [
+          "score/img/s06-1.png"
+        ],
+        "imageSizeBytes": [
+          53815
+        ],
+        "imageSha256": [
+          "46790f22e4e121c449f23cb92840da4ea303f96b1a790aff7afce8600a49709f"
+        ]
+      },
+      "order": 29
+    },
+    {
+      "id": "s06b",
+      "title": "別離の歌",
+      "yearLabel": "昭和六年閉寮記念寮歌",
+      "credits": [
+        "大槻均君 作歌",
+        "中村小弥太君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.053Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s06b.mp3",
+        "vocalSizeBytes": 4631855,
+        "vocalSha256": "5ca8ae501c2cbda30f115daf38be59efc7147f183d42808f2a29d86332a129b0",
+        "pianoMp3Url": "audio/piano/s06b.midi",
+        "pianoSizeBytes": 1515,
+        "pianoSha256": "b34f6f532989a9319739d5d7777669b15c8c424467b31ba5cd629eda11c0c119",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s06b.html",
+        "sizeBytes": 9540,
+        "sha256": "a300f8dea3c956ae119eaff02ddd201149cc61cf449836563fdf63311cbff47b"
+      },
+      "score": {
+        "pdfUrl": "score/s06b.pdf",
+        "sizeBytes": 137653,
+        "sha256": "e9d2285d5857443b3d7fec8128544b8ed2f5d2029acf216277316fd5cac8f662",
+        "imageUrls": [
+          "score/img/s06b-1.png"
+        ],
+        "imageSizeBytes": [
+          52272
+        ],
+        "imageSha256": [
+          "88306564b61d239b52d90d5fd9af18869993cd7a6de09c95fef5eff35fe16ce4"
+        ]
+      },
+      "order": 30
+    },
+    {
+      "id": "s07",
+      "title": "古城の春は",
+      "yearLabel": "昭和七年寮歌",
+      "credits": [
+        "大槻均君 作歌",
+        "中村小弥太君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.054Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s07.mp3",
+        "vocalSizeBytes": 2413328,
+        "vocalSha256": "451cae1c0fa4ec0ab4fbcd4c0f70dce07a1420e7dc64a473583d23223a3d9f42",
+        "pianoMp3Url": "audio/piano/s07.midi",
+        "pianoSizeBytes": 1375,
+        "pianoSha256": "9ea1591a2aee6155f279130e54a3935c0b6d16d1941952b49eba9f896d8455ac",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s07.html",
+        "sizeBytes": 10810,
+        "sha256": "4b4ed6119fcea67f8a49b9fba873d0b60f46810cbed92cce29cd42672acaf810"
+      },
+      "score": {
+        "pdfUrl": "score/s07.pdf",
+        "sizeBytes": 136255,
+        "sha256": "1d39d780ecc50e75c668fd31995133744d44cfe7571898621aea2b4eee2963b7",
+        "imageUrls": [
+          "score/img/s07-1.png"
+        ],
+        "imageSizeBytes": [
+          48941
+        ],
+        "imageSha256": [
+          "1116a5a09e72d8186f4a6923993626ba2e11bbd43a070ec12230d7927472e218"
+        ]
+      },
+      "order": 31
+    },
+    {
+      "id": "s08",
+      "title": "タンネの氷柱",
+      "yearLabel": "昭和八年寮歌",
+      "credits": [
+        "卜部清君 作歌",
+        "白石祐義君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.055Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s08.mp3",
+        "vocalSizeBytes": 2539552,
+        "vocalSha256": "93cbea909130354a4083c4156664c0afae2eda7bb7db2ae1748b47a3ab6f9853",
+        "pianoMp3Url": "audio/piano/s08.midi",
+        "pianoSizeBytes": 1643,
+        "pianoSha256": "ec60682aa9bda000f02050987b422a50e839c03f3dd8459054dffad2b312f60b",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s08.html",
+        "sizeBytes": 11015,
+        "sha256": "4747ed0f965c23ede2233b86440c96838fa70780da9728dc03032766aaf04439"
+      },
+      "score": {
+        "pdfUrl": "score/s08.pdf",
+        "sizeBytes": 139105,
+        "sha256": "2cdcd54c9a4075db818ed6c209bdec5d830437dbd60a38b60b4123c11920a6e7",
+        "imageUrls": [
+          "score/img/s08-1.png"
+        ],
+        "imageSizeBytes": [
+          58723
+        ],
+        "imageSha256": [
+          "23d64dd340f174c2f9272aa5cb553ccf3e4a92af4febd32fb696e25eff9f1707"
+        ]
+      },
+      "order": 32
+    },
+    {
+      "id": "s09",
+      "title": "津軽の海",
+      "yearLabel": "昭和九年寮歌",
+      "credits": [
+        "星勇君 作歌",
+        "白石祐義君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.056Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s09.mp3",
+        "vocalSizeBytes": 1714082,
+        "vocalSha256": "d6ebb51903853e234b1873e59782adbb931080a2366740eb317eb1201c5a18bd",
+        "pianoMp3Url": "audio/piano/s09.midi",
+        "pianoSizeBytes": 1362,
+        "pianoSha256": "cc249898656c7ccd165c17b936cd5e06381719f4231089c380d2400899a6a57d",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s09.html",
+        "sizeBytes": 13820,
+        "sha256": "b904405b7a5670bfed9731ff310911c165197fb4853d5211c9cf230ef856ac16"
+      },
+      "score": {
+        "pdfUrl": "score/s09.pdf",
+        "sizeBytes": 138234,
+        "sha256": "861dc467d9d1cb59b6bf0ff884b916cbceb1da0371beaed469087b8912cd9d6a",
+        "imageUrls": [
+          "score/img/s09-1.png"
+        ],
+        "imageSizeBytes": [
+          52960
+        ],
+        "imageSha256": [
+          "460e6a42b6fc323d919b4fa4529770a488928345557c77882bf33f499ad4b928"
+        ]
+      },
+      "order": 33
+    },
+    {
+      "id": "s10",
+      "title": "噫妖雲は",
+      "yearLabel": "昭和十年寮歌",
+      "credits": [
+        "川村真君 作歌",
+        "荻野辰夫君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.057Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s10.mp3",
+        "vocalSizeBytes": 2254503,
+        "vocalSha256": "e41ddb81ba3d125066af198afb89d5a9e9d1bc748cd71fff7f49c961bd33db60",
+        "pianoMp3Url": "audio/piano/s10.midi",
+        "pianoSizeBytes": 1014,
+        "pianoSha256": "af1f3f91f8a6b704959d303fd7dca8c371ac0cdfaeaf70e58bbf5191d00eea2a",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s10.html",
+        "sizeBytes": 9896,
+        "sha256": "0f4efdddf31e856008882e798438ea2c8f720a9b46011f09258beb7b73c11096"
+      },
+      "score": {
+        "pdfUrl": "score/s10.pdf",
+        "sizeBytes": 129553,
+        "sha256": "317c331d906d9e254e79a09ed3b5b18694d1ac51c73a5b2c95f6d83d1d79bada",
+        "imageUrls": [
+          "score/img/s10-1.png"
+        ],
+        "imageSizeBytes": [
+          44078
+        ],
+        "imageSha256": [
+          "a91c8f917fb60eae1c30737a12d8b5e12283627eb342f634f04d46e6c25c941d"
+        ]
+      },
+      "order": 34
+    },
+    {
+      "id": "s11",
+      "title": "嗚呼茫々の",
+      "yearLabel": "昭和十一年寮歌",
+      "credits": [
+        "宍戸昌夫君 作歌",
+        "村岡五郎君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.058Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s11.mp3",
+        "vocalSizeBytes": 2090663,
+        "vocalSha256": "7b5ed5cde600f62b81ac0f82a0c8e501c0d8f4f4d062b9916fc7a86019577d46",
+        "pianoMp3Url": "audio/piano/s11.midi",
+        "pianoSizeBytes": 1581,
+        "pianoSha256": "68b69f242e20825b1c3ff89cc27874e8ae016a7c5fe47cd6c7f47051463b297f",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s11.html",
+        "sizeBytes": 11972,
+        "sha256": "0734cd7a1abca0206e05e5f020b6670e71a3a365a0c11561b78ae2026d4b3a05"
+      },
+      "score": {
+        "pdfUrl": "score/s11.pdf",
+        "sizeBytes": 160145,
+        "sha256": "35eb4cc26f3a9e882e2518f72a11638dbc99dac4af5c1b79a6dee45178f489bc",
+        "imageUrls": [
+          "score/img/s11-1.png"
+        ],
+        "imageSizeBytes": [
+          60042
+        ],
+        "imageSha256": [
+          "2077497f1947fe317f9acfa41569bca1687a3b59990ec591aaeba707d13a0991"
+        ]
+      },
+      "order": 35
+    },
+    {
+      "id": "s12",
+      "title": "魂の故郷",
+      "yearLabel": "昭和十二年寮歌",
+      "credits": [
+        "山崎善陽君 作歌",
+        "平城鷹雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.060Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s12.mp3",
+        "vocalSizeBytes": 2287104,
+        "vocalSha256": "2aa16d32f743bebe0037d2107879bd28f0fd23c475eb9f3e0b56826a440f12f4",
+        "pianoMp3Url": "audio/piano/s12.midi",
+        "pianoSizeBytes": 1760,
+        "pianoSha256": "3268fe64d38ebb04b90d8d2ead13a1eb5afb3bc3c8d65a4ac1ae496284cfb720",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s12.html",
+        "sizeBytes": 12158,
+        "sha256": "559d58dd498ca2beab2e981fc6a64fa899e3d6ad89710bf1108da3913effd7fc"
+      },
+      "score": {
+        "pdfUrl": "score/s12.pdf",
+        "sizeBytes": 151220,
+        "sha256": "409a0c72228712bc3c9e1a93f5bdefda2f6262fc745352b317e2737ab4f6e633",
+        "imageUrls": [
+          "score/img/s12-1.png"
+        ],
+        "imageSizeBytes": [
+          65713
+        ],
+        "imageSha256": [
+          "c9abf4cf331ae66c350db18bd2628071ecf4ed229696b78ed40b8938e43642f4"
+        ]
+      },
+      "order": 36
+    },
+    {
+      "id": "s12b",
+      "title": "春未だ浅き",
+      "yearLabel": "昭和十二年第三十回記念祭歌",
+      "credits": [
+        "平城鷹雄君 作歌",
+        "宍戸昌夫君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.061Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s12b.mp3",
+        "vocalSizeBytes": 2495248,
+        "vocalSha256": "c5ada04d43ebb145a755139ad42a81aee1d6825b16c328c45eb32a27c10fa50b",
+        "pianoMp3Url": "audio/piano/s12b.midi",
+        "pianoSizeBytes": 946,
+        "pianoSha256": "742102a8adb0545043be697300cad3eecfd2939c86d1c27716f511c9310a2c30",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s12b.html",
+        "sizeBytes": 6955,
+        "sha256": "e19140b564969cd12d9935dd9725bb30e5a24d3c3b56a1951a0f8bc88b49d158"
+      },
+      "score": {
+        "pdfUrl": "score/s12b.pdf",
+        "sizeBytes": 120805,
+        "sha256": "4e83aab54cd949b277479f3080fca99b3eafe1cb1aeff284a67296363272e5a7",
+        "imageUrls": [
+          "score/img/s12b-1.png"
+        ],
+        "imageSizeBytes": [
+          41340
+        ],
+        "imageSha256": [
+          "ef39c69218689585faccca7e015bce80b57ce4a969a5cdaa128101bafb5dfd0a"
+        ]
+      },
+      "order": 37
+    },
+    {
+      "id": "s13",
+      "title": "津軽の滄海の",
+      "yearLabel": "昭和十三年寮歌",
+      "credits": [
+        "二階堂孝一君 作歌",
+        "高橋寛君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.063Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s13.mp3",
+        "vocalSizeBytes": 3334510,
+        "vocalSha256": "90cfbdafe1f93c83b80459bf4c5b9ffcd98266e330c58bb3d8e48065f32a477d",
+        "pianoMp3Url": "audio/piano/s13.midi",
+        "pianoSizeBytes": 1072,
+        "pianoSha256": "8036cb878dc7ae8fb0ee8d547ccbadf1963475966764cd9f38dee6e13d654db4",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s13.html",
+        "sizeBytes": 13557,
+        "sha256": "a3f065c3f6de67e7a8898223c6c1904c6c5fa403ea75a185c558ab571abf1439"
+      },
+      "score": {
+        "pdfUrl": "score/s13.pdf",
+        "sizeBytes": 124195,
+        "sha256": "094e94a09972182755c7b5207d4ba06cf7ae08a1db041df14d3f6ffc247b3b86",
+        "imageUrls": [
+          "score/img/s13-1.png"
+        ],
+        "imageSizeBytes": [
+          44839
+        ],
+        "imageSha256": [
+          "0f92a5dfbd3fbc11082a0ed289555cf3e4415c3a1f144ebce75ab7fe6df7f1f8"
+        ]
+      },
+      "order": 38
+    },
+    {
+      "id": "s14",
+      "title": "時潮の流転",
+      "yearLabel": "昭和十四年寮歌",
+      "credits": [
+        "望月真三郎君 作歌",
+        "竹村伸一君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.063Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s14.mp3",
+        "vocalSizeBytes": 2267878,
+        "vocalSha256": "34197d762e0b20e7044ebd2803e4b3b26d5dbec75fb948dd56f3a919db6c4c61",
+        "pianoMp3Url": "audio/piano/s14.midi",
+        "pianoSizeBytes": 1164,
+        "pianoSha256": "f62becc564a1279e112632741767cd5f2a182a0274eea901be3476e58cac11df",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s14.html",
+        "sizeBytes": 11311,
+        "sha256": "665064e97352990324ce73c148849778805fe3aeb18fef0c52c73a634261aba0"
+      },
+      "score": {
+        "pdfUrl": "score/s14.pdf",
+        "sizeBytes": 133205,
+        "sha256": "08106de0fcd51fc34d53f8b8668d6b54fed6881a211d8c69fb17ea8bc7c8ce9b",
+        "imageUrls": [
+          "score/img/s14-1.png"
+        ],
+        "imageSizeBytes": [
+          48019
+        ],
+        "imageSha256": [
+          "febb9d29661bc3ccde3c3e1727ef3295085505978689a5c4f1dbd411378c163a"
+        ]
+      },
+      "order": 39
+    },
+    {
+      "id": "s15",
+      "title": "弥生の空に",
+      "yearLabel": "昭和十五年寮歌",
+      "credits": [
+        "大井徹夫君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.065Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s15.mp3",
+        "vocalSizeBytes": 1851591,
+        "vocalSha256": "a09ded7680e576e6144c1d64d8a1c757c924be4cd9a94b99e35b16a02d7b2cf4",
+        "pianoMp3Url": "audio/piano/s15.midi",
+        "pianoSizeBytes": 1359,
+        "pianoSha256": "ebabee2b6785d719f50fb1b82a15a027817697550cbb86ddb8c733a375d79a42",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s15.html",
+        "sizeBytes": 12786,
+        "sha256": "b621382efaffb508e4c1af22d037633fa0230d739f470c8d0d0b5cfcb8c89567"
+      },
+      "score": {
+        "pdfUrl": "score/s15.pdf",
+        "sizeBytes": 132446,
+        "sha256": "997512d3ce84457dc3b27c5d67e9a024649f518ac61ee7eda4ff69a44f124dd8",
+        "imageUrls": [
+          "score/img/s15-1.png"
+        ],
+        "imageSizeBytes": [
+          51507
+        ],
+        "imageSha256": [
+          "6f220c1c3f797cad9fba0d1f5ac1b385bf30c74a4076664c57850c621e8a5bdd"
+        ]
+      },
+      "order": 40
+    },
+    {
+      "id": "s16",
+      "title": "湖に星の散るなり",
+      "yearLabel": "昭和十六年寮歌",
+      "credits": [
+        "切替辰哉君 作歌",
+        "岡田和雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.066Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s16.mp3",
+        "vocalSizeBytes": 2532028,
+        "vocalSha256": "af4d9fea997ecc46eec39feda787f10e3e74bd5ef42de5e9c16b3fe156d4e907",
+        "pianoMp3Url": "audio/piano/s16.midi",
+        "pianoSizeBytes": 2246,
+        "pianoSha256": "ba1c417c432b9e085453f0ebbc75108d3521021dd5bc2399ee41906ad8fed20c",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s16.html",
+        "sizeBytes": 13447,
+        "sha256": "28320f13942882a2e0b1e9e9e4b9b1339b393ad7a7dfe5b1976d1be6a5920a42"
+      },
+      "score": {
+        "pdfUrl": "score/s16.pdf",
+        "sizeBytes": 172364,
+        "sha256": "c48e966b112fa6f4bbe5dc3fa6baaf86ce1e1ce33a772c703b8e0ff053dc1d73",
+        "imageUrls": [
+          "score/img/s16-1.png"
+        ],
+        "imageSizeBytes": [
+          76055
+        ],
+        "imageSha256": [
+          "a479ccd7fa304ce0349ffa7b039956a037f8245eb9a0ccf73708935c653cbfb3"
+        ]
+      },
+      "order": 41
+    },
+    {
+      "id": "s17",
+      "title": "春来にけらし",
+      "yearLabel": "昭和十七年寮歌",
+      "credits": [
+        "橋爪秀雄君 作歌",
+        "杢子一雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.068Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s17.mp3",
+        "vocalSizeBytes": 3706076,
+        "vocalSha256": "e82c9781cd2c711e21da45780deec004eb0050e814f5e6616afad155a4b00da4",
+        "pianoMp3Url": "audio/piano/s17.midi",
+        "pianoSizeBytes": 1782,
+        "pianoSha256": "dd02cca629c8fbbb4dee9f84420e5fbef77417c09a4f74f7029cefe58b859fa6",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s17.html",
+        "sizeBytes": 10338,
+        "sha256": "9fda9e197fae79f35bcf7c49ee203925853b01cedb336a4320aa7766587a6f37"
+      },
+      "score": {
+        "pdfUrl": "score/s17.pdf",
+        "sizeBytes": 168972,
+        "sha256": "c128ca76648f569033910626aaf4d85a8e06337beb9c7a3963cebb9c1a077a82",
+        "imageUrls": [
+          "score/img/s17-1.png"
+        ],
+        "imageSizeBytes": [
+          67518
+        ],
+        "imageSha256": [
+          "892c811b0a6a7eb2a7f526865f6efea9c88234983a214946cba06d5f6438b523"
+        ]
+      },
+      "order": 42
+    },
+    {
+      "id": "s17b",
+      "title": "あますなく拓きゆく道",
+      "yearLabel": "昭和十七年大東亜戦争頌歌",
+      "credits": [
+        "切替辰哉君 作歌",
+        "池田政晴君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.070Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s17b.mp3",
+        "vocalSizeBytes": 2203930,
+        "vocalSha256": "edcbd03035490a9781190f8c2996efa74e974cc31aae452554e776890c71b43b",
+        "pianoMp3Url": "audio/piano/s17b.midi",
+        "pianoSizeBytes": 1664,
+        "pianoSha256": "8cd0e5e69e34e29944b0121b20be76b8d4af1da11d8a8974d9ae1872aa8f40b5",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s17b.html",
+        "sizeBytes": 14934,
+        "sha256": "3d5e07db17ccc97d886db8ee7c63f7301f11736ca04b179cb09c8cee9a9054b3"
+      },
+      "score": {
+        "pdfUrl": "score/s17b.pdf",
+        "sizeBytes": 156375,
+        "sha256": "32043f1c73befd2e73138608fe00b7e7f7918c63fdc09932ac4f5a0df9211a11",
+        "imageUrls": [
+          "score/img/s17b-1.png"
+        ],
+        "imageSizeBytes": [
+          62330
+        ],
+        "imageSha256": [
+          "2416a81a523ef156858049333bd6cd9221fcbab4587fe4af71e87f171dda17d0"
+        ]
+      },
+      "order": 43
+    },
+    {
+      "id": "s18",
+      "title": "天地の奥に",
+      "yearLabel": "昭和十八年寮歌",
+      "credits": [
+        "橋爪秀雄君 作歌",
+        "池田政晴君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.071Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s18.mp3",
+        "vocalSizeBytes": 3079137,
+        "vocalSha256": "04d417f2cb8389ab26406517cc77fd14a1248d4bce34fa2ca3bb3621c0507f9b",
+        "pianoMp3Url": "audio/piano/s18.midi",
+        "pianoSizeBytes": 1384,
+        "pianoSha256": "5ad74c374387b4d971878b126e21db6d6460b456e7415adb9504c86fcd556849",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s18.html",
+        "sizeBytes": 12942,
+        "sha256": "8554718511788e7f1b23542e66511f73144aff85fbf06af440f5e7c56be9cbc1"
+      },
+      "score": {
+        "pdfUrl": "score/s18.pdf",
+        "sizeBytes": 137943,
+        "sha256": "01db09a1758adca94ca192413c2eaa688ac61c9f557d263027b3461a5fafbc23",
+        "imageUrls": [
+          "score/img/s18-1.png"
+        ],
+        "imageSizeBytes": [
+          52143
+        ],
+        "imageSha256": [
+          "7a957397e6a3dee627d87a2636c4d6e6a894d97c505748b091dae23d79e8f091"
+        ]
+      },
+      "order": 44
+    },
+    {
+      "id": "s19",
+      "title": "雪解の楡陵の",
+      "yearLabel": "昭和十九年寮歌",
+      "credits": [
+        "鈴木信夫君 作歌",
+        "竹山賢治君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.073Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s19.mp3",
+        "vocalSizeBytes": 2836721,
+        "vocalSha256": "4def375f05427b16f391e56bfa706377995f7cc2cb1b56eec073bc6d977b8ca5",
+        "pianoMp3Url": "audio/piano/s19.midi",
+        "pianoSizeBytes": 1496,
+        "pianoSha256": "983453073b3dca10aea1372f5843b3a637f89d191eb1402d02f69cc5db92a757",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s19.html",
+        "sizeBytes": 10957,
+        "sha256": "04febea08f4c9ea0b30457e00f8fcced8fd9b5f043493c6d2528e4c894df3c88"
+      },
+      "score": {
+        "pdfUrl": "score/s19.pdf",
+        "sizeBytes": 149345,
+        "sha256": "fdce52c901d75cf628b779a426f328f1cc78c05ff54afc693dd16b1041f25299",
+        "imageUrls": [
+          "score/img/s19-1.png"
+        ],
+        "imageSizeBytes": [
+          58982
+        ],
+        "imageSha256": [
+          "23a91dd08d5fef0e5160e6df56d60481314496a5f25a9e1251726075e4cee23c"
+        ]
+      },
+      "order": 45
+    },
+    {
+      "id": "s20",
+      "title": "生命の旅路—輝かしき首途のときに—",
+      "yearLabel": "昭和二十年寮歌",
+      "credits": [
+        "幸坂彪君 作歌",
+        "新井忠雄 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.074Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s20.mp3",
+        "vocalSizeBytes": 1860368,
+        "vocalSha256": "7aad3653c12c7c91188fea2023b77f73193f0b86315c8c4e7cb99a9258b2e361",
+        "pianoMp3Url": "audio/piano/s20.midi",
+        "pianoSizeBytes": 1449,
+        "pianoSha256": "d46ed2e797848b1a0513b59b58d7b4fc761d23239f749fc7f829d4edb2a85282",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s20.html",
+        "sizeBytes": 11444,
+        "sha256": "1438d2e9fe37857d9ba46068dbc64a1065030399bacfcceb95803e94b1c308b8"
+      },
+      "score": {
+        "pdfUrl": "score/s20.pdf",
+        "sizeBytes": 139282,
+        "sha256": "56090e4d13c2444ce90557b57f036e24fd38bf3558fa0f96ce1325496456fd0e",
+        "imageUrls": [
+          "score/img/s20-1.png"
+        ],
+        "imageSizeBytes": [
+          55171
+        ],
+        "imageSha256": [
+          "5242e92f3b7a1946f3d2ec47b4811950176d05f5858c8631c8ce8b4f5ca51b5a"
+        ]
+      },
+      "order": 46
+    },
+    {
+      "id": "s21",
+      "title": "時潮の波の",
+      "yearLabel": "昭和二十一年寮歌",
+      "credits": [
+        "渋谷富業君 作歌",
+        "寺井幸夫君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.075Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s21.mp3",
+        "vocalSizeBytes": 4587552,
+        "vocalSha256": "91c2119a0b411e5af5d9f51a7f2f1963c35b7a1efe5b251b4ea96227d37bf71b",
+        "pianoMp3Url": "audio/piano/s21.midi",
+        "pianoSizeBytes": 3773,
+        "pianoSha256": "36704c3d8c6a4cf8d5211d73f781b27e347b3c463bbd2ed0e14396b7200fc433",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s21.html",
+        "sizeBytes": 16110,
+        "sha256": "cddcb3fdeeb5f6f6ddfd28a209a229674bb69a84900447679f1aa8a8b554a6e9"
+      },
+      "score": {
+        "pdfUrl": "score/s21.pdf",
+        "sizeBytes": 230779,
+        "sha256": "0d8815e6cf78ce8990b5d312cfff25baa238ae4f17548c6b4b9034996171091c",
+        "imageUrls": [
+          "score/img/s21-1.png",
+          "score/img/s21-2.png"
+        ],
+        "imageSizeBytes": [
+          102933,
+          26333
+        ],
+        "imageSha256": [
+          "90780a8f980619a8e58a87a482b869604f3e9c79a867ae665c96c87071943f89",
+          "4e977474a0c524ab0866e06977ca744465079ea2eeecdd5da195ba05e3298c9f"
+        ]
+      },
+      "order": 47
+    },
+    {
+      "id": "s22",
+      "title": "暁の渚離りて",
+      "yearLabel": "昭和二十二年寮歌",
+      "credits": [
+        "篠原昭壽君 作歌",
+        "竹内五男君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.077Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s22.mp3",
+        "vocalSizeBytes": 3279757,
+        "vocalSha256": "a188ad13dbd30c9c75a189fc2d62ccdb1ab5eb702d46f8564f64f75016f6c6e2",
+        "pianoMp3Url": "audio/piano/s22.midi",
+        "pianoSizeBytes": 1704,
+        "pianoSha256": "567ec7c6addec625ca74a0f20dc451dbaa9f2cc14cc73ea22244c4cdadc28f31",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s22.html",
+        "sizeBytes": 11213,
+        "sha256": "4f1fe4f9fa646b92f4d9b0dab8dbdf73ab060e6b3f6de9dc9153637b38070eba"
+      },
+      "score": {
+        "pdfUrl": "score/s22.pdf",
+        "sizeBytes": 155611,
+        "sha256": "096807f4c7682e437ed60563e4e13d89164c5657bdde996dca5f87e077928b40",
+        "imageUrls": [
+          "score/img/s22-1.png"
+        ],
+        "imageSizeBytes": [
+          67199
+        ],
+        "imageSha256": [
+          "617f791eef6137c578520def865e90224b0095afcf23fabd47a15e3b10cfb85a"
+        ]
+      },
+      "order": 48
+    },
+    {
+      "id": "s22b",
+      "title": "浅緑燃ゆる",
+      "yearLabel": "昭和二十二年第四十回記念祭歌",
+      "credits": [
+        "山家貫之君 作歌",
+        "堀井洵君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.078Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s22b.mp3",
+        "vocalSizeBytes": 2860544,
+        "vocalSha256": "0f1cd2cd189728dc57c1b856f66fdd5ae7b0997acb191da0d0608dd27f718f07",
+        "pianoMp3Url": "audio/piano/s22b.midi",
+        "pianoSizeBytes": 1391,
+        "pianoSha256": "8805864d8c84882d8e63853cd287df272d0b3ab721c6544d74f399ed3a3ed205",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s22b.html",
+        "sizeBytes": 9506,
+        "sha256": "8838bc5bc6e172563f99fddd6e7fd55e9701d6aa30b7e8953b70886889a3db2d"
+      },
+      "score": {
+        "pdfUrl": "score/s22b.pdf",
+        "sizeBytes": 152139,
+        "sha256": "f1f1377d67e8700e1887b3103e5e57244dd96fbd3f7628ef538c645b8e3a18fd",
+        "imageUrls": [
+          "score/img/s22b-1.png"
+        ],
+        "imageSizeBytes": [
+          58742
+        ],
+        "imageSha256": [
+          "e8dc1fc1581968ca7e5e2adf9284a07f0dd39371e7f452324fb2986ea87a6a90"
+        ]
+      },
+      "order": 49
+    },
+    {
+      "id": "s23",
+      "title": "饗宴の杯に",
+      "yearLabel": "昭和二十三年寮歌",
+      "credits": [
+        "中坪清八君 作歌",
+        "堀井洵君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.079Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s23.mp3",
+        "vocalSizeBytes": 1985338,
+        "vocalSha256": "a427844bc76740d3e30e20015872c66353e2310116edcaff33d7d660bac04d4e",
+        "pianoMp3Url": "audio/piano/s23.midi",
+        "pianoSizeBytes": 1381,
+        "pianoSha256": "282fd70e6c5dc33263bf1303c99443808b2049156df84f14e859aefb8d321a3d",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s23.html",
+        "sizeBytes": 12533,
+        "sha256": "9b628ad0ee457b953a850e70954136c6943166fc350531419963297f7bca9468"
+      },
+      "score": {
+        "pdfUrl": "score/s23.pdf",
+        "sizeBytes": 136472,
+        "sha256": "3428bbfc0a46e4090e4a5bff75c38f6c729c89595586df26080a832ca0b99847",
+        "imageUrls": [
+          "score/img/s23-1.png"
+        ],
+        "imageSizeBytes": [
+          56159
+        ],
+        "imageSha256": [
+          "13f4c560b54b1e75bcc69f00358022f952d1c5fb0439282858ffe5c2840821a2"
+        ]
+      },
+      "order": 50
+    },
+    {
+      "id": "s23b",
+      "title": "春静寂なる",
+      "yearLabel": "昭和二十三年逍遙歌",
+      "credits": [
+        "中島通雄君 作歌",
+        "佐々木淳君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.081Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s23b.mp3",
+        "vocalSizeBytes": 2148760,
+        "vocalSha256": "d961e1ab6e47e4ec50ae168da7c0588c8f09983591fa770132d377536a63dcd0",
+        "pianoMp3Url": "audio/piano/s23b.midi",
+        "pianoSizeBytes": 1461,
+        "pianoSha256": "8347aabe6c68a754a211f26fea7a6f78749492faf6db51a8c6ded28134785111",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s23b.html",
+        "sizeBytes": 12754,
+        "sha256": "8418cfe9b337070c3675c2e5d06f6b81ac0d2694f855ab0d31fd618460b08388"
+      },
+      "score": {
+        "pdfUrl": "score/s23b.pdf",
+        "sizeBytes": 146048,
+        "sha256": "75e812f23520c3183742e6dd3250b20f4ed2e0ab5506f1afd552e1c4a95fd01f",
+        "imageUrls": [
+          "score/img/s23b-1.png"
+        ],
+        "imageSizeBytes": [
+          51932
+        ],
+        "imageSha256": [
+          "84eb652b072cb0d1ede224d9aca750cf996861a531fe11b2b2216d2ebe7efab1"
+        ]
+      },
+      "order": 51
+    },
+    {
+      "id": "s24",
+      "title": "彷徨へる心のままに",
+      "yearLabel": "昭和二十四年寮歌",
+      "credits": [
+        "池田基君 作歌",
+        "伊東嘉弘君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.082Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s24.mp3",
+        "vocalSizeBytes": 3437328,
+        "vocalSha256": "8169d03e8a169863d43db796b22aa5c2352bdcdede1aa4467194184a4a73e442",
+        "pianoMp3Url": "audio/piano/s24.midi",
+        "pianoSizeBytes": 1419,
+        "pianoSha256": "f52b9a871fd1304b612f69f829e7c4ecdc5d908ea09efe3480f110e05be91588",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s24.html",
+        "sizeBytes": 13363,
+        "sha256": "0d75604836dabca0e19ed3082ad23bc4cbd6b1c46dab4502fcd076746da65baf"
+      },
+      "score": {
+        "pdfUrl": "score/s24.pdf",
+        "sizeBytes": 141897,
+        "sha256": "c4c2a428bea394bc8f7a8f1f35c54b7c5082ff844e335e91e3be8b64f6045b72",
+        "imageUrls": [
+          "score/img/s24-1.png"
+        ],
+        "imageSizeBytes": [
+          58697
+        ],
+        "imageSha256": [
+          "7e659eaadbc4c1f93baa538c1ee305d68230356678c8d5f610fa10c1b4ffec5b"
+        ]
+      },
+      "order": 52
+    },
+    {
+      "id": "s25",
+      "title": "悠遠き日にあこがれて",
+      "yearLabel": "昭和二十五年度寮歌",
+      "credits": [
+        "高倉和昭君 作歌",
+        "金井倶光君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.083Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s25.mp3",
+        "vocalSizeBytes": 1650970,
+        "vocalSha256": "d405db52de5457f066e88637ad2d2f6368ef0f09e04b1654570efc67511ca9e3",
+        "pianoMp3Url": "audio/piano/s25.midi",
+        "pianoSizeBytes": 1686,
+        "pianoSha256": "9506ad1a7077fd5b2d406b1cf4202f5a99886872b00df7e53166bef7c621a07f",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s25.html",
+        "sizeBytes": 9816,
+        "sha256": "35d108617e24b23c14aa6460dd499d01340a1fdaf8812b2cd74c8dd5316c5ce5"
+      },
+      "score": {
+        "pdfUrl": "score/s25.pdf",
+        "sizeBytes": 152462,
+        "sha256": "cabc27f6efe355ff4969374008a8a7879408eefda88f206bf855c6c2a61a2005",
+        "imageUrls": [
+          "score/img/s25-1.png"
+        ],
+        "imageSizeBytes": [
+          65536
+        ],
+        "imageSha256": [
+          "a39b82c17899315e06ef73d54375b31301def66627484a776cb412ebe4785a5a"
+        ]
+      },
+      "order": 53
+    },
+    {
+      "id": "s26",
+      "title": "新らたなり天地",
+      "yearLabel": "昭和二十六年寮歌",
+      "credits": [
+        "長尾久司君 作歌",
+        "小林滋宗君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.084Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s26.mp3",
+        "vocalSizeBytes": 2826272,
+        "vocalSha256": "20dabcacd504c363bddc5c02621bd67c8d7313a230342c0a604d16cd2d36dbe6",
+        "pianoMp3Url": "audio/piano/s26.midi",
+        "pianoSizeBytes": 1691,
+        "pianoSha256": "ebf840ea188f5a0310e608cf75a30392e5fdde020f61dab867565e7c877cbdc9",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s26.html",
+        "sizeBytes": 8062,
+        "sha256": "5c05eee7b16d809298686793e44cb970ae4c9b344505d51a9847a802d23e4e33"
+      },
+      "score": {
+        "pdfUrl": "score/s26.pdf",
+        "sizeBytes": 107958,
+        "sha256": "2e447d5eef9981844d4f0b16a9d6dd9451c0b85fb91b7821770eddd5816793c0",
+        "imageUrls": [
+          "score/img/s26-1.png"
+        ],
+        "imageSizeBytes": [
+          63112
+        ],
+        "imageSha256": [
+          "3d94d7a30d564e4ac7fe7e2d70771bf5b9e270ebdd0b5e1f54a456d2dde32633"
+        ]
+      },
+      "order": 54
+    },
+    {
+      "id": "s27",
+      "title": "永遠の水のひろごり",
+      "yearLabel": "昭和二十七年度寮歌",
+      "credits": [
+        "村上啓司君 作歌",
+        "田畑実君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.085Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s27.mp3",
+        "vocalSizeBytes": 1845739,
+        "vocalSha256": "65952c83c63c7d6944781a97285b7d8a117fdeff0f723304b459816bf89e52f5",
+        "pianoMp3Url": "audio/piano/s27.midi",
+        "pianoSizeBytes": 2111,
+        "pianoSha256": "8a4b491b77c62f151148b08d75939fd5f990419f840fc824042cc3366f53f579",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s27.html",
+        "sizeBytes": 9996,
+        "sha256": "f9184f480a3b183efb68cdddfe11d0ead8aeb50298fa36193ca5a8cb26e9cd8c"
+      },
+      "score": {
+        "pdfUrl": "score/s27.pdf",
+        "sizeBytes": 156704,
+        "sha256": "d7bdf249377eb3204707d69ce8698c701a398c493b0e3056bc76bf6048afc87b",
+        "imageUrls": [
+          "score/img/s27-1.png"
+        ],
+        "imageSizeBytes": [
+          64716
+        ],
+        "imageSha256": [
+          "cc606c3b9bbdc17d3bd56a913568dfe6273f63e6a0d831f166e511650fc4e8ab"
+        ]
+      },
+      "order": 55
+    },
+    {
+      "id": "s28",
+      "title": "手をとりて美しき国を",
+      "yearLabel": "昭和二十八年度寮歌",
+      "credits": [
+        "山本玉樹君 作歌",
+        "三河勝彦君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.085Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s28.mp3",
+        "vocalSizeBytes": 3319881,
+        "vocalSha256": "2893bc490bfd43f6cc3b0811bb2aac5f915fcfd23e2b0e12896d9537a3044258",
+        "pianoMp3Url": "audio/piano/s28.midi",
+        "pianoSizeBytes": 1901,
+        "pianoSha256": "c00dfabb751545797c9299d609b344bbaf04003d987f83354108f75e5ba2c29c",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s28.html",
+        "sizeBytes": 6741,
+        "sha256": "3315022cfd027f53cb9e76faab02769dbc6a9ef6fc46bc64d3fedc363f84cb38"
+      },
+      "score": {
+        "pdfUrl": "score/s28.pdf",
+        "sizeBytes": 157978,
+        "sha256": "47ab8db073e82332f6a7afdda49289376cf010d8a197bb6c3e3e08f94283371c",
+        "imageUrls": [
+          "score/img/s28-1.png"
+        ],
+        "imageSizeBytes": [
+          65831
+        ],
+        "imageSha256": [
+          "8e5f0882fc558efe4dbda79a573befb13afe6e09170bb923319dfdc23f2e22ff"
+        ]
+      },
+      "order": 56
+    },
+    {
+      "id": "s30",
+      "title": "悲歌に血吐きし",
+      "yearLabel": "昭和三十年寮歌",
+      "credits": [
+        "柳田和朗君 作歌",
+        "菅原幸雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.087Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s30.mp3",
+        "vocalSizeBytes": 1896312,
+        "vocalSha256": "f2ae6cd62bd85e5c8196f7a2fb2058f1437c8d5a1228ebe9a0c9357740fc519e",
+        "pianoMp3Url": "audio/piano/s30.midi",
+        "pianoSizeBytes": 1418,
+        "pianoSha256": "efc764ec8720a0ebc3e173d8409a640f8f57f65be7c70c9aa4ed3c346f0952ef",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s30.html",
+        "sizeBytes": 13110,
+        "sha256": "358847568d67788c0af9ccd9197ebb6b7a607a83b90e84806baa3c33b0932737"
+      },
+      "score": {
+        "pdfUrl": "score/s30.pdf",
+        "sizeBytes": 143125,
+        "sha256": "4707cc0f1a80c879a37d7dcbd453dc3e0375907edc3577fcc387412d04a57f92",
+        "imageUrls": [
+          "score/img/s30-1.png"
+        ],
+        "imageSizeBytes": [
+          55902
+        ],
+        "imageSha256": [
+          "4585e4a9bcf0d64c12d6b1795573fb779c28647e012fc121f30850dc87808d8a"
+        ]
+      },
+      "order": 57
+    },
+    {
+      "id": "s32",
+      "title": "花繚乱の",
+      "yearLabel": "昭和三十二年寮歌",
+      "credits": [
+        "前島一淑君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.087Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s32.mp3",
+        "vocalSizeBytes": 2013759,
+        "vocalSha256": "c1c6fab32b8a52e5bf97c91d9cddb5a47ad8a14ad6139b4c66c5e9299658be66",
+        "pianoMp3Url": "audio/piano/s32.midi",
+        "pianoSizeBytes": 765,
+        "pianoSha256": "168e0ade64a27f4389365a4b2821f505172ec4f3af2a73e05c5e7d0434f992e8",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s32.html",
+        "sizeBytes": 7303,
+        "sha256": "2f7504cbf9b130bd94fa0ac7b47d16a5956fd8c2aef373c7af15dab00fd959f2"
+      },
+      "score": {
+        "pdfUrl": "score/s32.pdf",
+        "sizeBytes": 119542,
+        "sha256": "5b876bbd86f842441a9773807a9a0b9685c24b0fe9145a7f9e3a22a89caab1c7",
+        "imageUrls": [
+          "score/img/s32-1.png"
+        ],
+        "imageSizeBytes": [
+          33096
+        ],
+        "imageSha256": [
+          "47f5535a637c96591a0e241a098dddb213f564259beda7ae44ce6bde0991f3e5"
+        ]
+      },
+      "order": 58
+    },
+    {
+      "id": "s32b",
+      "title": "花咲き散りて",
+      "yearLabel": "昭和三十二年第五十回記念祭歌",
+      "credits": [
+        "佐伯政英君 作歌",
+        "小椋進君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.088Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s32b.mp3",
+        "vocalSizeBytes": 2478529,
+        "vocalSha256": "049eadfcebc9025afcbb77aac25b564908d546235973f90add7a2d3e060b9814",
+        "pianoMp3Url": "audio/piano/s32b.midi",
+        "pianoSizeBytes": 1126,
+        "pianoSha256": "0e8b610b9ff8d83906f8bd4232279579b01cedc2c54f3490ef33cab03a4e58b5",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s32b.html",
+        "sizeBytes": 6883,
+        "sha256": "7bc8ed367cb2a40ddcf0cfeb55684784c02d92bc473c3861205258cc1dd3acdd"
+      },
+      "score": {
+        "pdfUrl": "score/s32b.pdf",
+        "sizeBytes": 132109,
+        "sha256": "2fe4368b0169dbb9e920eb9d019c3a08c79684d4a9ba68c44d6854d001f32d14",
+        "imageUrls": [
+          "score/img/s32b-1.png"
+        ],
+        "imageSizeBytes": [
+          48088
+        ],
+        "imageSha256": [
+          "7d1430bd18789b22927ac5f625c9d32408cb3e8f9495e69fc7c24475336e7ff6"
+        ]
+      },
+      "order": 59
+    },
+    {
+      "id": "s33",
+      "title": "吾れ憧れし",
+      "yearLabel": "昭和三十三年寮歌",
+      "credits": [
+        "佐伯政英君 作歌",
+        "佐藤一正君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.089Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s33.mp3",
+        "vocalSizeBytes": 3716525,
+        "vocalSha256": "fe4e23ff09f4b512df20c34c4fe4b0969bd6e6dc74575966655cd0df9fe24125",
+        "pianoMp3Url": "audio/piano/s33.midi",
+        "pianoSizeBytes": 1225,
+        "pianoSha256": "16a7352ce188b6707f7b582d31116e06f42f013f3538ea363715d26391493806",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s33.html",
+        "sizeBytes": 7213,
+        "sha256": "54ef5b00361673837ea6481d9f580b580b9c66475a05760e9f8418923974d788"
+      },
+      "score": {
+        "pdfUrl": "score/s33.pdf",
+        "sizeBytes": 142919,
+        "sha256": "3f97859f17e044dc704948288e16b7f7678c9046d8ecb8b8b62e85cdd5c7b34a",
+        "imageUrls": [
+          "score/img/s33-1.png"
+        ],
+        "imageSizeBytes": [
+          46426
+        ],
+        "imageSha256": [
+          "c26cd2ece8193137a733f605584e0a983c6b1bc1c06e3bf1c77bcc124fe29ab3"
+        ]
+      },
+      "order": 60
+    },
+    {
+      "id": "s34",
+      "title": "清き生命の",
+      "yearLabel": "昭和三十四年寮歌",
+      "credits": [
+        "吉野生壮君 作歌",
+        "中川清吾君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.090Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s34.mp3",
+        "vocalSizeBytes": 1127685,
+        "vocalSha256": "e695c60211d175fc02eac0d2292985528887def601ba38480b18714c8d8a283d",
+        "pianoMp3Url": "audio/piano/s34.midi",
+        "pianoSizeBytes": 1342,
+        "pianoSha256": "3666cf63abc11f3d667bc05053fe47d8cbc1abc62b15718835835baf2e863620",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s34.html",
+        "sizeBytes": 7134,
+        "sha256": "253c312a84c59f63ec53bdd682883569c2850a0f7dfd657ac589ac8640c130e0"
+      },
+      "score": {
+        "pdfUrl": "score/s34.pdf",
+        "sizeBytes": 148657,
+        "sha256": "71207c9e429956ac1f4047d0ef17e2f72b0640ce5af15131c14c59744084f3dd",
+        "imageUrls": [
+          "score/img/s34-1.png"
+        ],
+        "imageSizeBytes": [
+          52815
+        ],
+        "imageSha256": [
+          "f574cbd07b8c11c15b3b7c8245c64588f37e9533f6cd33f1bbd88306f20644c0"
+        ]
+      },
+      "order": 61
+    },
+    {
+      "id": "s35",
+      "title": "茫洋の海",
+      "yearLabel": "昭和三十五年寮歌",
+      "credits": [
+        "三浦清一郎君 作歌",
+        "前野紀一君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.091Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s35.mp3",
+        "vocalSizeBytes": 2162134,
+        "vocalSha256": "515d1e4456fbe8e8b2c185caaeb519c475fe071dad10a1f27c7d7347eb30277a",
+        "pianoMp3Url": "audio/piano/s35.midi",
+        "pianoSizeBytes": 3422,
+        "pianoSha256": "0d635bbdfe13237a241bffdb927e20340024ae0d5ce8a01d8a5ac578e9d08aca",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s35.html",
+        "sizeBytes": 6988,
+        "sha256": "1ec67370ee31dd8621bc41e20da231d6956fa44bd2a2d88960b19a3cfd8faf4d"
+      },
+      "score": {
+        "pdfUrl": "score/s35.pdf",
+        "sizeBytes": 211516,
+        "sha256": "1f4d2eea558e5e3f7ace905dff601c4a6e01f9b033c836c020bfee5ecca8feaa",
+        "imageUrls": [
+          "score/img/s35-1.png"
+        ],
+        "imageSizeBytes": [
+          123944
+        ],
+        "imageSha256": [
+          "b9c3c4019028a7019408b91f5f0edc69d27b3f670bccd2742a975d5f228e1e2d"
+        ]
+      },
+      "order": 62
+    },
+    {
+      "id": "s36",
+      "title": "甦えれ白き辛夷よ",
+      "yearLabel": "昭和三十六年度寮歌",
+      "credits": [
+        "小川徳人君 作歌",
+        "脇地炯君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.093Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s36.mp3",
+        "vocalSizeBytes": 1512208,
+        "vocalSha256": "40c9a283610e84e62ef23f59a3072ad6fcd8561d5c49af361f4930572127fac2",
+        "pianoMp3Url": "audio/piano/s36.midi",
+        "pianoSizeBytes": 2032,
+        "pianoSha256": "ea77f8058dccee61f944b8fe7564648a202847b1413bd81a5631c6f409ae7331",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s36.html",
+        "sizeBytes": 11564,
+        "sha256": "c501bab5200392034c9560a0fb3c8291eaac3630825da731940a493f067097c7"
+      },
+      "score": {
+        "pdfUrl": "score/s36.pdf",
+        "sizeBytes": 158295,
+        "sha256": "4f41dbe6a548be4b08dfef1b4480727b7937872dc35425d82e003549a8194c87",
+        "imageUrls": [
+          "score/img/s36-1.png"
+        ],
+        "imageSizeBytes": [
+          73504
+        ],
+        "imageSha256": [
+          "6111920a3382cdabe1545a7733048e018bd254b0005b869dbe1a101415b9b9d1"
+        ]
+      },
+      "order": 63
+    },
+    {
+      "id": "s37",
+      "title": "壁歌は語る",
+      "yearLabel": "昭和三十七年寮歌",
+      "credits": [
+        "執行洋視君 作歌",
+        "助川秀三郎君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.093Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s37.mp3",
+        "vocalSizeBytes": 2415000,
+        "vocalSha256": "bbb4cacc1156b6280bfc4503f4cd2b46852b194c2d436ebdd922c4147ab670fa",
+        "pianoMp3Url": "audio/piano/s37.midi",
+        "pianoSizeBytes": 1253,
+        "pianoSha256": "3044d810aa3755a9a4e20e3b83dca9aaf28aaa0f9d3dfc0031e88700c5869d7c",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s37.html",
+        "sizeBytes": 6940,
+        "sha256": "7f12dac6c9a066f677bd4a06b72a41f80cf02e5e55889089341a2bd8870c306a"
+      },
+      "score": {
+        "pdfUrl": "score/s37.pdf",
+        "sizeBytes": 146113,
+        "sha256": "5b961c8c8e3e6c0b608801de493e06663d48e239b42aa256e50a32c79802a008",
+        "imageUrls": [
+          "score/img/s37-1.png"
+        ],
+        "imageSizeBytes": [
+          54799
+        ],
+        "imageSha256": [
+          "6dab2f0cb3cfff0870a772a708b0dc746ad79a94d116885a16629b7f50599e21"
+        ]
+      },
+      "order": 64
+    },
+    {
+      "id": "s38",
+      "title": "凋落正に秋深し",
+      "yearLabel": "昭和三十八年度寮歌",
+      "credits": [
+        "諏訪正明君 作歌",
+        "宮田睦彦君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.094Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s38.mp3",
+        "vocalSizeBytes": 5009690,
+        "vocalSha256": "82feee6b35ed86e1b3a3c70083dadef2237f44b44b3d5c3544316b6ba47fa6d4",
+        "pianoMp3Url": "audio/piano/s38.midi",
+        "pianoSizeBytes": 1260,
+        "pianoSha256": "f91ceceb5ee33b612767a425ec82735b1d31dfb24a3e6c3587adfa355bda1fa7",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s38.html",
+        "sizeBytes": 8579,
+        "sha256": "13fa7aedbaac579719f93f35cba467c033ed8c42a17ae83208c8a69903187229"
+      },
+      "score": {
+        "pdfUrl": "score/s38.pdf",
+        "sizeBytes": 135228,
+        "sha256": "fdb3409b0e2ecb34f555982395feb6bc070a808e71054a67a427e255abc3a5cc",
+        "imageUrls": [
+          "score/img/s38-1.png"
+        ],
+        "imageSizeBytes": [
+          46107
+        ],
+        "imageSha256": [
+          "1f1d07b349e0abf01866decb3646234a4a6bcca044db7e82513f4f4a5773f949"
+        ]
+      },
+      "order": 65
+    },
+    {
+      "id": "s39",
+      "title": "偉大なる北溟の自然",
+      "yearLabel": "昭和三十九年度寮歌",
+      "credits": [
+        "司馬威彦君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.095Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s39.mp3",
+        "vocalSizeBytes": 3865318,
+        "vocalSha256": "8b56c6160db912650304cf0e34dc7f15409cb8778bf2e9bed659ac3783c694d6",
+        "pianoMp3Url": "audio/piano/s39.midi",
+        "pianoSizeBytes": 5308,
+        "pianoSha256": "c58aa7128e74d4b1cb4d9a3692fda34ad62a3797bcf64305ede4cc2a88dc8416",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s39.html",
+        "sizeBytes": 13161,
+        "sha256": "2ba89d6f08ede010279207264741c4748950680ec8e6f61bdd1c34d648716e53"
+      },
+      "score": {
+        "pdfUrl": "score/s39.pdf",
+        "sizeBytes": 284335,
+        "sha256": "8f0cd4b940e44fbd6196bd421672db99693e6a1590ee9001969eb271bee9a2d6",
+        "imageUrls": [
+          "score/img/s39-1.png",
+          "score/img/s39-2.png"
+        ],
+        "imageSizeBytes": [
+          123727,
+          47273
+        ],
+        "imageSha256": [
+          "8578b87fe992623812054611fb56d646a8a37ba8f946bb38a092ab55f0e1b53c",
+          "39ce937919644d8cca7b8d6120e9c2a48a6d39de14fc9dd2beabdc928104724c"
+        ]
+      },
+      "order": 66
+    },
+    {
+      "id": "s40",
+      "title": "新しき陽は",
+      "yearLabel": "昭和四十年度寮歌",
+      "credits": [
+        "金子公良君 作歌",
+        "西雪弘光君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.096Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s40.mp3",
+        "vocalSizeBytes": 1897566,
+        "vocalSha256": "4c75e8c71998351fbf8aaea195d2371f9b4013b3ebeef25504229425c6767c0b",
+        "pianoMp3Url": "audio/piano/s40.midi",
+        "pianoSizeBytes": 1210,
+        "pianoSha256": "52ec1820fe380d29074ebbfcf77deb9dcc23e9e86027800ef710478b19e90e2a",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s40.html",
+        "sizeBytes": 8002,
+        "sha256": "0ee0633d1e17bf0502ee1da50a4fe8c386c3abbaa812ee0cce8c97edd289d4d4"
+      },
+      "score": {
+        "pdfUrl": "score/s40.pdf",
+        "sizeBytes": 136113,
+        "sha256": "d3f8906e967b27bfa7bcecf2a2965b12e71cb6520254817693bcf958943d6d73",
+        "imageUrls": [
+          "score/img/s40-1.png"
+        ],
+        "imageSizeBytes": [
+          44800
+        ],
+        "imageSha256": [
+          "2d9cd68ee45aca5978df7949c305d85eceb6d33a225f65eb5043fc3f211865c4"
+        ]
+      },
+      "order": 67
+    },
+    {
+      "id": "s41",
+      "title": "いつの日か生命結ばん",
+      "yearLabel": "昭和四十一年寮歌",
+      "credits": [
+        "須藤洋一君 作歌",
+        "吉川正文君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.097Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s41.mp3",
+        "vocalSizeBytes": 3296058,
+        "vocalSha256": "5560bd8ab09f308fe3124723cea61ee99ca52b83a2ba285cc28af7e4e003626a",
+        "pianoMp3Url": "audio/piano/s41.midi",
+        "pianoSizeBytes": 1347,
+        "pianoSha256": "011cf4a01cf395002710878dbaea9faea3a755ba05b1eb71cb69ed85b672081c",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s41.html",
+        "sizeBytes": 15017,
+        "sha256": "b136827723acaf0d0bd44e844d434f5006ec4b433fae4560f7ed2f435272af3e"
+      },
+      "score": {
+        "pdfUrl": "score/s41.pdf",
+        "sizeBytes": 150990,
+        "sha256": "0205c08602674b8f2a42d2fc0173ff632f9fe978b66b2f40a64e7adb89117524",
+        "imageUrls": [
+          "score/img/s41-1.png"
+        ],
+        "imageSizeBytes": [
+          51453
+        ],
+        "imageSha256": [
+          "e110a3a91f15d46ba653084c55d3285f2127739130e735a0378600aefdcfb3e3"
+        ]
+      },
+      "order": 68
+    },
+    {
+      "id": "s42",
+      "title": "寒気身を刺す",
+      "yearLabel": "昭和四十二年寮歌",
+      "credits": [
+        "岡田雄三君 作歌",
+        "森田弘彦君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.099Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s42.mp3",
+        "vocalSizeBytes": 2883114,
+        "vocalSha256": "3ed871c622144195560ebcde7064294b7326083d249b929a7b1b904ba0697c8c",
+        "pianoMp3Url": "audio/piano/s42.midi",
+        "pianoSizeBytes": 1341,
+        "pianoSha256": "2d93b66c8f75cf29cdd5552f833a6bb6190e42ac2a7dea21b6c3a381ba4aa456",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s42.html",
+        "sizeBytes": 8553,
+        "sha256": "717e90bcd1796c3da5453f65674790491b280604b49d969dd522f0e0e1f55f21"
+      },
+      "score": {
+        "pdfUrl": "score/s42.pdf",
+        "sizeBytes": 144469,
+        "sha256": "a094d3047a2a75a49716da37bacc4d46b1300ae1e591c9b08726659196476876",
+        "imageUrls": [
+          "score/img/s42-1.png"
+        ],
+        "imageSizeBytes": [
+          53430
+        ],
+        "imageSha256": [
+          "4ae15c22568a701aba3617db5c3ce846cde9ca83bf52d2c1f0d6742ba7c73d8a"
+        ]
+      },
+      "order": 69
+    },
+    {
+      "id": "s42b",
+      "title": "芳香漂う",
+      "yearLabel": "昭和四十二年第六十回記念祭歌",
+      "credits": [
+        "稲田雅久君 作歌",
+        "名田正信君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.100Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s42b.mp3",
+        "vocalSizeBytes": 2295881,
+        "vocalSha256": "699610dc776fd31d5816bfffb5617ef30e585e180947149139538c8743aebe30",
+        "pianoMp3Url": "audio/piano/s42b.midi",
+        "pianoSizeBytes": 1761,
+        "pianoSha256": "f593974dbb0824f809957fd97a9b7c4a8f0afec6d17e253231972f4314a95fa0",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s42b.html",
+        "sizeBytes": 15167,
+        "sha256": "0adceba6f2bfb40f3a8e06695313cc53b52ad5036f00c783faee131d31a3a8b8"
+      },
+      "score": {
+        "pdfUrl": "score/s42b.pdf",
+        "sizeBytes": 157513,
+        "sha256": "7225d3c314ce87334e5a2bc171fdcce634f2c29130bbfc7a213deb722a53fcf2",
+        "imageUrls": [
+          "score/img/s42b-1.png"
+        ],
+        "imageSizeBytes": [
+          58014
+        ],
+        "imageSha256": [
+          "e79f29f24682d0b116df0a7d96a4a1f6562d5a2df81317f475e1a8d418a1052b"
+        ]
+      },
+      "order": 70
+    },
+    {
+      "id": "s43",
+      "title": "樹梢霧海に",
+      "yearLabel": "昭和四十三年寮歌",
+      "credits": [
+        "新橋登君 作歌",
+        "佐藤菊男君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.101Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s43.mp3",
+        "vocalSizeBytes": 2356903,
+        "vocalSha256": "b1406aa9e3b6fc34716240c9ca934b844733ed2ed6f2e382d178f28b24cf55e1",
+        "pianoMp3Url": "audio/piano/s43.midi",
+        "pianoSizeBytes": 2494,
+        "pianoSha256": "0c043fd9ab516c2e9033423fd33d77f518b75a461b346d8d58148a63cd27dde2",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s43.html",
+        "sizeBytes": 8868,
+        "sha256": "6a46d6114386c255807d710848a1da220cedcfe180882f564681685b7a979f45"
+      },
+      "score": {
+        "pdfUrl": "score/s43.pdf",
+        "sizeBytes": 190810,
+        "sha256": "23f2c8ba70046d5aa0cd8ff941cbfdd9d393229266a39c34baa2eaa2663d641a",
+        "imageUrls": [
+          "score/img/s43-1.png"
+        ],
+        "imageSizeBytes": [
+          84279
+        ],
+        "imageSha256": [
+          "d42e39b353c6ad611c240bde8df2958ff65f43751d8737c7d026ea50c2eb6117"
+        ]
+      },
+      "order": 71
+    },
+    {
+      "id": "s44",
+      "title": "孤独に満てる",
+      "yearLabel": "昭和四十四年寮歌",
+      "credits": [
+        "山崎芳行君 作歌",
+        "服部泰明君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.102Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s44.mp3",
+        "vocalSizeBytes": 1774268,
+        "vocalSha256": "c79fa706a3632e31459ea8a9fb1242e1c4594fd66eb2ba76a0697c3afd4f969e",
+        "pianoMp3Url": "audio/piano/s44.midi",
+        "pianoSizeBytes": 1722,
+        "pianoSha256": "d017955676e28dd078e553135f8bcf8dc91733810261525c9524a7fba3acc81d",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s44.html",
+        "sizeBytes": 12038,
+        "sha256": "e7e923a88a634c24428085d1845a88611a3e6bbad53b2f21d7dfe17cebc6227b"
+      },
+      "score": {
+        "pdfUrl": "score/s44.pdf",
+        "sizeBytes": 155410,
+        "sha256": "a7d8ee0c19248a85769a1c411c7eb4cbf20059a2d4ba5f5e506817ba6ddcb9c4",
+        "imageUrls": [
+          "score/img/s44-1.png"
+        ],
+        "imageSizeBytes": [
+          63960
+        ],
+        "imageSha256": [
+          "eb468da8bbc7c97f166123f45c489300420112c3c2e80e36eb26c24dceb9151e"
+        ]
+      },
+      "order": 72
+    },
+    {
+      "id": "s45",
+      "title": "秋逍遙",
+      "yearLabel": "昭和四十五年寮歌",
+      "credits": [
+        "熊野芳明君 作歌",
+        "吉田守男君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.104Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s45.mp3",
+        "vocalSizeBytes": 3571075,
+        "vocalSha256": "1b9bb3c2889fe54c7459d0cece02a7bb4c42c8aa66e5ec80f0b7a68eaa6e2b20",
+        "pianoMp3Url": "audio/piano/s45.midi",
+        "pianoSizeBytes": 1320,
+        "pianoSha256": "b64a040076fd85aee2d37a7f65bd8b7e0bdc257b3305c19784f23752948be0db",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s45.html",
+        "sizeBytes": 11112,
+        "sha256": "f9e3949a271a5a501f52eea1229415b52024fe2c4d1e0c9a6dd89c8b83d461b9"
+      },
+      "score": {
+        "pdfUrl": "score/s45.pdf",
+        "sizeBytes": 141636,
+        "sha256": "7e1930986980a87d95da4cda0c950dc42a4d2f3e5599e4231ee3ea11752cf76d",
+        "imageUrls": [
+          "score/img/s45-1.png"
+        ],
+        "imageSizeBytes": [
+          47763
+        ],
+        "imageSha256": [
+          "c3e6132d014e1fb83e119de22a212d1c1f6c94a12cb1c14752fdc13fc4123296"
+        ]
+      },
+      "order": 73
+    },
+    {
+      "id": "s46",
+      "title": "朔北に",
+      "yearLabel": "昭和四十六年寮歌",
+      "credits": [
+        "伊藤正朗君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.105Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s46.mp3",
+        "vocalSizeBytes": 2826272,
+        "vocalSha256": "6b51b99366106f7281b82b4b2679c74ec6acfddf468f2f826ec205d363092a81",
+        "pianoMp3Url": "audio/piano/s46.midi",
+        "pianoSizeBytes": 2027,
+        "pianoSha256": "92175e180ec1be9bcde0cd0c3069bdbe2a566a72530f476621d97d742d350c41",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s46.html",
+        "sizeBytes": 9804,
+        "sha256": "6545e39a2c5ffb0050f34a7dc65974a7c03849b011989e148ff2f10ba1c920b9"
+      },
+      "score": {
+        "pdfUrl": "score/s46.pdf",
+        "sizeBytes": 154003,
+        "sha256": "2b3fc7c786b589fae7b8c27a44aa6d76b3edb5feceebb7231b88bb95c55cc451",
+        "imageUrls": [
+          "score/img/s46-1.png"
+        ],
+        "imageSizeBytes": [
+          65604
+        ],
+        "imageSha256": [
+          "7bc7179ac31a373ea91fc7bcab234359f811e7d44d8b20167fcbda342f7bb3c8"
+        ]
+      },
+      "order": 74
+    },
+    {
+      "id": "s47",
+      "title": "楡陵に月は",
+      "yearLabel": "昭和四十七年寮歌",
+      "credits": [
+        "加藤秀弘君 作歌",
+        "矢野哲憲君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.106Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s47.mp3",
+        "vocalSizeBytes": 2279581,
+        "vocalSha256": "5e7af6648dad98733d7d0c1a959ee484974415ca1b1f656940b94b0d165ab5ec",
+        "pianoMp3Url": "audio/piano/s47.midi",
+        "pianoSizeBytes": 1071,
+        "pianoSha256": "943196b660199c3a5ad5b28fc074e23e550d087e665627c3228ae30ff7323682",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s47.html",
+        "sizeBytes": 9637,
+        "sha256": "db4f88a30563148667c47b1edd3bf69527519fb2aac0767168ef1db89a011daa"
+      },
+      "score": {
+        "pdfUrl": "score/s47.pdf",
+        "sizeBytes": 141743,
+        "sha256": "ea6e5c01635ae27e8c264c7ec0a223d0cb4e53b7a229a834555787f169c4391b",
+        "imageUrls": [
+          "score/img/s47-1.png"
+        ],
+        "imageSizeBytes": [
+          43653
+        ],
+        "imageSha256": [
+          "f8c51bc4bbc5e4a1fdcb3b116945bff4da58a3213bb0e75cc3ce08ba08ef7434"
+        ]
+      },
+      "order": 75
+    },
+    {
+      "id": "s48",
+      "title": "冬の大地に",
+      "yearLabel": "昭和四十八年寮歌",
+      "credits": [
+        "伊藤潤平君 作歌",
+        "矢野哲憲君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.107Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s48.mp3",
+        "vocalSizeBytes": 1639267,
+        "vocalSha256": "6d6b32e55d3aed313f1334d2a6db7a881cd96948f94219c381ac50f181fc1af6",
+        "pianoMp3Url": "audio/piano/s48.midi",
+        "pianoSizeBytes": 1166,
+        "pianoSha256": "67b1eeaee07247d56b9fd7c3b185336110c0625e279b21208750cb458409c507",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s48.html",
+        "sizeBytes": 9770,
+        "sha256": "183474aa3f020da84619c423af5cc7bb64c97cc623ad9c4f7cc510278b0ddf0c"
+      },
+      "score": {
+        "pdfUrl": "score/s48.pdf",
+        "sizeBytes": 134206,
+        "sha256": "0df6148a6938ec2cb08d9560d2dec546326ab64a1f4355387d40cd3d85a3b615",
+        "imageUrls": [
+          "score/img/s48-1.png"
+        ],
+        "imageSizeBytes": [
+          48669
+        ],
+        "imageSha256": [
+          "2eadf47036aa7f5783fddf83215f99a688d39e44513c95cb9bf677f4acc43ccd"
+        ]
+      },
+      "order": 76
+    },
+    {
+      "id": "s49",
+      "title": "北の都は",
+      "yearLabel": "昭和四十九年寮歌",
+      "credits": [
+        "大森秀治君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.108Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s49.mp3",
+        "vocalSizeBytes": 4171264,
+        "vocalSha256": "ee08857e85103ead2d0079b5c7b836d628534e2afb862204688d37abe4d7a71c",
+        "pianoMp3Url": "audio/piano/s49.midi",
+        "pianoSizeBytes": 1623,
+        "pianoSha256": "42e02e86c68cfc9bb74cb36f9f7461c8e682364ebfd37dda2ac58de16623378f",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s49.html",
+        "sizeBytes": 10656,
+        "sha256": "be70280ea138daa7f01e42f7f593c77cd6634274604e2abf2b3451fa58b997ab"
+      },
+      "score": {
+        "pdfUrl": "score/s49.pdf",
+        "sizeBytes": 132507,
+        "sha256": "07e03e2efc2a02ddd5c4ef6e3e2e00cdfc3c0a5960b6a1ad5f7e4cff3e9280d2",
+        "imageUrls": [
+          "score/img/s49-1.png"
+        ],
+        "imageSizeBytes": [
+          41844
+        ],
+        "imageSha256": [
+          "4c203796685ac473dc8f1bbb827bf4f86f51b77bf7388a8d5ae46aa4021414f9"
+        ]
+      },
+      "order": 77
+    },
+    {
+      "id": "s50",
+      "title": "憧憬の故郷",
+      "yearLabel": "昭和五十年寮歌",
+      "credits": [
+        "佐藤守君 作歌",
+        "関川哲夫君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.109Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s50.mp3",
+        "vocalSizeBytes": 1167809,
+        "vocalSha256": "c581a6677850aee4d53618350c6c273c2d1c1764206bb95dc0305a6e5cd08de3",
+        "pianoMp3Url": "audio/piano/s50.midi",
+        "pianoSizeBytes": 2113,
+        "pianoSha256": "57b1a96034352ef0c57ba71a5f8a4e6151242f671ce9e35533dcea361bfdab83",
+        "vocalAlternates": [
+          {
+            "id": "guitar",
+            "label": "ギター",
+            "mp3Url": "audio/vocal/s50__alt_guitar.mp3",
+            "sizeBytes": 2282507,
+            "sha256": "19f6655fc8b522cd1d8b3341a4bd53621c5ac2e8059a5b89a9824d17baa812fd"
+          }
+        ],
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s50.html",
+        "sizeBytes": 9358,
+        "sha256": "9aaadd1b3751f671b186dea865bfc3383a6f74150624a714822f88aee2583f30"
+      },
+      "score": {
+        "pdfUrl": "score/s50.pdf",
+        "sizeBytes": 151121,
+        "sha256": "eae24de94dc56c5576f42153f1fc55cb6ef0b9b07776a3bab0acb8a7996e336c",
+        "imageUrls": [
+          "score/img/s50-1.png"
+        ],
+        "imageSizeBytes": [
+          58580
+        ],
+        "imageSha256": [
+          "6273a281c45e9357f4e6ef9facaa084704f2852d4b58154457a78d33917e7c83"
+        ]
+      },
+      "order": 78
+    },
+    {
+      "id": "s51",
+      "title": "いつの日にか",
+      "yearLabel": "昭和五十一年寮歌",
+      "credits": [
+        "小嶋茂君 作歌",
+        "真鍋利徳君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.110Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s51.mp3",
+        "vocalSizeBytes": 1866637,
+        "vocalSha256": "1cd56d5c19c2281ff6acd267a8856be74c9d963beaf10219e047a54e6a2a943a",
+        "pianoMp3Url": "audio/piano/s51.midi",
+        "pianoSizeBytes": 2021,
+        "pianoSha256": "c14360bbdab2698b00db399059f5f2a99bda0da66b995ee9e8fee6aaa9a40523",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s51.html",
+        "sizeBytes": 9700,
+        "sha256": "683b64bc1be536972b750c74165138a156b5dfc71cf6b551f56288ba81a3970a"
+      },
+      "score": {
+        "pdfUrl": "score/s51.pdf",
+        "sizeBytes": 141907,
+        "sha256": "6a44bd6473c13841e8a54532e509e3bcac2dfa87e0277cef1fc3ebdf4f0d9fe3",
+        "imageUrls": [
+          "score/img/s51-1.png"
+        ],
+        "imageSizeBytes": [
+          56649
+        ],
+        "imageSha256": [
+          "4476c1e5af3d4d954ebdccbc00af2b4b6c17fda6b555ca3199b48f5b9fb125dc"
+        ]
+      },
+      "order": 79
+    },
+    {
+      "id": "s52",
+      "title": "新な燈火",
+      "yearLabel": "昭和五十二年寮歌",
+      "credits": [
+        "石川徹君 作歌",
+        "元辻毅君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.111Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s52.mp3",
+        "vocalSizeBytes": 1442827,
+        "vocalSha256": "b7cbd8dc137c8833210c7ef73a52123785553aaeec02905078f1f2dd789d450d",
+        "pianoMp3Url": "audio/piano/s52.midi",
+        "pianoSizeBytes": 2387,
+        "pianoSha256": "d182d451e0be554fbb39b670a4d491ec1b51e765520bbeaa68b4c10b50ca1d64",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s52.html",
+        "sizeBytes": 9453,
+        "sha256": "cf98190a5878757161879fa14ab61f44e7575b9e51fb127d02b299cb98cb69fc"
+      },
+      "score": {
+        "pdfUrl": "score/s52.pdf",
+        "sizeBytes": 161359,
+        "sha256": "309690afb712fe11c8f76410c628406327b512b9e5ed8853eb336c06ec97c77d",
+        "imageUrls": [
+          "score/img/s52-1.png"
+        ],
+        "imageSizeBytes": [
+          58876
+        ],
+        "imageSha256": [
+          "42bd07820b5f4d175a1535e5bb5155be2bcfc3d2af562153850719d1ecd44cbb"
+        ]
+      },
+      "order": 80
+    },
+    {
+      "id": "s53",
+      "title": "恵迪節",
+      "yearLabel": "昭和五十三年寮歌",
+      "credits": [
+        "甲斐陽輔君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.112Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s53.mp3",
+        "vocalSizeBytes": 2392430,
+        "vocalSha256": "dc01a8a9f5f1791820fde7d43ebe513ed22ef382997b77036bff93cfb0a0b3b7",
+        "pianoMp3Url": "audio/piano/s53.midi",
+        "pianoSizeBytes": 3022,
+        "pianoSha256": "e0255246735685eadb87c95728f3c7dcedb0a418fe2a48c983a4077cef7a3abc",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s53.html",
+        "sizeBytes": 7229,
+        "sha256": "415c234b8d4e42a6cd092b9f5824cef306ab1b3828685887ab23c5d77b6d5943"
+      },
+      "score": {
+        "pdfUrl": "score/s53.pdf",
+        "sizeBytes": 178735,
+        "sha256": "08524e3f01b6eb24b7ed13563b4299bc815b4380f29bfb32f3a6f67c4518efb5",
+        "imageUrls": [
+          "score/img/s53-1.png"
+        ],
+        "imageSizeBytes": [
+          65036
+        ],
+        "imageSha256": [
+          "c4304fb6cff494a9552ec72797bb4770df53af2fe2302b945864700e21ebcc3f"
+        ]
+      },
+      "order": 81
+    },
+    {
+      "id": "s53b",
+      "title": "草は萠え出で",
+      "yearLabel": "昭和五十三年第七十回記念祭歌",
+      "credits": [
+        "朝倉仁樹君 作歌",
+        "田坂幸平君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.113Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s53b.mp3",
+        "vocalSizeBytes": 2462229,
+        "vocalSha256": "c35183812ca57fd2d7216d0d7a98f5e81d066aa4f91037e7184775291367bfa6",
+        "pianoMp3Url": "audio/piano/s53b.midi",
+        "pianoSizeBytes": 2443,
+        "pianoSha256": "3233ea2e5c3d4c9dd345b513bcd32f8eeb01f48ad863ae312002d0e1218493c9",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s53b.html",
+        "sizeBytes": 9420,
+        "sha256": "83f6cc570fabbcd5e5fae5a9156944d18d7adccc4476859c453bafaf03d62e38"
+      },
+      "score": {
+        "pdfUrl": "score/s53b.pdf",
+        "sizeBytes": 155038,
+        "sha256": "4646c40335f857c64a7550b522215978629d1bd35c95de746038759ddd95bbaf",
+        "imageUrls": [
+          "score/img/s53b-1.png"
+        ],
+        "imageSizeBytes": [
+          52774
+        ],
+        "imageSha256": [
+          "631c525d594e5e2bd9161d1f32217cb426e86db0878e0b6442171cafe7525a4a"
+        ]
+      },
+      "order": 82
+    },
+    {
+      "id": "s54",
+      "title": "うす紅の",
+      "yearLabel": "昭和五十四年寮歌",
+      "credits": [
+        "鶴原文孝君 作歌",
+        "高田和重君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.114Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s54.mp3",
+        "vocalSizeBytes": 3606601,
+        "vocalSha256": "9e3cbd64d21517a6a5c2a1af5b551dd78e588ca866b45efc5d765495827d0e8b",
+        "pianoMp3Url": "audio/piano/s54.midi",
+        "pianoSizeBytes": 1677,
+        "pianoSha256": "a6d844d2c34fe01b410de7dca82ab9c26b778a6b06494b424bb83eef0b06d47e",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s54.html",
+        "sizeBytes": 11040,
+        "sha256": "37678e10aa94f121d544885359e09c63d1244640932206b76851fb104188d990"
+      },
+      "score": {
+        "pdfUrl": "score/s54.pdf",
+        "sizeBytes": 152461,
+        "sha256": "7e55ac7c537331a7a3691d7b39adfc76f50ca0e4f9d3f621c8d595d3a62d1955",
+        "imageUrls": [
+          "score/img/s54-1.png"
+        ],
+        "imageSizeBytes": [
+          58001
+        ],
+        "imageSha256": [
+          "b9f8ebaf4885cb7a49f5cdc0e35a51279ee2ed5df8daaf5056e1e1d467d7782f"
+        ]
+      },
+      "order": 83
+    },
+    {
+      "id": "s55",
+      "title": "楡は枯れず",
+      "yearLabel": "昭和五十五年寮歌",
+      "credits": [
+        "新井桂二君 作歌",
+        "奥田和人君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.115Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s55.mp3",
+        "vocalSizeBytes": 1980740,
+        "vocalSha256": "08e3d10af5522bd2c89f4354b47f3211a238a859ac90b9c897074247d0a5b1a8",
+        "pianoMp3Url": "audio/piano/s55.midi",
+        "pianoSizeBytes": 1763,
+        "pianoSha256": "03dfe60c02349a5a42b3a93f09c4202e44c1c9ba5f07c95408f5c8e308719811",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s55.html",
+        "sizeBytes": 10323,
+        "sha256": "db6396b4cda80a8b74fad4ba103d510a80e0bf73f59dfc253b5f2233a1a99829"
+      },
+      "score": {
+        "pdfUrl": "score/s55.pdf",
+        "sizeBytes": 147623,
+        "sha256": "58e39eaa2e3bdd99691384fd3d201db1fd7ae9987b18c5af38f4baf615d78787",
+        "imageUrls": [
+          "score/img/s55-1.png"
+        ],
+        "imageSizeBytes": [
+          50890
+        ],
+        "imageSha256": [
+          "37f6696f8102df725771ddbd39c524d55dd4b2bca1cdb2924a3e952f5d2cd9f8"
+        ]
+      },
+      "order": 84
+    },
+    {
+      "id": "s56",
+      "title": "汝と我の",
+      "yearLabel": "昭和五十六年寮歌",
+      "credits": [
+        "山根誠君 作歌",
+        "長谷部健君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.116Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s56.mp3",
+        "vocalSizeBytes": 3033161,
+        "vocalSha256": "3ba0cd8c2407a8b98b55c6fc433c4af11e9eeb08182c1b3cd92f0145ee4ef356",
+        "pianoMp3Url": "audio/piano/s56.midi",
+        "pianoSizeBytes": 2353,
+        "pianoSha256": "71c8fc0b8fbc643326e06685cd351a654a869b18bb939f8636186365f414969a",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s56.html",
+        "sizeBytes": 9973,
+        "sha256": "b28e0552ba51c49d127d1fe23da99dc869b38b0e1525bdd0040a5aaa8842fcde"
+      },
+      "score": {
+        "pdfUrl": "score/s56.pdf",
+        "sizeBytes": 160905,
+        "sha256": "3c558f6ae148145658700ab82bf1b6ef37beb8b5ef9b3ec6aa60da542e1b168f",
+        "imageUrls": [
+          "score/img/s56-1.png"
+        ],
+        "imageSizeBytes": [
+          64573
+        ],
+        "imageSha256": [
+          "0543ad70cdd9347da92b293106de15ada157840fd638a5fa42ff68d63ca1ddad"
+        ]
+      },
+      "order": 85
+    },
+    {
+      "id": "s57",
+      "title": "東雲はるか",
+      "yearLabel": "昭和五十七年寮歌",
+      "credits": [
+        "青木崇君 作歌",
+        "栗田成裕君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.116Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s57.mp3",
+        "vocalSizeBytes": 2273729,
+        "vocalSha256": "837a2369f89bc30fcb6b36475a64c3bf099258a080aeee5fa2b71e7e1f99b537",
+        "pianoMp3Url": "audio/piano/s57.midi",
+        "pianoSizeBytes": 1486,
+        "pianoSha256": "9c59d7c0af3bdb45a7bebca683284370b2a53fb663e4b8168491c1bebcfb009b",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s57.html",
+        "sizeBytes": 8357,
+        "sha256": "45f1808c3d87f922946dcc1c1b09ef9331596693fb281d73a7167027b7ff3113"
+      },
+      "score": {
+        "pdfUrl": "score/s57.pdf",
+        "sizeBytes": 133050,
+        "sha256": "b41d5ecb2360b94fd647ac08acfb0a506e590c00469a4814d472efeaf0e8b471",
+        "imageUrls": [
+          "score/img/s57-1.png"
+        ],
+        "imageSizeBytes": [
+          45161
+        ],
+        "imageSha256": [
+          "13968322d723c7a3d740b827ff24e227d991341142266110a19d8c49325b9a7a"
+        ]
+      },
+      "order": 86
+    },
+    {
+      "id": "s57b",
+      "title": "寮友よ永遠に謳歌わん",
+      "yearLabel": "昭和五十七年閉寮記念寮歌",
+      "credits": [
+        "植木貴昭君 作歌",
+        "串田厚司君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.117Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s57b.mp3",
+        "vocalSizeBytes": 4032502,
+        "vocalSha256": "1eee0b78f4742a61fac18f828f7492fa800d6a653d2bf41f41bb0abf167abb83",
+        "pianoMp3Url": "audio/piano/s57b.midi",
+        "pianoSizeBytes": 1745,
+        "pianoSha256": "96c5b6b64e5d381bacd3ab65a3e1c607b79af638479aec7d6c700b471d931039",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s57b.html",
+        "sizeBytes": 8365,
+        "sha256": "fc537ac920beca36b0d53bec0a055efc646b7cfcbb5afcb55d375fd6c03c4107"
+      },
+      "score": {
+        "pdfUrl": "score/s57b.pdf",
+        "sizeBytes": 154129,
+        "sha256": "067a87362b975f0545bb7a423cd513472896112ec63dc30e3e8750d14492595e",
+        "imageUrls": [
+          "score/img/s57b-1.png"
+        ],
+        "imageSizeBytes": [
+          61564
+        ],
+        "imageSha256": [
+          "8ac81fa4cfed8aba2c4d65e46c829f345213636cdca1d86e65877eeac4403977"
+        ]
+      },
+      "order": 87
+    },
+    {
+      "id": "s58",
+      "title": "寮生の道",
+      "yearLabel": "昭和五十八年度寮歌",
+      "credits": [
+        "泉進介君 作歌",
+        "島倉朝雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.118Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s58.mp3",
+        "vocalSizeBytes": 2067676,
+        "vocalSha256": "d2e28000a367a39d9302ab64b5e1a3caec865aa442fc76e4a8d1bf1cc8743652",
+        "pianoMp3Url": "audio/piano/s58.midi",
+        "pianoSizeBytes": 1276,
+        "pianoSha256": "788c2a343bb2338c4a36c13cf180cc2382a19f0e46daf9e05a984c7ba838018c",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s58.html",
+        "sizeBytes": 12062,
+        "sha256": "2be97a6774f421f9d1d3b818d3963ddf20a96ce31e691cafe47578d5a76fd1a5"
+      },
+      "score": {
+        "pdfUrl": "score/s58.pdf",
+        "sizeBytes": 129338,
+        "sha256": "76520336774580e16e2f041e5e23967b89b258f894fd6838b62b322e5d6a16ec",
+        "imageUrls": [
+          "score/img/s58-1.png"
+        ],
+        "imageSizeBytes": [
+          40381
+        ],
+        "imageSha256": [
+          "d2e85b6d2457bc9cafad264f0bbbb27cb07bd2a19d90f65fc5a19cdfba69e8cf"
+        ]
+      },
+      "order": 88
+    },
+    {
+      "id": "s58b",
+      "title": "北に恵めし",
+      "yearLabel": "昭和五十八年新寮記念寮歌",
+      "credits": [
+        "大崎益孝君 作歌",
+        "竹中秀文君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.119Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s58b.mp3",
+        "vocalSizeBytes": 3976077,
+        "vocalSha256": "5a5baa29fbe18150ea2b1c8102e2145f2dde2e8a04164d323167da262ae14504",
+        "pianoMp3Url": "audio/piano/s58b.midi",
+        "pianoSizeBytes": 2335,
+        "pianoSha256": "94de472cf4ac242c0397754c0e579c276eef7acd2b0d1353be518761e1940768",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s58b.html",
+        "sizeBytes": 7810,
+        "sha256": "8e5c0e7748bb2383fcf518f345c4440701cf6dda2de000483818d24222129c09"
+      },
+      "score": {
+        "pdfUrl": "score/s58b.pdf",
+        "sizeBytes": 144051,
+        "sha256": "63f7fba5cc91053c2d2188867a7167d3413f137006732d899e5e28ab85ad2fb2",
+        "imageUrls": [
+          "score/img/s58b-1.png"
+        ],
+        "imageSizeBytes": [
+          57461
+        ],
+        "imageSha256": [
+          "36cfccf076bd95582e70f22d30231dc5498980a63bdf004c335ae435cdd2b6b0"
+        ]
+      },
+      "order": 89
+    },
+    {
+      "id": "s59",
+      "title": "雪の白さに",
+      "yearLabel": "昭和五十九年度寮歌",
+      "credits": [
+        "濱田和雄君 作歌",
+        "青木毅君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.120Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s59.mp3",
+        "vocalSizeBytes": 2355232,
+        "vocalSha256": "951e70d66642d2edf562684b3a21312fdc4d00e9ceeaf1eb6c76fbe965d360b1",
+        "pianoMp3Url": "audio/piano/s59.midi",
+        "pianoSizeBytes": 1462,
+        "pianoSha256": "1749cbb0ff5d2b5c9a9a0b0a0526d9f0bc4f82905ef2d8aa7901f732ab5cbb41",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s59.html",
+        "sizeBytes": 7751,
+        "sha256": "4d73abbd22518eec1738032d84609464a9afe167c215b6af8c3962d6adfe2a6f"
+      },
+      "score": {
+        "pdfUrl": "score/s59.pdf",
+        "sizeBytes": 157019,
+        "sha256": "a41b7a91492f8c1530824986da31fc7a2132bdd9fc877a7f30a31d724a1272eb",
+        "imageUrls": [
+          "score/img/s59-1.png"
+        ],
+        "imageSizeBytes": [
+          48536
+        ],
+        "imageSha256": [
+          "aac26966ae7703ff56c17c6f86d38d8ee3d44b02778543ea2698fe295990249b"
+        ]
+      },
+      "order": 90
+    },
+    {
+      "id": "s60",
+      "title": "沈黙の杜に",
+      "yearLabel": "昭和六十年度寮歌",
+      "credits": [
+        "角田勤君 作歌",
+        "佐々木徹也君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.121Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s60.mp3",
+        "vocalSizeBytes": 6314141,
+        "vocalSha256": "36e5afcdcbbba528c80693773b7e51bac1745b40b7e3a0be5dd25e031ed4f950",
+        "pianoMp3Url": "audio/piano/s60.midi",
+        "pianoSizeBytes": 1675,
+        "pianoSha256": "58bdec73e3db6a2af156875c1419281b0e51f5a2ac389f357476d5808381e8c9",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s60.html",
+        "sizeBytes": 11633,
+        "sha256": "be7c980bdfdb61d1c7b2ead63d5da874fb423373e2d50ab8275e3f6e928bd086"
+      },
+      "score": {
+        "pdfUrl": "score/s60.pdf",
+        "sizeBytes": 145821,
+        "sha256": "0d53015682b310f8f0abac8e10dafaed4b509233594189861de74e6cf4ddd06f",
+        "imageUrls": [
+          "score/img/s60-1.png"
+        ],
+        "imageSizeBytes": [
+          52555
+        ],
+        "imageSha256": [
+          "fea64169257f62699875e9932394f066ff6ba0a9abfae45a6ebe1f0fa54ae495"
+        ]
+      },
+      "order": 91
+    },
+    {
+      "id": "s61",
+      "title": "陽春新しき",
+      "yearLabel": "昭和六十一年度寮歌",
+      "credits": [
+        "原澤辰明君 作歌",
+        "山森聡君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.122Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s61.mp3",
+        "vocalSizeBytes": 1597472,
+        "vocalSha256": "1eeffe8c8662f4442d628363f22d90f352e9bc7ce52b39b8d93aba5095ac5207",
+        "pianoMp3Url": "audio/piano/s61.midi",
+        "pianoSizeBytes": 972,
+        "pianoSha256": "ae80003c15dd785cd1c881f1bf6aea23773c39281a9cf09650454ad376ca6e7c",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s61.html",
+        "sizeBytes": 13614,
+        "sha256": "9793559eeba88b01ad155f57b69a44e2ece4dc5bb1becd1e70f1d2409c3b4c7b"
+      },
+      "score": {
+        "pdfUrl": "score/s61.pdf",
+        "sizeBytes": 119694,
+        "sha256": "bf89d2f15748eb66e5db10b39b2d9e4e414b26c51d1c756317c2d0626758e2bf",
+        "imageUrls": [
+          "score/img/s61-1.png"
+        ],
+        "imageSizeBytes": [
+          38540
+        ],
+        "imageSha256": [
+          "f6de9e64cbc5aea86e84916d1d78861b10d22187621710f3cd97fb1766e47bad"
+        ]
+      },
+      "order": 92
+    },
+    {
+      "id": "s62",
+      "title": "北斗遙かに",
+      "yearLabel": "昭和六十二年度寮歌",
+      "credits": [
+        "佐久間朗君 作歌",
+        "吉田崇君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.123Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/s62.mp3",
+        "vocalSizeBytes": 3421027,
+        "vocalSha256": "02bbdbb34e29ca1fb2222391884e447a14d5995b3df8628229c588b02da3070a",
+        "pianoMp3Url": "audio/piano/s62.midi",
+        "pianoSizeBytes": 1977,
+        "pianoSha256": "134bfdf789a7bd317c4cd619de6b3744230b3e9cc0a5aa95acc19fb590ed5cd1",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/s62.html",
+        "sizeBytes": 12697,
+        "sha256": "8d5474dbdcba723a1600f1d685cf79e5704ddabd43104c8d04daa2954cd3c397"
+      },
+      "score": {
+        "pdfUrl": "score/s62.pdf",
+        "sizeBytes": 164838,
+        "sha256": "1dd0fca6d0efb7d5f9213a91ea8a0a10208b3489ee35619a6c41f6c6fc49de1e",
+        "imageUrls": [
+          "score/img/s62-1.png"
+        ],
+        "imageSizeBytes": [
+          58978
+        ],
+        "imageSha256": [
+          "f6e64445f6e3f4fb98896656d0e1e8f2b08298685cef2cdc1b875b3f11e0dc85"
+        ]
+      },
+      "order": 93
+    },
+    {
+      "id": "h01",
+      "title": "惡魔死す瞬間",
+      "yearLabel": "平成元年度寮歌",
+      "credits": [
+        "宜寿次盛生君 作歌",
+        "田口拓君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.997Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h01.mp3",
+        "vocalSizeBytes": 1462889,
+        "vocalSha256": "db3aaf5e3fc45f7a90911034e0346e5541354dc667bfa850bfdc862d0ffc06ce",
+        "pianoMp3Url": "audio/piano/h01.midi",
+        "pianoSizeBytes": 1141,
+        "pianoSha256": "9c05115f91689a1a5690a7d3c47248faf8b96e958938564f20ab39b949581dd4",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h01.html",
+        "sizeBytes": 7612,
+        "sha256": "1ca284f88eb231c8e57476e5a11600e7b1299913ad66427af76b123a553fc3b4"
+      },
+      "score": {
+        "pdfUrl": "score/h01.pdf",
+        "sizeBytes": 131094,
+        "sha256": "de87a95eed1fa0d284e3e951d18b74cade36c9465f85e7f6378d7c6064dbd53c",
+        "imageUrls": [
+          "score/img/h01-1.png"
+        ],
+        "imageSizeBytes": [
+          41508
+        ],
+        "imageSha256": [
+          "50352e7e2936ca10e1318fb9b60a40867d765a0dc5ca8a8485959052b1d9b4c4"
+        ]
+      },
+      "order": 94
+    },
+    {
+      "id": "h02",
+      "title": "我楡陵に—行秋哀歌—",
+      "yearLabel": "平成二年度寮歌",
+      "credits": [
+        "木村政明君 作歌",
+        "田口拓君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.999Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h02.mp3",
+        "vocalSizeBytes": 3227512,
+        "vocalSha256": "4eb62ff98820850b1fb6b27f7cf92aba6973b4f7a98ab33eb35cf0ab711922a1",
+        "pianoMp3Url": "audio/piano/h02.midi",
+        "pianoSizeBytes": 1623,
+        "pianoSha256": "a07c4ce04033f3c6cda68e246007998c4f03ed4cd9ead4cb3aab8a8c9c2e4c7f",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h02.html",
+        "sizeBytes": 9543,
+        "sha256": "fc44893239bf04e3d6d9d670cf8dff241b85e5b8ed4131939b0e0261bf671322"
+      },
+      "score": {
+        "pdfUrl": "score/h02.pdf",
+        "sizeBytes": 147486,
+        "sha256": "cb76b5545f87ed6f36b989eaf5620284c20ad3bbe19ad5323b9f3339a596c0c1",
+        "imageUrls": [
+          "score/img/h02-1.png"
+        ],
+        "imageSizeBytes": [
+          51117
+        ],
+        "imageSha256": [
+          "81de32b9c2c40f3a83914b97220e95aff251a9b646c2e32b8522c7c95226e86f"
+        ]
+      },
+      "order": 95
+    },
+    {
+      "id": "h03",
+      "title": "若芽の出づる",
+      "yearLabel": "平成三年度寮歌",
+      "credits": [
+        "柴田一君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h03.mp3",
+        "vocalSizeBytes": 1666435,
+        "vocalSha256": "a305353416a20ed0e4f8bd32fcbd8a0a44d934ae9ba401012915bf06e7f3a0b8",
+        "pianoMp3Url": "audio/piano/h03.midi",
+        "pianoSizeBytes": 2141,
+        "pianoSha256": "8b8499cd2b7d85a97346bd31deffbe344a5415a39c7691cb210312d709a02b04",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h03.html",
+        "sizeBytes": 7223,
+        "sha256": "38001a84d002d028e99c95984ec3f6cedd461a1bd05f55ba658d7ad36f03d2a6"
+      },
+      "score": {
+        "pdfUrl": "score/h03.pdf",
+        "sizeBytes": 141944,
+        "sha256": "a888e01cd1fbce9cfdb6e2cfa9651fa9bfdc8e412dfc3269e5d8bcf56e6c87c7",
+        "imageUrls": [
+          "score/img/h03-1.png"
+        ],
+        "imageSizeBytes": [
+          58434
+        ],
+        "imageSha256": [
+          "f8b3a8c8440d032b160370ee2ac995f15a0ab5ab5d7ce7ee28d94616f1e536c9"
+        ]
+      },
+      "order": 96
+    },
+    {
+      "id": "h04",
+      "title": "熱き街",
+      "yearLabel": "平成四年度寮歌",
+      "credits": [
+        "美濃成夫君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.001Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h04.mp3",
+        "vocalSizeBytes": 1956916,
+        "vocalSha256": "2baf2dd0454ca99594f42180df7662dd1aaf5e91a8d5b6f05ad9609325867149",
+        "pianoMp3Url": "audio/piano/h04.midi",
+        "pianoSizeBytes": 1085,
+        "pianoSha256": "82c0489cf7e3c106ba931117ccb246c11c7d93cc5d631e203fcd6ad590283a77",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h04.html",
+        "sizeBytes": 8030,
+        "sha256": "70f0b55751316b0d3cc9477f5a13a035d128a524db2c6009c81c0d8db15a1d10"
+      },
+      "score": {
+        "pdfUrl": "score/h04.pdf",
+        "sizeBytes": 125525,
+        "sha256": "fb8afe3a67af5f4532bbadb63245bead5bf0044898e24daf032671b0c0b7f35c",
+        "imageUrls": [
+          "score/img/h04-1.png"
+        ],
+        "imageSizeBytes": [
+          35857
+        ],
+        "imageSha256": [
+          "b5c56a4ff9c1e76fc53c90460c631cdb7008593dfc35beefe4292ca7be0e69f7"
+        ]
+      },
+      "order": 97
+    },
+    {
+      "id": "h05",
+      "title": "今日の寮歌",
+      "yearLabel": "平成五年度寮歌",
+      "credits": [
+        "小川太郎君 作歌",
+        "柳谷信吾君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.001Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h05.mp3",
+        "vocalSizeBytes": 1800182,
+        "vocalSha256": "160494ea6971d4b38749e21be01157b73a4a5403a681cae098488691ed41156d",
+        "pianoMp3Url": "audio/piano/h05.midi",
+        "pianoSizeBytes": 1145,
+        "pianoSha256": "229e4e189f1b845fabed065954faa723228846dec943f4a11fc970ba6801bfb1",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h05.html",
+        "sizeBytes": 8267,
+        "sha256": "41bdbff8c62c5a0f99fef3a1de27f75efa542904fcc38c15f67ff125500bdaed"
+      },
+      "score": {
+        "pdfUrl": "score/h05.pdf",
+        "sizeBytes": 131052,
+        "sha256": "6952b774a97628dad58d26c8918aed4a59bfaae7dadf59baf45679f646184941",
+        "imageUrls": [
+          "score/img/h05-1.png"
+        ],
+        "imageSizeBytes": [
+          41302
+        ],
+        "imageSha256": [
+          "44273d4d23dcb8e5a0eedfb5954f0258afded0b321123f2cbd442faf15fec7a0"
+        ]
+      },
+      "order": 98
+    },
+    {
+      "id": "h07",
+      "title": "六華ぞ窓に",
+      "yearLabel": "平成七年度寮歌",
+      "credits": [
+        "宇野直哉君 作歌",
+        "永田将人君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.002Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h07.mp3",
+        "vocalSizeBytes": 2163806,
+        "vocalSha256": "7c4e20ad9608656661de74d26fa94e3467ecf7aeb11911a4e09201612f401076",
+        "pianoMp3Url": "audio/piano/h07.midi",
+        "pianoSizeBytes": 1688,
+        "pianoSha256": "2b9a146feaffe0ebf942e7fd709f4ad2392681fa5b3abc8a11d515d685c34be3",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h07.html",
+        "sizeBytes": 11761,
+        "sha256": "a60c84422714fd6d7aa37970ef2fc57e9b49e6b8c7b70aa795327cda8f527fc4"
+      },
+      "score": {
+        "pdfUrl": "score/h07.pdf",
+        "sizeBytes": 140520,
+        "sha256": "f427b11494d85010d23d83cd74e986e321be52f9778ad9cd97ffb6f125cfc70e",
+        "imageUrls": [
+          "score/img/h07-1.png"
+        ],
+        "imageSizeBytes": [
+          53150
+        ],
+        "imageSha256": [
+          "3aec02867fa9b6d7e0959406a0e02d1d0ba708368a40e045f01cd626927251c3"
+        ]
+      },
+      "order": 99
+    },
+    {
+      "id": "h08",
+      "title": "若き力",
+      "yearLabel": "平成八年度寮歌",
+      "credits": [
+        "長谷川健君 作歌",
+        "石井英一君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.003Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h08.mp3",
+        "vocalSizeBytes": 1675630,
+        "vocalSha256": "e7c6ae0d004771b492d82e013f53f9264686bfdabbb076c5f5ac44f98684a788",
+        "pianoMp3Url": "audio/piano/h08.midi",
+        "pianoSizeBytes": 1487,
+        "pianoSha256": "e6679e8bb6dd2bd4c886f145618dbfdb3f16a4adacecea57ee9b0171ba0d1157",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h08.html",
+        "sizeBytes": 6901,
+        "sha256": "f89a99d32d935e17204967d7e3c36e807d5b9849ae9fd84e61b393878fa06fdc"
+      },
+      "score": {
+        "pdfUrl": "score/h08.pdf",
+        "sizeBytes": 134945,
+        "sha256": "950a286152ce7ae4f7992e1df95c67c32b014d24d5d5910e48c1cb218859c2d8",
+        "imageUrls": [
+          "score/img/h08-1.png"
+        ],
+        "imageSizeBytes": [
+          43654
+        ],
+        "imageSha256": [
+          "07f06cc9684a189634b01172428c198c8f38f2a3890f8c5fb26f4d79d16b09a8"
+        ]
+      },
+      "order": 100
+    },
+    {
+      "id": "h09",
+      "title": "昇龍の夢",
+      "yearLabel": "平成九年度寮歌",
+      "credits": [
+        "長谷川健君 作歌",
+        "石井英一君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.004Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h09.mp3",
+        "vocalSizeBytes": 3275160,
+        "vocalSha256": "206e3dbee0b30a5f032b0392eeace91b82b07fc96854a83c62093af912d8edf2",
+        "pianoMp3Url": "audio/piano/h09.midi",
+        "pianoSizeBytes": 9198,
+        "pianoSha256": "eea09abe45c918d5a2d9c25190abea4d2227919924cf02eb1308a537d2168c13",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h09.html",
+        "sizeBytes": 8656,
+        "sha256": "cad19f822041c2192aea41da66003c337bc1464a2408cc4e198c18231dcb1f0e"
+      },
+      "score": {
+        "pdfUrl": "score/h09.pdf",
+        "sizeBytes": 367122,
+        "sha256": "394cf1acf7833b8320f660f318e95adb72e7880f22af57051e0b03975b4dfffe",
+        "imageUrls": [
+          "score/img/h09-1.png",
+          "score/img/h09-2.png",
+          "score/img/h09-3.png"
+        ],
+        "imageSizeBytes": [
+          63795,
+          61436,
+          37644
+        ],
+        "imageSha256": [
+          "87f04ce67e01ca5c4b891385c59cc58d13949703d64eef5b586f89483fee91ef",
+          "fdd06ddbbed74a516894afe7c8a0af0f97a939e6a48e737f0fcd557b54ee1d4b",
+          "4ca671fc8da41c1c9a86ed39f5670b8880cd8782abcc3e52872c42f1776eec7f"
+        ]
+      },
+      "order": 101
+    },
+    {
+      "id": "h10",
+      "title": "天地人",
+      "yearLabel": "平成十年第九十回記念祭歌",
+      "credits": [
+        "一谷英樹君 作歌",
+        "長谷川健君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.005Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h10.mp3",
+        "vocalSizeBytes": 2072273,
+        "vocalSha256": "1e3fe7d7a71974ec6fc91aa1895b9eb68d47cdc9854695b099bdac958d82c053",
+        "pianoMp3Url": "audio/piano/h10.midi",
+        "pianoSizeBytes": 2480,
+        "pianoSha256": "596e61ae426d074466de7a9e8f9b5970f45224514826156f7da475842f882910",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h10.html",
+        "sizeBytes": 9175,
+        "sha256": "920284e5c870d992d084a1f60197537a93b08f50e1bc63713cf33c7431a15d14"
+      },
+      "score": {
+        "pdfUrl": "score/h10.pdf",
+        "sizeBytes": 155975,
+        "sha256": "44a1d04c2571160a34da81aba06266780b347978fd3353119040aca733a381fe",
+        "imageUrls": [
+          "score/img/h10-1.png"
+        ],
+        "imageSizeBytes": [
+          62380
+        ],
+        "imageSha256": [
+          "ebca35102ff0b805c17db3fa9b984a64c83c730b62a36bd6c146a8d138a6a176"
+        ]
+      },
+      "order": 102
+    },
+    {
+      "id": "h10b",
+      "title": "生命萌え出で",
+      "yearLabel": "平成十年度寮歌",
+      "credits": [
+        "小日山輝泉君 作歌",
+        "長谷川健君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.006Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h10b.mp3",
+        "vocalSizeBytes": 2388250,
+        "vocalSha256": "7754db00c6a3d2682b9879a9217d90d383452cf32b88c8a7006aaeb2ac72da59",
+        "pianoMp3Url": "audio/piano/h10b.midi",
+        "pianoSizeBytes": 1069,
+        "pianoSha256": "0745368eac145288eecb8162d3684b6b530447095c70db063354d45adc41479d",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h10b.html",
+        "sizeBytes": 8537,
+        "sha256": "67d18bbb8e12cef4358b112745e62547ce083685d5925e967dd3f44c7532f95f"
+      },
+      "score": {
+        "pdfUrl": "score/h10b.pdf",
+        "sizeBytes": 128991,
+        "sha256": "00acf9a83981d183a4a4401e7f85702b13619c4c2cd161d39a5b45f9d5efc956",
+        "imageUrls": [
+          "score/img/h10b-1.png"
+        ],
+        "imageSizeBytes": [
+          38518
+        ],
+        "imageSha256": [
+          "fd00118c4b160a9c9c06efc220508f57b483fa9ff03cac4089cfba0f62ad2c4d"
+        ]
+      },
+      "order": 103
+    },
+    {
+      "id": "h11",
+      "title": "清華の誓",
+      "yearLabel": "平成十一年度寮歌",
+      "credits": [
+        "荒木洋祐君 作歌",
+        "小出隆広君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.007Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h11.mp3",
+        "vocalSizeBytes": 2525341,
+        "vocalSha256": "a780d98d6f51f2270acc1a88a74d8ba4b6ec88e958dda4548bb23e0c2136e509",
+        "pianoMp3Url": "audio/piano/h11.midi",
+        "pianoSizeBytes": 2152,
+        "pianoSha256": "8ebc85ed212314ec55eb3a0d6acd608603f255c873c4d4884b1c1b711f1dcf41",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h11.html",
+        "sizeBytes": 7255,
+        "sha256": "e96cdcea1024c371eb23fac69a3d54ccea3235e1e761d60612721eaa8f6aa4ac"
+      },
+      "score": {
+        "pdfUrl": "score/h11.pdf",
+        "sizeBytes": 161031,
+        "sha256": "cdf4d1bc4c46abfd519366365e0114ad265cf018952a4124631da3e223a9bafc",
+        "imageUrls": [
+          "score/img/h11-1.png"
+        ],
+        "imageSizeBytes": [
+          64294
+        ],
+        "imageSha256": [
+          "291291896642173963c1029dab434a7451586816a83cd5c67b0fcbde5d39a364"
+        ]
+      },
+      "order": 104
+    },
+    {
+      "id": "h12",
+      "title": "若人よ",
+      "yearLabel": "平成十二年度寮歌",
+      "credits": [
+        "野路直之君 作歌",
+        "村中剛洋君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.008Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h12.mp3",
+        "vocalSizeBytes": 2558360,
+        "vocalSha256": "e1bffbce8d8892ee2b4f5045a82b5d63421c44d48beb98040f434a898b5dad0a",
+        "pianoMp3Url": "audio/piano/h12.midi",
+        "pianoSizeBytes": 1930,
+        "pianoSha256": "ec92c250a338baf5ac9efca28f6718d124999b7cc3be12e31423818bf2ea9d91",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h12.html",
+        "sizeBytes": 7706,
+        "sha256": "373d64d2b47187bf4a068013c1120becd41d740fae4fd18004a11143e4b364a5"
+      },
+      "score": {
+        "pdfUrl": "score/h12.pdf",
+        "sizeBytes": 159184,
+        "sha256": "7694bb89e02485b51a0828a5ff2635719bddc1b8b73442d1b21a80006173ab54",
+        "imageUrls": [
+          "score/img/h12-1.png"
+        ],
+        "imageSizeBytes": [
+          62103
+        ],
+        "imageSha256": [
+          "86386a07146caa0173c31302fdef64333d910e80019d28d13e312ceffe55c411"
+        ]
+      },
+      "order": 105
+    },
+    {
+      "id": "h14",
+      "title": "蒼天へ",
+      "yearLabel": "平成十四年度寮歌",
+      "credits": [
+        "上川雄之君 作歌",
+        "千葉直樹君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.009Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h14.mp3",
+        "vocalSizeBytes": 2338931,
+        "vocalSha256": "072dbd25238c3ad9699a3d536e6f0705f96b15c0ba547473ef25fa778659c688",
+        "pianoMp3Url": "audio/piano/h14.midi",
+        "pianoSizeBytes": 1590,
+        "pianoSha256": "b76efba26471ec48e7c2f38158221a46494ad514129e60abf2161506739f48ac",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h14.html",
+        "sizeBytes": 8248,
+        "sha256": "43d9db4d81313824177eed007692a4865db751f17b3365e0c05305f2411e960b"
+      },
+      "score": {
+        "pdfUrl": "score/h14.pdf",
+        "sizeBytes": 139197,
+        "sha256": "5b822fbfc221837d48a50212654c0997314eb22012f025ee2e210f0c1aa0610f",
+        "imageUrls": [
+          "score/img/h14-1.png"
+        ],
+        "imageSizeBytes": [
+          43596
+        ],
+        "imageSha256": [
+          "22e93b914709a0f0299b5b4f8c2697e69beb28f9847cf911e2ee5cd06ed4bbfa"
+        ]
+      },
+      "order": 106
+    },
+    {
+      "id": "h15",
+      "title": "ああグッと",
+      "yearLabel": "平成十五年度寮歌",
+      "credits": [
+        "井口拓君 作歌",
+        "持田翼君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.011Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h15.mp3",
+        "vocalSizeBytes": 2355232,
+        "vocalSha256": "436baa893103c4d96546fdd1f3f78e4218ada4d09f76204f99bcf0e7f7312215",
+        "pianoMp3Url": "audio/piano/h15.midi",
+        "pianoSizeBytes": 1543,
+        "pianoSha256": "08b7a14d1d307c3a3f0b0aa9ed397b7332e4b0e567f911180b14986be98dd652",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h15.html",
+        "sizeBytes": 13434,
+        "sha256": "d3482903c6be2afac00194a96500d220ec30be7287f9dc6168733ca931565dda"
+      },
+      "score": {
+        "pdfUrl": "score/h15.pdf",
+        "sizeBytes": 149013,
+        "sha256": "0eaa0fd71f33d9350cc93f774fa575e00247160350337d058a3dcfd1de675452",
+        "imageUrls": [
+          "score/img/h15-1.png"
+        ],
+        "imageSizeBytes": [
+          44148
+        ],
+        "imageSha256": [
+          "d4b9a185dcf20eeb35d2d65a27ec173a9ae57c2431e0f9567591ed7202633e43"
+        ]
+      },
+      "order": 107
+    },
+    {
+      "id": "h16",
+      "title": "折れたポプラよ",
+      "yearLabel": "平成十六年度寮歌",
+      "credits": [
+        "高橋直樹君 作歌",
+        "山口駿君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.012Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h16.mp3",
+        "vocalSizeBytes": 4354748,
+        "vocalSha256": "d5eb6dc45fb39741e727f3858e0dd275c072ae4272a9b052fa2f753bbf3462b7",
+        "pianoMp3Url": "audio/piano/h16.midi",
+        "pianoSizeBytes": 3835,
+        "pianoSha256": "004ca4e6552eadc61ffb126151658c8d68258fc68b22d8ddcb2c14b6a4ea9d84",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h16.html",
+        "sizeBytes": 11470,
+        "sha256": "0b718e1b36e262a8e1b269f97685789f50e5ab0e3da33f410a10c2d6b5ca4877"
+      },
+      "score": {
+        "pdfUrl": "score/h16.pdf",
+        "sizeBytes": 151525,
+        "sha256": "064db87e18158a7bb9bdfd68bd88fc522255fd0fa2c2b16327f0dd87651d6e4b",
+        "imageUrls": [
+          "score/img/h16-1.png"
+        ],
+        "imageSizeBytes": [
+          79204
+        ],
+        "imageSha256": [
+          "8d9a53961ba684df2c5d1c2c59b9399c610adc3f01dcc508a95d61679973240a"
+        ]
+      },
+      "order": 108
+    },
+    {
+      "id": "h17",
+      "title": "遙かなる迪",
+      "yearLabel": "平成十七年度寮歌",
+      "credits": [
+        "加藤信泰君 作歌",
+        "福岡萌君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.013Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h17.mp3",
+        "vocalSizeBytes": 2621472,
+        "vocalSha256": "3f4a6492875803e3df2429e3f39c94b932c4e44ffcbb3c529c560e1477ea3c15",
+        "pianoMp3Url": "audio/piano/h17.midi",
+        "pianoSizeBytes": 1861,
+        "pianoSha256": "e4538cd26132c4b1544729082ec29ea8a0f911cd1e767918c8477fcd8ee27cb7",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h17.html",
+        "sizeBytes": 8122,
+        "sha256": "a9f06842844d5c1075f2f0aaefdb3a8162e58160b4e5befdd28faf08fd48b2f5"
+      },
+      "score": {
+        "pdfUrl": "score/h17.pdf",
+        "sizeBytes": 156439,
+        "sha256": "0073051c6973b15b1661ef38dd38586164b47a27878c26a718b16f3b5c534e66",
+        "imageUrls": [
+          "score/img/h17-1.png"
+        ],
+        "imageSizeBytes": [
+          59089
+        ],
+        "imageSha256": [
+          "e0060fedaee6cb6ad339f4902fac8fc419f1be91656d7e2718d63d83ca6bad6a"
+        ]
+      },
+      "order": 109
+    },
+    {
+      "id": "h18",
+      "title": "ただ一心に",
+      "yearLabel": "平成十八年度寮歌",
+      "credits": [
+        "岩崎良平君 作歌",
+        "吉田和史君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.014Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h18.mp3",
+        "vocalSizeBytes": 1951901,
+        "vocalSha256": "0c5a82941516d7caeeed2c87fe9fa7a17c6a4a5e4aa966292df9bcb273de0c10",
+        "pianoMp3Url": "audio/piano/h18.midi",
+        "pianoSizeBytes": 1341,
+        "pianoSha256": "c517e663fe72feb409ae5575ac2555031077ff23ffd8908102c510c23a38deee",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h18.html",
+        "sizeBytes": 8003,
+        "sha256": "3c4fa0097ed8016f5286c77bbbacfa3bba2ceab0ea7019d02450dd116a3942aa"
+      },
+      "score": {
+        "pdfUrl": "score/h18.pdf",
+        "sizeBytes": 149917,
+        "sha256": "8427eb9cc33eb1da19ad291c973b402c8439195f26a89bb4551c82c34e4c81e0",
+        "imageUrls": [
+          "score/img/h18-1.png"
+        ],
+        "imageSizeBytes": [
+          41819
+        ],
+        "imageSha256": [
+          "387c650f7e45657371a996d4d694e4c0c9faf2b01280ddccc1969357961dccce"
+        ]
+      },
+      "order": 110
+    },
+    {
+      "id": "h19",
+      "title": "恵迪小唄",
+      "yearLabel": "平成十九年度寮歌",
+      "credits": [
+        "井関俊介君 作歌",
+        "八城雄太君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.015Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h19.mp3",
+        "vocalSizeBytes": 1463725,
+        "vocalSha256": "40bafd0ce836b319f844550f2940d210365a6004725d14f75e4afd0cdf527aa2",
+        "pianoMp3Url": "audio/piano/h19.midi",
+        "pianoSizeBytes": 1560,
+        "pianoSha256": "3a34b72f3216cb4af9de7455b38d27f8cdb2032dc6625439dddfdb388adeed68",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h19.html",
+        "sizeBytes": 8437,
+        "sha256": "96088f024607b6b9673847e441ee2aa19cde8ddcfb73c50f26a7a4420601b97c"
+      },
+      "score": {
+        "pdfUrl": "score/h19.pdf",
+        "sizeBytes": 152559,
+        "sha256": "595ef32edd3a0442b2bc77568c507435bae817d7dd093cb9a3598a177eb307d0",
+        "imageUrls": [
+          "score/img/h19-1.png"
+        ],
+        "imageSizeBytes": [
+          52542
+        ],
+        "imageSha256": [
+          "b693cc232ff39fe803186d5c16f23076138056971202f1d14fdbfe1209e8c92b"
+        ]
+      },
+      "order": 111
+    },
+    {
+      "id": "h20",
+      "title": "星の舟唄",
+      "yearLabel": "平成二十年度寮歌",
+      "credits": [
+        "黒瀬智子君 作歌・ 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.017Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h20.mp3",
+        "vocalSizeBytes": 2132877,
+        "vocalSha256": "4f0c3293907593e81d8c13604ebeb5acd917582a486a489817e65af85c309266",
+        "pianoMp3Url": "audio/piano/h20.midi",
+        "pianoSizeBytes": 1241,
+        "pianoSha256": "99a32d4c5d29a0aba98585abf2f3bb99b10e1d751b61f1a6e18952c896306ff3",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h20.html",
+        "sizeBytes": 9522,
+        "sha256": "5c7d40c788788866789d413112b2977a39ba183dfd77be6fb572a1af8c62f491"
+      },
+      "score": {
+        "pdfUrl": "score/h20.pdf",
+        "sizeBytes": 126828,
+        "sha256": "1a2120cc329ab3c5908c8fa69e7abbcb76eb4774cab3b08ab5db02807590e617",
+        "imageUrls": [
+          "score/img/h20-1.png"
+        ],
+        "imageSizeBytes": [
+          41773
+        ],
+        "imageSha256": [
+          "30911e4ce577e27743d0bc03a04b6b515edea3df81b9db6e756b4ea1c0e9d927"
+        ]
+      },
+      "order": 112
+    },
+    {
+      "id": "h20b",
+      "title": "雲海貫く",
+      "yearLabel": "平成二十年第百回記念祭歌",
+      "credits": [
+        "石井翔君 作歌",
+        "木川明音君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.018Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h20b.mp3",
+        "vocalSizeBytes": 1722859,
+        "vocalSha256": "3f5ed3073b75c6af615c4fb82175e7fa64d4190a6658c6cbb83a26f029a993de",
+        "pianoMp3Url": "audio/piano/h20b.midi",
+        "pianoSizeBytes": 1281,
+        "pianoSha256": "03f3a2d51b7a2272322b4f292924292f8b8fdd759b9d5c2c76e3296a4a1bd637",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h20b.html",
+        "sizeBytes": 7830,
+        "sha256": "917444f1a1529e4a61083394ebe1cd6a54fb6a2b51b662230469cd1994656141"
+      },
+      "score": {
+        "pdfUrl": "score/h20b.pdf",
+        "sizeBytes": 136155,
+        "sha256": "4973dfc59b7cce7cfa539eee03e51de9af58cf3ec9daf3c80e736ee9cdeb75e2",
+        "imageUrls": [
+          "score/img/h20b-1.png"
+        ],
+        "imageSizeBytes": [
+          40495
+        ],
+        "imageSha256": [
+          "767c905b9c6c4859fdcaf05a49883a62461edba7bb75e5a8eb344cbe2eafad15"
+        ]
+      },
+      "order": 113
+    },
+    {
+      "id": "h21",
+      "title": "六華雪解に",
+      "yearLabel": "平成二十一年度寮歌",
+      "credits": [
+        "丸田潤君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.018Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h21.mp3",
+        "vocalSizeBytes": 2916969,
+        "vocalSha256": "9d108e1df2dc1f2a284ef00cf3c2ba306935ad5e49d64ac9951440789e72c50c",
+        "pianoMp3Url": "audio/piano/h21.midi",
+        "pianoSizeBytes": 1136,
+        "pianoSha256": "65ead62700d6053b830d5ea09a4361354e4827096ab44fcf2095621f6c0e6d1c",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h21.html",
+        "sizeBytes": 6060,
+        "sha256": "fe845adfcbaf86e4e3001ddee0c9de7874d52ca8480d7ffa4813f1cac8b553d5"
+      },
+      "score": {
+        "pdfUrl": "score/h21.pdf",
+        "sizeBytes": 125102,
+        "sha256": "61085c0145c512c5e67cf3bbf6f8112f80be95437e2d4c92dd8664efc02af373",
+        "imageUrls": [
+          "score/img/h21-1.png"
+        ],
+        "imageSizeBytes": [
+          43472
+        ],
+        "imageSha256": [
+          "7e00d4b7f953b3fa6088a4f87b9beb5dbde8af933667eecd4274df8a55fc9b3a"
+        ]
+      },
+      "order": 114
+    },
+    {
+      "id": "h22",
+      "title": "野性に吠えろ",
+      "yearLabel": "平成二十二年度寮歌",
+      "credits": [
+        "林祥史君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.021Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h22.mp3",
+        "vocalSizeBytes": 2263811,
+        "vocalSha256": "ed9f7262d1b42b9692e7636503898a07f236a230b6b9d9e24f9fdd4f3df0d228",
+        "pianoMp3Url": "audio/piano/h22.midi",
+        "pianoSizeBytes": 1131,
+        "pianoSha256": "6878e8d6eac6de3e272e7508498ad4050cf62ab66dcf81592b9242986774039f",
+        "vocalAlternates": [
+          {
+            "id": "old",
+            "label": "旧録音",
+            "mp3Url": "audio/vocal/h22__alt_old.mp3",
+            "sizeBytes": 1605831,
+            "sha256": "51d8ed303faf3a787be5b821af232e024b91991f6425aeb4d77c6f1e7354b569"
+          }
+        ],
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h22.html",
+        "sizeBytes": 7526,
+        "sha256": "3c91fa89b44defefb3b1b0ab0115434f6157e65d8e3ffec34f05fc9d10abd9ae"
+      },
+      "score": {
+        "pdfUrl": "score/h22.pdf",
+        "sizeBytes": 129357,
+        "sha256": "80337ab85be8d83be88d5583d3596a36655e63dfdcb742525a31af4e0a45ef7c",
+        "imageUrls": [
+          "score/img/h22-1.png"
+        ],
+        "imageSizeBytes": [
+          42965
+        ],
+        "imageSha256": [
+          "7385e3555be4a5cb2606c723cd6d23d73b2e841592fab7f7b64bae9f868e1e76"
+        ]
+      },
+      "order": 115
+    },
+    {
+      "id": "h23",
+      "title": "広がるはただ青き旅路ぞ",
+      "yearLabel": "平成二十三年度寮歌",
+      "credits": [
+        "安田龍平君 作歌",
+        "我如古弥司君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.022Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h23.mp3",
+        "vocalSizeBytes": 5297646,
+        "vocalSha256": "0a762ce92b1d17587471f44edb43e9dcc4c80ec7cb8dfa8a568f4b5b094cabd9",
+        "pianoMp3Url": "audio/piano/h23.midi",
+        "pianoSizeBytes": 1780,
+        "pianoSha256": "ad3ff8dd79b14de5c9e639c548c1b379c4e7ab0f2779714304c70db9147a6649",
+        "vocalAlternates": [
+          {
+            "id": "old",
+            "label": "旧録音",
+            "mp3Url": "audio/vocal/h23__alt_old.mp3",
+            "sizeBytes": 4261125,
+            "sha256": "57ee5eb24616317b15eb9789b2c7a4680a0263ff0f61dbe3d4919953199ba3d4"
+          }
+        ],
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h23.html",
+        "sizeBytes": 12820,
+        "sha256": "f85efb0a6f9fc676d56589a2d5ca197115afe67f669bc4c24d602c76f4daf652"
+      },
+      "score": {
+        "pdfUrl": "score/h23.pdf",
+        "sizeBytes": 155087,
+        "sha256": "6f9851e035d7422d513301b2562d89eb9e810b02633960dbdc8f1c6a8905cc5a",
+        "imageUrls": [
+          "score/img/h23-1.png"
+        ],
+        "imageSizeBytes": [
+          54603
+        ],
+        "imageSha256": [
+          "fb5ae2ce84fcec11396d39cf599a32cdcf875be55f1a9b13313dc37fcb2c761d"
+        ]
+      },
+      "order": 116
+    },
+    {
+      "id": "h24",
+      "title": "快速エアポート",
+      "yearLabel": "平成二十四年度寮歌",
+      "credits": [
+        "丸田潤君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.023Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h24.mp3",
+        "vocalSizeBytes": 3535104,
+        "vocalSha256": "aefd8069575f7f41ef6869086f3dadd7ded73cc44cb47b4bd74f4d4beff9050a",
+        "pianoMp3Url": "audio/piano/h24.midi",
+        "pianoSizeBytes": 4019,
+        "pianoSha256": "b5c7d0a7512087fc77721fb2e61caf64e4321f544334b141cbdd4a8da1cda744",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h24.html",
+        "sizeBytes": 8557,
+        "sha256": "15553e6c8c32fda9bc60b7ddeb399a1a31825978dff02ab27f0e5fc86f2c7e34"
+      },
+      "score": {
+        "pdfUrl": "score/h24.pdf",
+        "sizeBytes": 250653,
+        "sha256": "df11833e4a5d3f3d9ebc3a64bbb1ed284957d90278835fbebfa45688b8f52aa6",
+        "imageUrls": [
+          "score/img/h24-1.png"
+        ],
+        "imageSizeBytes": [
+          111132
+        ],
+        "imageSha256": [
+          "f5ba03f520b1c36f8156b0ce845b59b8f922cfae936fdc5580f0c8a254977991"
+        ]
+      },
+      "order": 117
+    },
+    {
+      "id": "h25",
+      "title": "北溟の我らぞ",
+      "yearLabel": "平成二十五年新々寮三十周年記念寮歌",
+      "credits": [
+        "森貝聡恵君 作歌",
+        "菊池玄之介君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.024Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h25.mp3",
+        "vocalSizeBytes": 1548416,
+        "vocalSha256": "41987bc84827c5a1a1ec3d21a7f94e9aed57b15fe0613ac386b098c90e4036e2",
+        "pianoMp3Url": "audio/piano/h25.midi",
+        "pianoSizeBytes": 1330,
+        "pianoSha256": "c9f6960004838f75bf612b4d87ccf7ced3cd56ea2303540649fe276a21a0c6a4",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h25.html",
+        "sizeBytes": 7105,
+        "sha256": "a38c97a60952caf7e5a3474379649207ce5bc1f4fb0a4f975f3371fb0052ad52"
+      },
+      "score": {
+        "pdfUrl": "score/h25.pdf",
+        "sizeBytes": 134353,
+        "sha256": "b351c5f506db39ca82a56e58e72a135228645f82c0c625bb7d741993e5253b77",
+        "imageUrls": [
+          "score/img/h25-1.png"
+        ],
+        "imageSizeBytes": [
+          49157
+        ],
+        "imageSha256": [
+          "07439b478013f5b1dc115bdc9f3e2a9815308632216fe739d9eba9be48f0cd64"
+        ]
+      },
+      "order": 118
+    },
+    {
+      "id": "h25b",
+      "title": "二つの春",
+      "yearLabel": "平成二十五年度寮歌",
+      "credits": [
+        "丸田潤君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.025Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h25b.mp3",
+        "vocalSizeBytes": 3503930,
+        "vocalSha256": "95eb0501fcdbf32bb3818518801e55fe1f72ad80323c1f3e88fcebcbb5b5776f",
+        "pianoMp3Url": "audio/piano/h25b.midi",
+        "pianoSizeBytes": 2270,
+        "pianoSha256": "46dd019101df5d772265f01a5623be7512c58b995181f2567d6c3af24d4b4dc7",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h25b.html",
+        "sizeBytes": 8121,
+        "sha256": "53267994faadf980a39daacfcb4c41c6949949105a7c0e7a3daf413cb8d6277e"
+      },
+      "score": {
+        "pdfUrl": "score/h25b.pdf",
+        "sizeBytes": 162026,
+        "sha256": "22995358464658c7bad6602b731949c1a8713c1a34c17a0ad424220543e2249c",
+        "imageUrls": [
+          "score/img/h25b-1.png"
+        ],
+        "imageSizeBytes": [
+          63554
+        ],
+        "imageSha256": [
+          "c8ae17bd581cbf009324a9e7684b0a7d3b5ca66bd11e3ec2fc89094501f87d7c"
+        ]
+      },
+      "order": 119
+    },
+    {
+      "id": "h26",
+      "title": "姫月に重ねて",
+      "yearLabel": "平成二十六年度寮歌",
+      "credits": [
+        "松元一平君 作歌",
+        "寺尾佳隆君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.027Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/h26.midi",
+        "pianoSizeBytes": 2645,
+        "pianoSha256": "60dba84cdf3413002b148f4e65b88025fd0a88caf147573e3233a29c875e9134",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h26.html",
+        "sizeBytes": 12374,
+        "sha256": "5a099ee326d495534120213875bcd5781ed67b3b2421fd3d5fc9ed8e107aa35e"
+      },
+      "score": {
+        "pdfUrl": "score/h26.pdf",
+        "sizeBytes": 188132,
+        "sha256": "816b15b4ddb1ebfcd54a8e3418e6e303565389ba6f78757f2baf9e527873f854",
+        "imageUrls": [
+          "score/img/h26-1.png"
+        ],
+        "imageSizeBytes": [
+          85433
+        ],
+        "imageSha256": [
+          "e0216a90611f93d138cf31d8a8dd89b36f218f96714aa14fcd962f26fde69865"
+        ]
+      },
+      "order": 120
+    },
+    {
+      "id": "h27",
+      "title": "咲く六華よ",
+      "yearLabel": "平成二十七年度寮歌",
+      "credits": [
+        "鈴木美奈君 作歌",
+        "小松遼貴君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.028Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h27.mp3",
+        "vocalSizeBytes": 2000577,
+        "vocalSha256": "0f3310fbeb653a95df1bfdf1fb43945f5ebe2144c0e2753ab666f15ed0861c34",
+        "pianoMp3Url": "audio/piano/h27.midi",
+        "pianoSizeBytes": 1205,
+        "pianoSha256": "0261f637705f1d8e74df563d279b26d6757532bb28e42bae654150e5bcefe847",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h27.html",
+        "sizeBytes": 7988,
+        "sha256": "5a3d8b5fce17515e339240fb1b78825935b4c21abe050e4650dcdb17156983af"
+      },
+      "score": {
+        "pdfUrl": "score/h27.pdf",
+        "sizeBytes": 136356,
+        "sha256": "cf952548b97e9e1b5dce8c5362b237867813197f6eb9e11fd311b7ee03b9d33a",
+        "imageUrls": [
+          "score/img/h27-1.png"
+        ],
+        "imageSizeBytes": [
+          39998
+        ],
+        "imageSha256": [
+          "2bf7070288c8a4f428181f4446dfc2dca456cf4de465df1d2d95d34258629e57"
+        ]
+      },
+      "order": 121
+    },
+    {
+      "id": "h28",
+      "title": "此の寮よりの児",
+      "yearLabel": "平成二十八年度寮歌",
+      "credits": [
+        "小松遼貴君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.029Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h28.mp3",
+        "vocalSizeBytes": 2117519,
+        "vocalSha256": "95c883f7c637d8d160f40b8c480fbc60e63d5aebaf6cd9babc69e6ce32aad82c",
+        "pianoMp3Url": "audio/piano/h28.midi",
+        "pianoSizeBytes": 1449,
+        "pianoSha256": "bd19951f3f0d81cc6f1c7c0324d9c836bb5be95d1ab455bc908cd3c9f3f72b6d",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h28.html",
+        "sizeBytes": 9525,
+        "sha256": "14fb3300be01e683768be8a2c26017ac20e4de547ed1b37f598978b5520f977b"
+      },
+      "score": {
+        "pdfUrl": "score/h28.pdf",
+        "sizeBytes": 140334,
+        "sha256": "f95f8b8c187618dd3527b9b5d5ed390d15c9a2637ee20c8029746b86ee3c857e",
+        "imageUrls": [
+          "score/img/h28-1.png"
+        ],
+        "imageSizeBytes": [
+          46782
+        ],
+        "imageSha256": [
+          "d62b9e8d2495a8fe6f4ff52fe00b6bda08c74ecb5e3d1bc31d96b070cca599cb"
+        ]
+      },
+      "order": 122
+    },
+    {
+      "id": "h29",
+      "title": "不香の花ぞ",
+      "yearLabel": "平成二十九年度寮歌",
+      "credits": [
+        "冠花君 作歌",
+        "佐藤亮君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.031Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h29.mp3",
+        "vocalSizeBytes": 2870337,
+        "vocalSha256": "7a3906f487646be117c77aaf58252bc694c5c1af92b98cb01c533bc58385bfef",
+        "pianoMp3Url": "audio/piano/h29.midi",
+        "pianoSizeBytes": 1580,
+        "pianoSha256": "712c556376ee05590ac21265aee8305253f372a0fdfaa8faf8f9ba20585bceb6",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h29.html",
+        "sizeBytes": 8872,
+        "sha256": "cf613310e33982edb8666342ab61d2ed6d38fafde00c82a864a51c7dd8ad0918"
+      },
+      "score": {
+        "pdfUrl": "score/h29.pdf",
+        "sizeBytes": 142035,
+        "sha256": "a1e6154f57d023f08c7e33d76334bd72208be86ecefaba45ff97dd0be4e8b3ea",
+        "imageUrls": [
+          "score/img/h29-1.png"
+        ],
+        "imageSizeBytes": [
+          47270
+        ],
+        "imageSha256": [
+          "0de914e267e39680bb0c96b15d66d251efe9d498e042660d2dde538db6fe36a8"
+        ]
+      },
+      "order": 123
+    },
+    {
+      "id": "h30",
+      "title": "蔦壁照らす",
+      "yearLabel": "平成三十年第百十回記念祭歌",
+      "credits": [
+        "小田嶋元哉君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.032Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/h30.midi",
+        "pianoSizeBytes": 1580,
+        "pianoSha256": "712c556376ee05590ac21265aee8305253f372a0fdfaa8faf8f9ba20585bceb6",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h30.html",
+        "sizeBytes": 8742,
+        "sha256": "15b186a85698d3743288d2d8743b8a93ce5244e2f45f56a59e38b95ebf1b9e6f"
+      },
+      "score": {
+        "pdfUrl": "score/h30.pdf",
+        "sizeBytes": 107547,
+        "sha256": "112d07b3f5de79bd4a787fb44cb3d3b541676533286f9338fa5162e5a9b8d90f",
+        "imageUrls": [
+          "score/img/h30-1.png"
+        ],
+        "imageSizeBytes": [
+          47365
+        ],
+        "imageSha256": [
+          "ecb23e154579b46dc352e56cbdb2d605b3da435096e3ba7790271bd64bbfb224"
+        ]
+      },
+      "order": 124
+    },
+    {
+      "id": "h30b",
+      "title": "広がりし海原に",
+      "yearLabel": "平成三十年度寮歌",
+      "credits": [
+        "樋浦一希君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.033Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/h30b.mp3",
+        "vocalSizeBytes": 2989573,
+        "vocalSha256": "65f45ddea8739c74a7f51a523c5fda7632ec91c2796c262eca55bce8da8c16d1",
+        "pianoMp3Url": "audio/piano/h30b.midi",
+        "pianoSizeBytes": 1477,
+        "pianoSha256": "7b0af6264af7b619dc284a4afbe32f6c7ad1e2905890e22364ed7f84531b7025",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/h30b.html",
+        "sizeBytes": 10703,
+        "sha256": "64f617d1016d8243244a40d98dd30a51901891480df9f85fd6490536f26c7bd9"
+      },
+      "score": {
+        "pdfUrl": "score/h30b.pdf",
+        "sizeBytes": 119653,
+        "sha256": "315ae752eb024ffb3f4457f9e688b58e7c63bd5190d8d0d2117229e8bdd3ef05",
+        "imageUrls": [
+          "score/img/h30b-1.png"
+        ],
+        "imageSizeBytes": [
+          49376
+        ],
+        "imageSha256": [
+          "b4e0b3abc07af81593033a9844b74d1344ec172bb543d517001a6373bfb97b8c"
+        ]
+      },
+      "order": 125
+    },
+    {
+      "id": "r01",
+      "title": "奔る流れ",
+      "yearLabel": "令和元年第百十一回記念祭歌",
+      "credits": [
+        "樋浦一希君 作歌",
+        "伊藤小雪君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.041Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/r01.mp3",
+        "vocalSizeBytes": 2413567,
+        "vocalSha256": "6f400ebac9a748c217e84b1350f570b763de08c01aad9fe36d190cd5a04eb413",
+        "pianoMp3Url": "audio/piano/r01.midi",
+        "pianoSizeBytes": 1358,
+        "pianoSha256": "4149fed6328588d0cf2b9a3b5b8f7cbb60e72ed2c94f94fe7e0da84fcebc02ec",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r01.html",
+        "sizeBytes": 7603,
+        "sha256": "02ee44e025944f0b81e6ee61b2af55a1e5fe59184bbe903f8084cbbbfe25c17d"
+      },
+      "score": {
+        "pdfUrl": "score/r01.pdf",
+        "sizeBytes": 98825,
+        "sha256": "0df78aa9af0f29920abb6f64da84aff3f0b07fc828a9269859154441e311d4b5",
+        "imageUrls": [
+          "score/img/r01-1.png"
+        ],
+        "imageSizeBytes": [
+          44296
+        ],
+        "imageSha256": [
+          "cf1e7a2cf5f85537da57fd2ddba5a612abacf539ac2ff94655aab5dde16f8e99"
+        ]
+      },
+      "order": 126
+    },
+    {
+      "id": "r01b",
+      "title": "楡陵を仰いで",
+      "yearLabel": "令和元年度寮歌",
+      "credits": [
+        "佐藤亮君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.042Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/r01b.midi",
+        "pianoSizeBytes": 3576,
+        "pianoSha256": "6aa3ee75d8a0c3b10a5b03dd85d3824d75759cc69269f5df194d3c46e5399d6c",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r01b.html",
+        "sizeBytes": 9175,
+        "sha256": "8e8d3b267f460dd2cfdfad8181b52ea456f246813539cbd57505edaf34b14db8"
+      },
+      "score": {
+        "pdfUrl": "score/r01b.pdf",
+        "sizeBytes": 211236,
+        "sha256": "76d497a537034e594ce448e16e51f3f363f976530d5d648e318f5b70c0f9efaf",
+        "imageUrls": [
+          "score/img/r01b-1.png"
+        ],
+        "imageSizeBytes": [
+          117125
+        ],
+        "imageSha256": [
+          "c42630132f2478351f5ea94313745b773970db78bf3bd192d2d42e630117fd84"
+        ]
+      },
+      "order": 127
+    },
+    {
+      "id": "r02",
+      "title": "鴉翼の影",
+      "yearLabel": "令和2年度寮歌",
+      "credits": [
+        "落合海宇君 作歌",
+        "加納央都君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.042Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/r02.midi",
+        "pianoSizeBytes": 1364,
+        "pianoSha256": "baabf985b832225ece7e17065e1af1db32f16a0611f263a73756debc4981e6bd",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r02.html",
+        "sizeBytes": 6470,
+        "sha256": "80c91378637cd46a46452eeb8fd0dccc08fd7182d179f364363d2461b072860d"
+      },
+      "score": {
+        "pdfUrl": "score/r02.pdf",
+        "sizeBytes": 179162,
+        "sha256": "dc4a090ad335cad60352240e97891221fae9cf815601e6187d61f0789622d8df",
+        "imageUrls": [
+          "score/img/r02-1.png"
+        ],
+        "imageSizeBytes": [
+          47162
+        ],
+        "imageSha256": [
+          "7eb6e5e98e82d4511fac5a932675b2d57873d74fe53c54324d45807683f471e3"
+        ]
+      },
+      "order": 128
+    },
+    {
+      "id": "r03",
+      "title": "北嵐",
+      "yearLabel": "令和3年度寮歌",
+      "credits": [
+        "吉野萌君 作歌",
+        "加納央都君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.043Z",
+      "audio": {},
+      "lyrics": {
+        "htmlUrl": "lyrics/r03.html",
+        "sizeBytes": 8069,
+        "sha256": "276efd9d79954d29eb7014801af997f3c9da3d305cc7afff28fcce093d3b2328"
+      },
+      "score": {},
+      "order": 129
+    },
+    {
+      "id": "r04",
+      "title": "星よ色褪せよ",
+      "yearLabel": "令和4年度寮歌",
+      "credits": [
+        "上野颯太君 作歌",
+        "渡辺麗菜君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.044Z",
+      "audio": {},
+      "lyrics": {
+        "htmlUrl": "lyrics/r04.html",
+        "sizeBytes": 7827,
+        "sha256": "8561a9312aac852ff6f5d5ff033e84670996e4b96b95aee891570fcca6015dee"
+      },
+      "score": {},
+      "order": 130
+    },
+    {
+      "id": "r05",
+      "title": "空よ涯てなく",
+      "yearLabel": "令和5年度寮歌",
+      "credits": [
+        "田中裕人君 作歌",
+        "渡辺麗菜君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.045Z",
+      "audio": {},
+      "lyrics": {
+        "htmlUrl": "lyrics/r05.html",
+        "sizeBytes": 7485,
+        "sha256": "26d7c83126d40e662075b96b1ec99638cf29a080b0345e9107683c456301809c"
+      },
+      "score": {},
+      "order": 131
+    },
+    {
+      "id": "r06",
+      "title": "浪の旅路の",
+      "yearLabel": "令和6年度寮歌",
+      "credits": [
+        "島圭次郎君 作歌",
+        "三石颯太君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:33:00.046Z",
+      "audio": {},
+      "lyrics": {
+        "htmlUrl": "lyrics/r06.html",
+        "sizeBytes": 9635,
+        "sha256": "74728257b2f5a1befeef3c4479c171a2cff8d2ed0e0572ab4e3742a93af82227"
+      },
+      "score": {},
+      "order": 132
+    },
+    {
+      "id": "a000",
+      "title": "永遠の幸",
+      "yearLabel": "札幌農学校校歌",
+      "credits": [
+        "大和田建樹氏 校閲",
+        "有島武朗君 作歌",
+        "納所弁次郎氏 選曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.975Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/a000.mp3",
+        "vocalSizeBytes": 5434337,
+        "vocalSha256": "2f9be7bcb11e7e6cd8c1890ebb5aa4a26d5221d7b2139fe13d2335e4c4d4eef3",
+        "pianoMp3Url": "audio/piano/a000.midi",
+        "pianoSizeBytes": 2615,
+        "pianoSha256": "52a922d235847de94c26b75b4f931e0f0e1e851ac90a20f9d1d11ff6634514f9",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a000.html",
+        "sizeBytes": 7876,
+        "sha256": "c0f10c0c8849ea46bd3b89175e7a0c19e7a82885e7971b62e0f62424c9e3c413"
+      },
+      "score": {
+        "pdfUrl": "score/a000.pdf",
+        "sizeBytes": 167058,
+        "sha256": "918728fd4a6da3b15fb0c3abe9a54510cceb23dd3a39d1f7de614455cffbe73c",
+        "imageUrls": [
+          "score/img/a000-1.png"
+        ],
+        "imageSizeBytes": [
+          92141
+        ],
+        "imageSha256": [
+          "5d6a0c699e433001f7845b97f0cbd453e8e0cd47edd0f18263e3ac07f7ef8ba1"
+        ]
+      },
+      "order": 133
+    },
+    {
+      "id": "a001",
+      "title": "あらうれし",
+      "yearLabel": "大正元年桜星会歌",
+      "credits": [
+        "横山芳介君 作歌",
+        "柳沢秀雄君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.976Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a001.midi",
+        "pianoSizeBytes": 1771,
+        "pianoSha256": "48651a37699bc12e5a6d4f75ae29e53c0144658817335cb06b696888d59589ef",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a001.html",
+        "sizeBytes": 6755,
+        "sha256": "b3e478b97ce6c5329fc8f117fd2d8acdde222dbe220c48d2fceb7cca0522dff2"
+      },
+      "score": {
+        "pdfUrl": "score/a001.pdf",
+        "sizeBytes": 136735,
+        "sha256": "1f2bf5474bf02c855c5148063ce71a57d764064b69c8aace87cf9bbeb54fb065",
+        "imageUrls": [
+          "score/img/a001-1.png"
+        ],
+        "imageSizeBytes": [
+          61657
+        ],
+        "imageSha256": [
+          "fe65328158aae9c14f9d403959e5b2c0da03d03f24cafcb75d1988a302351af4"
+        ]
+      },
+      "order": 134
+    },
+    {
+      "id": "a002",
+      "title": "朝葉末の",
+      "yearLabel": "第三期卒業生贈桜星会歌",
+      "credits": [
+        "加藤義夫君 作曲",
+        "角倉邦彦君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.978Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a002.midi",
+        "pianoSizeBytes": 1409,
+        "pianoSha256": "448b351e62a5a19fd2f0b35621377350674ce73d0a837709ebf6aeac1b7b34f5",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a002.html",
+        "sizeBytes": 12873,
+        "sha256": "a51e74cdde9b22d6f3812d1117f85f2358cf5c724abf7c7e8912601b61b7e52d"
+      },
+      "score": {
+        "pdfUrl": "score/a002.pdf",
+        "sizeBytes": 142264,
+        "sha256": "c6b13cfeb4e70a35ac7f5365e15f4fc98a6dd395932d7846c26c4039b4c4f42e",
+        "imageUrls": [
+          "score/img/a002-1.png"
+        ],
+        "imageSizeBytes": [
+          54069
+        ],
+        "imageSha256": [
+          "48cc8bdba2dd74795d6387d2a6a444f713cd8c107e338987779ae3a3ea4fc054"
+        ]
+      },
+      "order": 135
+    },
+    {
+      "id": "a003",
+      "title": "島浪かへる",
+      "yearLabel": "大正三年桜星会歌",
+      "credits": [
+        "木原均君 作歌",
+        "岩崎直砥君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.979Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a003.midi",
+        "pianoSizeBytes": 1846,
+        "pianoSha256": "6c5827674be89713bf538be4565ca7ed82ec0efb2546d4c36cc281065a851423",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a003.html",
+        "sizeBytes": 6058,
+        "sha256": "2c7469b257fa28e60454c5cf541ac6b1b7197a7dda378a0cbb9e1fbebe128794"
+      },
+      "score": {
+        "pdfUrl": "score/a003.pdf",
+        "sizeBytes": 149986,
+        "sha256": "4b99e75d337dd3049ff51e09599d9581a2ea64359ec30954dae8651ff687bf85",
+        "imageUrls": [
+          "score/img/a003-1.png"
+        ],
+        "imageSizeBytes": [
+          60878
+        ],
+        "imageSha256": [
+          "716e137318bc3cdf55a76161fd97de2f27fe7d57aa96b5e0c919025dc252b074"
+        ]
+      },
+      "order": 136
+    },
+    {
+      "id": "a004",
+      "title": "流るる光途",
+      "yearLabel": "大正七年桜星会歌",
+      "credits": [],
+      "updatedAt": "2026-02-16T14:32:59.981Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a004.midi",
+        "pianoSizeBytes": 1385,
+        "pianoSha256": "18b341564f89363231975b712c4625bc45813d7c112821fa1f4fc1021390a78a",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a004.html",
+        "sizeBytes": 13507,
+        "sha256": "b01611b6990a08fa708888962973e16b2d3e184c000ad3a8a7e4ca33e234e581"
+      },
+      "score": {
+        "pdfUrl": "score/a004.pdf",
+        "sizeBytes": 139658,
+        "sha256": "f65c77acc60858c3e9656555a2d9acd45370f24ea1fec319dc268db67d2753fc",
+        "imageUrls": [
+          "score/img/a004-1.png"
+        ],
+        "imageSizeBytes": [
+          51538
+        ],
+        "imageSha256": [
+          "06c76d15a7c3b270cecd8791ddd0eb91fb259dd385035a7d7d6e2a3fdb2f778e"
+        ]
+      },
+      "order": 137
+    },
+    {
+      "id": "a005",
+      "title": "瓔珞みがく",
+      "yearLabel": "大正九年桜星会歌",
+      "credits": [
+        "佐藤一雄君 作歌",
+        "置塩奇君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.982Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a005.midi",
+        "pianoSizeBytes": 1155,
+        "pianoSha256": "e9bd2431c490410f0f754b657705dc992450d32de96a292f401502298dd58074",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a005.html",
+        "sizeBytes": 11500,
+        "sha256": "eeeebc85d35f710c00f43d50923412608d2158c6daadf188279bedd9673cf63b"
+      },
+      "score": {
+        "pdfUrl": "score/a005.pdf",
+        "sizeBytes": 124821,
+        "sha256": "a29a5fd0b5832f189bbe3ab5cdbef1edc02d558ec5c50f93abaeb867bebb11ed",
+        "imageUrls": [
+          "score/img/a005-1.png"
+        ],
+        "imageSizeBytes": [
+          43329
+        ],
+        "imageSha256": [
+          "dcfd62afb82daa7f3ee22f560798adb592dcf82dc1bebe2218674a9b8c588e77"
+        ]
+      },
+      "order": 138
+    },
+    {
+      "id": "a006",
+      "title": "心の故郷",
+      "yearLabel": "大正十一年桜星会歌",
+      "credits": [],
+      "updatedAt": "2026-02-16T14:32:59.983Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a006.midi",
+        "pianoSizeBytes": 1343,
+        "pianoSha256": "0fc7bd7d119e972e429efc3f8fd1d116e9472b54e546998e066a4e9708fd2c69",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a006.html",
+        "sizeBytes": 8786,
+        "sha256": "0f26bfdf64a6cdf23923ffdf4e9f97ccddc3b5a4f598bfdc8877751a05645567"
+      },
+      "score": {
+        "pdfUrl": "score/a006.pdf",
+        "sizeBytes": 129301,
+        "sha256": "ee97c6eba890b564b945313b7e142e30cc373f2cb02763a463dc85d0c5e98d56",
+        "imageUrls": [
+          "score/img/a006-1.png"
+        ],
+        "imageSizeBytes": [
+          49266
+        ],
+        "imageSha256": [
+          "a0c92336e73ee9ad33d8973d9d804e328314c6d30c38047cb51a5a0862ee7389"
+        ]
+      },
+      "order": 139
+    },
+    {
+      "id": "a007",
+      "title": "桑楡哺紅に",
+      "yearLabel": "大正十四年桜星会優勝歌",
+      "credits": [
+        "木村英男君 作歌",
+        "宗知康君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.984Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a007.midi",
+        "pianoSizeBytes": 1460,
+        "pianoSha256": "589d03709fec07571ed7d9f6aa5b80644b949e641b89ac6b7c4356da3f9687f2",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a007.html",
+        "sizeBytes": 6230,
+        "sha256": "2caf0d52581a73dfdefa2289567240659703aee73a904fc8bbd22949a040b00e"
+      },
+      "score": {
+        "pdfUrl": "score/a007.pdf",
+        "sizeBytes": 140534,
+        "sha256": "52ddf572c90f78b74078271e3a7d451180acd4a14988cc8038275ed0da0f7eac",
+        "imageUrls": [
+          "score/img/a007-1.png"
+        ],
+        "imageSizeBytes": [
+          51116
+        ],
+        "imageSha256": [
+          "29f4f37c601366f98c6a8da18100c5c34fdb211786bbb9c4f950178fabade9e7"
+        ]
+      },
+      "order": 140
+    },
+    {
+      "id": "a008",
+      "title": "清き郷石狩の",
+      "yearLabel": "昭和十五年桜星会三十周年記念歌",
+      "credits": [
+        "岩崎五郎君 作歌",
+        "呉泰次郎氏 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.985Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a008.midi",
+        "pianoSizeBytes": 1895,
+        "pianoSha256": "61c8558fb231dc285a7b0a4c8cb050dc05f0e59494767fbabb97ff9e422019ef",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a008.html",
+        "sizeBytes": 11481,
+        "sha256": "0f1c089b93d6ca848da7cfe5a8a38d0d9de87026f6f23430198817359055860e"
+      },
+      "score": {
+        "pdfUrl": "score/a008.pdf",
+        "sizeBytes": 150402,
+        "sha256": "bef6ead3cb85687ccbec46c479ddb9cae3da30b01895275a400ec3eee4baa9be",
+        "imageUrls": [
+          "score/img/a008-1.png"
+        ],
+        "imageSizeBytes": [
+          64117
+        ],
+        "imageSha256": [
+          "3886252f1974c6e250c0b5c8595f6b150a7751dce011e0e1ca6fd3cb31d048bd"
+        ]
+      },
+      "order": 141
+    },
+    {
+      "id": "a009",
+      "title": "Bye-Bye!",
+      "yearLabel": "Bye-Bye!",
+      "credits": [
+        "水野渉君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-17T04:14:56.883Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a009.midi",
+        "pianoSizeBytes": 1473,
+        "pianoSha256": "e2f09df95a14f8e46661317f58c48887e52575fd3848705c284aa6806c81a018",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a009.html",
+        "sizeBytes": 5533,
+        "sha256": "54989a8c1038ff46f7c0b310675c68f2ec316cfde91839b8a180b0589d810e34"
+      },
+      "score": {
+        "pdfUrl": "score/a009.pdf",
+        "sizeBytes": 125336,
+        "sha256": "a9b570555784d0a902b8747b1a0a496b86d2a303ba0fd265e4049bf0c21aeab3",
+        "imageUrls": [
+          "score/img/a009-1.png"
+        ],
+        "imageSizeBytes": [
+          35451
+        ],
+        "imageSha256": [
+          "62517d45b70720949bbabf51481835b623a2bae3fe8184184550d937ce277900"
+        ]
+      },
+      "order": 142
+    },
+    {
+      "id": "a010",
+      "title": "ストームの歌",
+      "yearLabel": "ストームの歌",
+      "credits": [],
+      "updatedAt": "2026-02-17T04:14:56.884Z",
+      "audio": {},
+      "lyrics": {
+        "htmlUrl": "lyrics/a010.html",
+        "sizeBytes": 6430,
+        "sha256": "5555ca4a46cf80376863a5b97a8fc3f76efab1c348317a6623dc094602ef4f0f"
+      },
+      "score": {},
+      "order": 143
+    },
+    {
+      "id": "a011",
+      "title": "不老の青春",
+      "yearLabel": "恵迪寮百周年記念寄贈寮歌",
+      "credits": [
+        "千川浩治君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.987Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a011.midi",
+        "pianoSizeBytes": 1084,
+        "pianoSha256": "0ef6988714451e8f91181f8764e1fc7da918b9910ffc65127fbdd61371aa5e40",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a011.html",
+        "sizeBytes": 8237,
+        "sha256": "7bbff1d6879868cdd238165827f1e0a0e6fe08a67f5d1cacb5efb5d595369252"
+      },
+      "score": {
+        "pdfUrl": "score/a011.pdf",
+        "sizeBytes": 132001,
+        "sha256": "8108f3919f2a29414b7651b7c72d821978a3e712bf1cbdd0a29113c352ce3a3c",
+        "imageUrls": [
+          "score/img/a011-1.png"
+        ],
+        "imageSizeBytes": [
+          38040
+        ],
+        "imageSha256": [
+          "056a8e8d64c69022cbea987c58d5db927b8832eeea4b4a945862e7c71dc568bd"
+        ]
+      },
+      "order": 144
+    },
+    {
+      "id": "a012",
+      "title": "東北帝国大学農科大学となりし時",
+      "yearLabel": "明治四十年札幌農学校より",
+      "credits": [
+        "開校祝賀の歌"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.989Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a012.midi",
+        "pianoSizeBytes": 1423,
+        "pianoSha256": "21486fb87175e8712dba246fb96d0bd4d90b76b75578cc9649f395a289b5830f",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a012.html",
+        "sizeBytes": 16153,
+        "sha256": "cb2bfe32792941671accf8c1940c86bf26898217222cd520513ae3fe7b3c2ae7"
+      },
+      "score": {
+        "pdfUrl": "score/a012.pdf",
+        "sizeBytes": 132346,
+        "sha256": "959a46925a1fc58c38c5975d3c4fcb4fcfb98348b6cd344d5caa6437ee966efe",
+        "imageUrls": [
+          "score/img/a012-1.png"
+        ],
+        "imageSizeBytes": [
+          50504
+        ],
+        "imageSha256": [
+          "113e9f4450fad3e7be4c246e604cf2714bf06cc0e7249cd6b18f58c0e6726b80"
+        ]
+      },
+      "order": 145
+    },
+    {
+      "id": "a013",
+      "title": "北海道帝国大学独立記念歌",
+      "yearLabel": "大正七年",
+      "credits": [],
+      "updatedAt": "2026-02-16T14:32:59.990Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a013.midi",
+        "pianoSizeBytes": 1340,
+        "pianoSha256": "05dedb40ed613480cca0991351378cebee81152815e11a1a0590ee5f8faf9bad",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a013.html",
+        "sizeBytes": 7636,
+        "sha256": "374a4847065feb4761a856d5083216a5019b8ff4161ca86e2608ac55edce9b28"
+      },
+      "score": {
+        "pdfUrl": "score/a013.pdf",
+        "sizeBytes": 130874,
+        "sha256": "a078d19cfb46316a457cd363a8b8802c059ad951bb3b76204d4a7598f55992d9",
+        "imageUrls": [
+          "score/img/a013-1.png"
+        ],
+        "imageSizeBytes": [
+          52534
+        ],
+        "imageSha256": [
+          "76c51686cda2b4a764207d8eb89e86dbf126131b81142d59ffeaf5529aad918a"
+        ]
+      },
+      "order": 146
+    },
+    {
+      "id": "a022",
+      "title": "ラグビー部部歌",
+      "yearLabel": "昭和九年",
+      "credits": [
+        "坂井稔君 作歌",
+        "飯田毅君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.991Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a022.midi",
+        "pianoSizeBytes": 1402,
+        "pianoSha256": "93772692190ad481fde91ba56f9b5b29bec489a62776aa875e16e1448c169bd0",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a022.html",
+        "sizeBytes": 5672,
+        "sha256": "8c8d501778c514bfb629943bdf7e43c4abd4448273e1c0ee53744986cea461c4"
+      },
+      "score": {
+        "pdfUrl": "score/a022.pdf",
+        "sizeBytes": 138119,
+        "sha256": "aac70508cd44bb6825e193ae502f0e2995cbf9dbf73499ee10d8339525288b0a",
+        "imageUrls": [
+          "score/img/a022-1.png"
+        ],
+        "imageSizeBytes": [
+          51460
+        ],
+        "imageSha256": [
+          "ff64c5fb2d9da81c8798e28a5e502344df9e115e87dbcfcf05c5b60a23682581"
+        ]
+      },
+      "order": 147
+    },
+    {
+      "id": "a023",
+      "title": "ラグビー部賛歌",
+      "yearLabel": "ラグビー部賛歌",
+      "credits": [
+        "村岡五郎君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-17T04:14:56.884Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a023.midi",
+        "pianoSizeBytes": 1501,
+        "pianoSha256": "3a96a94e90c5553e31ff1a40dde0a4432f51b61ea5c0f8ed19701d2eaa55b480",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a023.html",
+        "sizeBytes": 4392,
+        "sha256": "143b742b5c15d425b3f6697bc2724f144b8eedeeca2ca41aa0511425f6ad57ca"
+      },
+      "score": {
+        "pdfUrl": "score/a023.pdf",
+        "sizeBytes": 136591,
+        "sha256": "2af968d398476b26b21517ff923dba76c5202986ac46f9024a6ffacce7e90e98",
+        "imageUrls": [
+          "score/img/a023-1.png"
+        ],
+        "imageSizeBytes": [
+          55821
+        ],
+        "imageSha256": [
+          "fc9abfe16aba2a3109d73bec64b64096e7e98a92a974c94c6900eb0b34900a25"
+        ]
+      },
+      "order": 148
+    },
+    {
+      "id": "a025",
+      "title": "山岳部部歌 -山の四季-",
+      "yearLabel": "昭和十四年頃",
+      "credits": [
+        "朝比奈英三君 作歌",
+        "渡辺良一君 作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.993Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a025.midi",
+        "pianoSizeBytes": 1735,
+        "pianoSha256": "2fd972b9a60ff6263548c3b3f5a69adb3eb5337bad445ac4d34fbb56ad96b996",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a025.html",
+        "sizeBytes": 10250,
+        "sha256": "8a713f0f7b239e19d5fb3f7f3d830db730e26425c32f8b871ebdc0ec2c5d30bb"
+      },
+      "score": {
+        "pdfUrl": "score/a025.pdf",
+        "sizeBytes": 142151,
+        "sha256": "13fa63df82595e49e7fde5552dae15c4a3974fb186ffd4a957f5eb3a358a400f",
+        "imageUrls": [
+          "score/img/a025-1.png"
+        ],
+        "imageSizeBytes": [
+          60124
+        ],
+        "imageSha256": [
+          "335a2285501b9000a2daec4962dd4f01d9576e24fc1af2db825e69e0a1e85c7f"
+        ]
+      },
+      "order": 149
+    },
+    {
+      "id": "a026",
+      "title": "漕艇部部歌 -春三月の（茨戸の歌）-",
+      "yearLabel": "昭和三十年",
+      "credits": [
+        "木原慎一君 作歌・作曲"
+      ],
+      "updatedAt": "2026-02-16T14:32:59.994Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a026.midi",
+        "pianoSizeBytes": 1235,
+        "pianoSha256": "198a89413c424d1b3efc5ff8ccbb2df8969b37be018be5efd649d08a8c402a7b",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a026.html",
+        "sizeBytes": 11900,
+        "sha256": "be1128ddfa685e5ac08d5f31d3e12f8fdcef386526ec29ca0aa753b913394164"
+      },
+      "score": {
+        "pdfUrl": "score/a026.pdf",
+        "sizeBytes": 129247,
+        "sha256": "6cb302c4177a9f6a219a39cb58a1daf26cf2c4998408c240cd377ab2bf0c1ab1",
+        "imageUrls": [
+          "score/img/a026-1.png"
+        ],
+        "imageSizeBytes": [
+          44533
+        ],
+        "imageSha256": [
+          "505638b79b4e3c5c5123749564e9dd4c3fb3cb8a7ff978b94467bf797966d0c7"
+        ]
+      },
+      "order": 150
+    },
+    {
+      "id": "a029",
+      "title": "ヨットマンの歌",
+      "yearLabel": "ヨットマンの歌",
+      "credits": [],
+      "updatedAt": "2026-02-17T04:14:56.886Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a029.midi",
+        "pianoSizeBytes": 1006,
+        "pianoSha256": "029185f7005079f9b631af6657432b68b09e5023a9566d0e60292d7ba9659c4d",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a029.html",
+        "sizeBytes": 8725,
+        "sha256": "c380d83a3c1df8d92a4c99300a211313525dfb18148742920c11534256644429"
+      },
+      "score": {
+        "pdfUrl": "score/a029.pdf",
+        "sizeBytes": 122285,
+        "sha256": "b84d452290d15e90f0b91f06ffa221997176bf44aa3fbba055c15d3b2ac3690b",
+        "imageUrls": [
+          "score/img/a029-1.png"
+        ],
+        "imageSizeBytes": [
+          31604
+        ],
+        "imageSha256": [
+          "66439b7c6da1c499faa1451ee9f3d3966a7f8dbff5a395da65a5040f834b0552"
+        ]
+      },
+      "order": 151
+    },
+    {
+      "id": "a054",
+      "title": "水産放浪歌",
+      "yearLabel": "水産放浪歌",
+      "credits": [],
+      "updatedAt": "2026-02-17T04:14:56.886Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/a054.midi",
+        "pianoSizeBytes": 1281,
+        "pianoSha256": "a6dd3a109f5be28a5dc2f443cef33194d5e93a1ed2d5731435bacc626ab559b4",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/a054.html",
+        "sizeBytes": 10824,
+        "sha256": "ab64fb35622131cda3aecee612212f9d680f012ababcc5ff8217e80bf3bdc0f7"
+      },
+      "score": {
+        "pdfUrl": "score/a054.pdf",
+        "sizeBytes": 120571,
+        "sha256": "15a5b2b4141932080e3c634daefdb204e8a627bb5fad0fca02823de4b6059e10",
+        "imageUrls": [
+          "score/img/a054-1.png"
+        ],
+        "imageSizeBytes": [
+          41184
+        ],
+        "imageSha256": [
+          "9be9db79de678c1e7e7ee07c7c6935304dedd5b959dc843aa7efe63411bf2669"
+        ]
+      },
+      "order": 152
+    }
+  ]
+}
