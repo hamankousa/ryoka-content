@@ -16,6 +16,9 @@
 - `audio/vocal/<songId>.mp3`
 - `audio/vocal/<songId>__alt_<variant>.mp3`（任意、代替ボーカル）
 - `audio/piano/<songId>.midi`
+- `audio/transcribed/<songId>.midi`（耳コピ。歌の録音から機械が起こした旋律。まちがいを含む。→ `docs/transcribed-melody.md`）
+- `audio/transcribed/index.json`（耳コピの確かさと、作らなかった曲の一覧）
+- `tools/transcribe/`（耳コピを作る・確かめるプログラム）
 - `lyrics/<songId>.html`
 - `lyrics/_template.v2.html`
 - `score/<songId>.pdf`
@@ -44,6 +47,9 @@ node rebuild-manifest.js
 - `manifest.v2.json` には実在するファイルだけを載せ、各ファイルの `sizeBytes` と `sha256` を付ける。
   - 歌（`vocalMp3Url`）・ピアノ（`pianoMp3Url`）・楽譜（`pdfUrl` / `imageUrls`）がない曲は、その項目を省く。アプリは「ありません」と表示する。
   - 載せなかったファイルは、実行したときに一覧で表示される。
+- 耳コピ（`audio/transcribed/<songId>.midi`）がある曲は、`manifest.v2.json` の `audio` に `transcribedMidiUrl`・`transcribedSizeBytes`・`transcribedSha256`・`transcribedConfidence`（`high` / `medium` / `low`。`audio/transcribed/index.json` から）を足す。歌の録音がない曲には足さない。
+  - 耳コピの追加・差し替えでは `updatedAt` は進まない（アプリは耳コピを端末に保存しないので、「更新あり」を出す必要がない）。
+  - `manifest.json`（古いアプリ用）には足さない。
 - `manifest.json` は古いアプリ用。古いアプリは4つの URL（歌・ピアノ・歌詞・楽譜PDF）がそろっていないと曲一覧ごと読めなくなるため、ファイルがなくても URL を載せたままにする。
 - `updatedAt` は、その曲のファイル（追加・削除・中身の変化）が変わったときだけ、実行した時刻に進む。変わっていなければ前の値を保つ（取り直したばかりのフォルダで実行しても、全曲が「更新あり」にならない）。
 - `version` は、どちらかの一覧が変わったときだけ、実行した日付になる。
@@ -71,3 +77,12 @@ npx serve . -l 8787
 ```txt
 http://<PCのIP>:8787/ryoka-content/
 ```
+
+## 耳コピ（歌の録音から起こした旋律）
+
+歌の録音だけを材料に、機械が旋律を MIDI にしたもの。楽譜は見ていない。まちがいを含むので、アプリでは必ずその旨と確かさを表示する。
+
+- 何であるか・限界・出来を確かめた数字: `docs/transcribed-melody.md`
+- 作り直し方: `tools/transcribe/README.md`
+
+歌の録音を足したり差し替えたりしたら、`tools/transcribe/all.sh` で作り直す（最後に `rebuild-manifest.js` まで行う）。

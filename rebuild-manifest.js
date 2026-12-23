@@ -3,6 +3,9 @@
 // - manifest.v2.json: what the app reads from now on. Lists only files that exist, each with
 //   its size and SHA-256, so the app can check a download and skip a song's missing parts
 //   (no vocal, no piano, no score).
+//   A song may also carry the melody a program wrote down from its vocal recording
+//   (audio/transcribed/<id>.midi, see docs/transcribed-melody.md): transcribedMidiUrl with its
+//   size, hash and how sure it is (transcribedConfidence, from audio/transcribed/index.json).
 // - manifest.json: the older format, kept for app builds already installed. Those require every
 //   URL (vocal, piano, lyrics, score PDF) on every song and stop loading the whole list when one
 //   is missing, so this file keeps naming them even when the file does not exist.
@@ -19,6 +22,7 @@ const manifestPath = path.join(root, 'manifest.json');
 const manifestV2Path = path.join(root, 'manifest.v2.json');
 const lyricsDir = path.join(root, 'lyrics');
 const vocalDir = path.join(root, 'audio', 'vocal');
+const transcribedIndexPath = path.join(root, 'audio', 'transcribed', 'index.json');
 
 const readJsonIfExists = (filePath) =>
   fs.existsSync(filePath) ? JSON.parse(fs.readFileSync(filePath, 'utf8')) : null;
@@ -28,6 +32,9 @@ const existingMap = new Map((existing.songs || []).map((song) => [song.id, song]
 const existingV2 = readJsonIfExists(manifestV2Path);
 const existingV2Map = new Map(((existingV2 && existingV2.songs) || []).map((song) => [song.id, song]));
 const nowIso = new Date().toISOString();
+// How sure each transcribed melody is, written by the transcription tool next to the files.
+const transcribedIndex = (readJsonIfExists(transcribedIndexPath) || {}).songs || {};
+const CONFIDENCE_WORDS = ['high', 'medium', 'low'];
 
 const eraOrder = ['m', 't', 's', 'h', 'r', 'a'];
 const eraRank = (id) => {
@@ -230,6 +237,8 @@ const describeOrNote = (id, relativePath) => {
 };
 
 // Every file of a song with its content, to see whether anything changed since the last build.
+// The transcribed melody is left out on purpose: the app never saves it (it always plays it
+// from this site), so a new or changed one must not mark saved songs as "updated".
 const fingerprint = (song) => {
   const entries = [];
   const add = (url, sha256) => {
@@ -281,6 +290,10 @@ const songs = files.map((name, index) => {
   const lyrics = describeFile(lyricsUrl);
   const pdf = describeOrNote(id, pdfUrl);
   const images = imageUrls.map((url) => describeFile(url));
+  // Only for songs with a vocal recording: the melody is made from it.
+  const transcribedUrl = `audio/transcribed/${id}.midi`;
+  const transcribed = vocal ? describeFile(transcribedUrl) : null;
+  const transcribedConfidence = (transcribedIndex[id] || {}).confidence;
   const vocalAlternates = collectVocalAlternates(id)
     .map((alternate) => ({ alternate, info: describeFile(alternate.mp3Url) }))
     .filter(({ info }) => info)
@@ -306,6 +319,14 @@ const songs = files.map((name, index) => {
       ...(vocal ? { vocalMp3Url: vocalUrl, vocalSizeBytes: vocal.sizeBytes, vocalSha256: vocal.sha256 } : {}),
       ...(piano ? { pianoMp3Url: pianoUrl, pianoSizeBytes: piano.sizeBytes, pianoSha256: piano.sha256 } : {}),
       ...(vocalAlternates.length > 0 ? { vocalAlternates } : {}),
+      ...(transcribed
+        ? {
+            transcribedMidiUrl: transcribedUrl,
+            transcribedSizeBytes: transcribed.sizeBytes,
+            transcribedSha256: transcribed.sha256,
+            ...(CONFIDENCE_WORDS.includes(transcribedConfidence) ? { transcribedConfidence } : {}),
+          }
+        : {}),
       ...(defaultSource ? { defaultSource } : {}),
     },
     lyrics: { htmlUrl: lyricsUrl, ...lyrics },
@@ -362,6 +383,7 @@ const version = unchanged ? existingV2.version : nowIso.slice(0, 10);
 fs.writeFileSync(manifestV2Path, JSON.stringify({ version, songs: v2Songs }, null, 2) + '\n', 'utf8');
 fs.writeFileSync(manifestPath, JSON.stringify({ version, songs: legacySongs }, null, 2) + '\n', 'utf8');
 console.log(`Updated manifest.v2.json and manifest.json with ${songs.length} songs (version ${version}).`);
+console.log(`Songs with a transcribed melody: ${v2Songs.filter((song) => song.audio.transcribedMidiUrl).length}`);
 if (missing.length > 0) {
   console.log(`Not in manifest.v2.json (no such file): ${missing.length}`);
   for (const line of missing) console.log(`  ${line}`);
