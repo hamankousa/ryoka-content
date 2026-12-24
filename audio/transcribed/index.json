@@ -545,8 +545,8 @@
     "s17b": {
       "confidence": "low",
       "basis": "score",
-      "coverage": 0.96,
-      "notes": 188,
+      "coverage": 0.95,
+      "notes": 184,
       "seconds": 115.7,
       "octaveShift": 12,
       "songStartInRecording": 14.82,

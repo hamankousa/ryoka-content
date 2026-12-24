@@ -1805,17 +1805,17 @@
         "切替辰哉君 作歌",
         "池田政晴君 作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.070Z",
+      "updatedAt": "2026-12-24T13:12:38.258Z",
       "audio": {
         "vocalMp3Url": "audio/vocal/s17b.mp3",
         "vocalSizeBytes": 2203930,
         "vocalSha256": "edcbd03035490a9781190f8c2996efa74e974cc31aae452554e776890c71b43b",
         "pianoMp3Url": "audio/piano/s17b.midi",
-        "pianoSizeBytes": 1664,
-        "pianoSha256": "8cd0e5e69e34e29944b0121b20be76b8d4af1da11d8a8974d9ae1872aa8f40b5",
+        "pianoSizeBytes": 1647,
+        "pianoSha256": "2e7be5d8367d5e2bf8a59f1b5cc00b2a38d32e8906e7613d87390d8ed27f2c91",
         "transcribedMidiUrl": "audio/transcribed/s17b.midi",
-        "transcribedSizeBytes": 1872,
-        "transcribedSha256": "dc25b2e2882ca4855e95ba9107ba9ffbf3bf4d01f8991647e5c88d61704f2c78",
+        "transcribedSizeBytes": 1837,
+        "transcribedSha256": "8e466e3e1213cc7eb95f142d4c50225d8f70aa557b45ded06560323c8794f245",
         "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
@@ -1977,14 +1977,14 @@
         "渋谷富業君 作歌",
         "寺井幸夫君 作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.075Z",
+      "updatedAt": "2026-12-24T13:12:38.258Z",
       "audio": {
         "vocalMp3Url": "audio/vocal/s21.mp3",
         "vocalSizeBytes": 4587552,
         "vocalSha256": "91c2119a0b411e5af5d9f51a7f2f1963c35b7a1efe5b251b4ea96227d37bf71b",
         "pianoMp3Url": "audio/piano/s21.midi",
-        "pianoSizeBytes": 3773,
-        "pianoSha256": "36704c3d8c6a4cf8d5211d73f781b27e347b3c463bbd2ed0e14396b7200fc433",
+        "pianoSizeBytes": 3740,
+        "pianoSha256": "08433f117034898acf52ac2c96dd53e7d7b7cb922d9826db33a042da954aac97",
         "transcribedMidiUrl": "audio/transcribed/s21.midi",
         "transcribedSizeBytes": 2342,
         "transcribedSha256": "5467c1c1a87e8f8c5a50aff146afd3344e7937e190b5467dd5d97f47549f6e2f",
@@ -3621,7 +3621,7 @@
         "山根誠君 作歌",
         "長谷部健君 作曲"
       ],
-      "updatedAt": "2026-12-24T12:40:22.577Z",
+      "updatedAt": "2026-12-24T13:12:38.258Z",
       "audio": {
         "vocalMp3Url": "audio/vocal/s56.mp3",
         "vocalSizeBytes": 3033161,
@@ -3642,16 +3642,16 @@
       },
       "score": {
         "pdfUrl": "score/s56.pdf",
-        "sizeBytes": 160905,
-        "sha256": "3c558f6ae148145658700ab82bf1b6ef37beb8b5ef9b3ec6aa60da542e1b168f",
+        "sizeBytes": 159401,
+        "sha256": "59f20d63a37689aca44c3be08fc3f8fddd6fc47b0d622f789a4ba4773c8def9c",
         "imageUrls": [
           "score/img/s56-1.png"
         ],
         "imageSizeBytes": [
-          64573
+          64652
         ],
         "imageSha256": [
-          "0543ad70cdd9347da92b293106de15ada157840fd638a5fa42ff68d63ca1ddad"
+          "98d0d3776e97a68de73956672ec91f2f98ec06a022a363b4b84747e7da941724"
         ]
       },
       "order": 85
@@ -5418,11 +5418,11 @@
       "credits": [
         "佐藤亮君 作歌・作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.042Z",
+      "updatedAt": "2026-12-24T13:12:38.258Z",
       "audio": {
         "pianoMp3Url": "audio/piano/r01b.midi",
-        "pianoSizeBytes": 3576,
-        "pianoSha256": "6aa3ee75d8a0c3b10a5b03dd85d3824d75759cc69269f5df194d3c46e5399d6c",
+        "pianoSizeBytes": 5465,
+        "pianoSha256": "c530678699969b948b51a2ce16c57181ddd626a1feeff0c711d20f7986749479",
         "defaultSource": "piano"
       },
       "lyrics": {
