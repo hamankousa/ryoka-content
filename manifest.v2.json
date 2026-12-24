@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-23",
+  "version": "2026-12-24",
   "songs": [
     {
       "id": "m40",
@@ -20,7 +20,7 @@
         "transcribedMidiUrl": "audio/transcribed/m40.midi",
         "transcribedSizeBytes": 1521,
         "transcribedSha256": "80cebe9bb97dbb7378210d9b361ad9f8a035bbc4fbec91c272c0e3cf7af56fca",
-        "transcribedConfidence": "low",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -61,8 +61,8 @@
         "pianoSizeBytes": 1423,
         "pianoSha256": "61ca5d45f88d25ed6e1c0e3898c8c700dfb94d1d57e3dba01648d6fcfb85c1fb",
         "transcribedMidiUrl": "audio/transcribed/m41.midi",
-        "transcribedSizeBytes": 1982,
-        "transcribedSha256": "7f5b9baf8e5a9be252d3a267735a0ef5f02ee4fd5096e838974a51944f911c7c",
+        "transcribedSizeBytes": 2969,
+        "transcribedSha256": "45053d30d45c506bbfae5dcb6070cac30256135df6b242332bc271c9c7abb98d",
         "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
@@ -104,8 +104,8 @@
         "pianoSizeBytes": 1378,
         "pianoSha256": "87003eb2fda213e9eda99e4945f4a5b3be0bd953b424069de9c956ad323b3217",
         "transcribedMidiUrl": "audio/transcribed/m42.midi",
-        "transcribedSizeBytes": 1403,
-        "transcribedSha256": "3432d82c7d983c232d599454e33f905fed24aa8de03bb16bceea85decf83841b",
+        "transcribedSizeBytes": 1789,
+        "transcribedSha256": "4d938d5b351a2889f4fb1ff11c0f26d1a32ae794ff25df782cfd42cec37c49e9",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -147,8 +147,8 @@
         "pianoSizeBytes": 1377,
         "pianoSha256": "71e76fb1502483d27348f463e20c5ba4101a5ba7401278047b9c7a6a92e07b76",
         "transcribedMidiUrl": "audio/transcribed/m43.midi",
-        "transcribedSizeBytes": 1401,
-        "transcribedSha256": "64eb682b25b84c13bca140b5b8f080ce5ea74a93cd15e60457d319a41b2ae536",
+        "transcribedSizeBytes": 2111,
+        "transcribedSha256": "8b5f6c85bb8f5025f1b3fb1555da0ee08768492abe6bd5e4f3630e2883118aa2",
         "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
@@ -190,8 +190,8 @@
         "pianoSizeBytes": 1354,
         "pianoSha256": "6d70804b08ff7cfe14aca0b0b560221401138cddde8beaea44ccd1808d3a368a",
         "transcribedMidiUrl": "audio/transcribed/m44.midi",
-        "transcribedSizeBytes": 3921,
-        "transcribedSha256": "9c3040e51207b413aae99affbcd47b8b1ca040ca1ca93a1f3eae8fe82d11baae",
+        "transcribedSizeBytes": 3026,
+        "transcribedSha256": "0654a597ec8d17974aca9444c90765822274d0e65db66c3044bfd7697ff3b21f",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -233,9 +233,9 @@
         "pianoSizeBytes": 2487,
         "pianoSha256": "46ba5931ea59bd4b7ec0e12eaa321c74ecf9c4ab72ff44e71c000555cebe4872",
         "transcribedMidiUrl": "audio/transcribed/m45.midi",
-        "transcribedSizeBytes": 1521,
-        "transcribedSha256": "1fb4b0a4fb1d92bb13276961d6ed322bdd30035d6e1c83eaa15d7386ff5415f0",
-        "transcribedConfidence": "low",
+        "transcribedSizeBytes": 1596,
+        "transcribedSha256": "c5b1467bc6f3ddf56291752fb17d97a6c18ad33db1823d6cb6b6a5d8c43845b8",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -276,8 +276,8 @@
         "pianoSizeBytes": 1443,
         "pianoSha256": "f2fcb85c114270cc51852f89d8aad57789466b18049937236b12ca08457662b9",
         "transcribedMidiUrl": "audio/transcribed/t02.midi",
-        "transcribedSizeBytes": 1565,
-        "transcribedSha256": "e320cb98b159e1582968021ffa23d80daf0f5a4da9014c04d078e204bbf1c75b",
+        "transcribedSizeBytes": 1821,
+        "transcribedSha256": "9cfb2f924596b26760d80e7b3c086ac75de8faf0322ab54068c5c6e5580f1f53",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -319,8 +319,8 @@
         "pianoSizeBytes": 1455,
         "pianoSha256": "4224c3ddc89ffeadad2e8e13e9f74929685b343b88507bff8fedf9f9496e5724",
         "transcribedMidiUrl": "audio/transcribed/t03.midi",
-        "transcribedSizeBytes": 2425,
-        "transcribedSha256": "3f12d559f779b91bdeec796984ad649f6fc12c79c27d28b63de44c49d5c1ed7b",
+        "transcribedSizeBytes": 3268,
+        "transcribedSha256": "4cc172d8f977faef9fd62d0b484bda79ae7b69789da3f1fbc7ac6b505382878e",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -361,8 +361,8 @@
         "pianoSizeBytes": 1315,
         "pianoSha256": "f467c760ab73939f36f4dfdf0a5f18db231722edf4da89083237cea9ac4a062b",
         "transcribedMidiUrl": "audio/transcribed/t04.midi",
-        "transcribedSizeBytes": 2387,
-        "transcribedSha256": "9d76487ee96568db70c9f3345d3679d22e25e58d23e59ee37a1002cec1811b3d",
+        "transcribedSizeBytes": 2602,
+        "transcribedSha256": "2f60cc78690395374f7a248f6e6e4545cd995bf36f53a1e9128803f9060e1dc7",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -404,8 +404,8 @@
         "pianoSizeBytes": 1951,
         "pianoSha256": "e7b226a3a62c3edd5f281081176c797a3a5f65937a8f3a3277cd95352ebfe062",
         "transcribedMidiUrl": "audio/transcribed/t05.midi",
-        "transcribedSizeBytes": 1785,
-        "transcribedSha256": "9952b6215e6e779b45c3a0fce796e4490c7343a12e9427ecbd86f96002006773",
+        "transcribedSizeBytes": 2427,
+        "transcribedSha256": "d524867e400fe63a3b4ff4255fb7483248fa82a67f11472dfc63fd729cd9a385",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -447,8 +447,8 @@
         "pianoSizeBytes": 984,
         "pianoSha256": "a8ab461ce0a0533b2ff71c7930d57d59f51f96bf8fdd63b3290bf177566eb70f",
         "transcribedMidiUrl": "audio/transcribed/t05b.midi",
-        "transcribedSizeBytes": 3031,
-        "transcribedSha256": "1666f7ef5ed50bf5d048c8e07bf27188eee6c05fb878ba5453c825e0c3fda595",
+        "transcribedSizeBytes": 3598,
+        "transcribedSha256": "025bdaf865ffa216678e98f4e667cf17689ec55dde0d8ca5e22fdefcf2e607f0",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -490,8 +490,8 @@
         "pianoSizeBytes": 1363,
         "pianoSha256": "51efec34d9c18a94e3f0098853d048b0ed48f793410245aeda533338415d4080",
         "transcribedMidiUrl": "audio/transcribed/t06.midi",
-        "transcribedSizeBytes": 2522,
-        "transcribedSha256": "ef6d61d68ee7f1c3ff175cfad55327d9c47caf9d8f2988ff4de8ead8cc4e3836",
+        "transcribedSizeBytes": 1643,
+        "transcribedSha256": "e8ec427ff5b8187a0a1b9eddb89cfed889f990357b009e97cec82c63e7e8ec76",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -533,9 +533,9 @@
         "pianoSizeBytes": 1835,
         "pianoSha256": "3e9acb24c15e230eae18d981af2f527b95eac835b06413f2d55ea13b3e26f451",
         "transcribedMidiUrl": "audio/transcribed/t07.midi",
-        "transcribedSizeBytes": 776,
-        "transcribedSha256": "2309bcedb03870ad8c4dd2fd12b78ff19b889abe45667ff526893226be0c8be9",
-        "transcribedConfidence": "low",
+        "transcribedSizeBytes": 1151,
+        "transcribedSha256": "a0bb1aa4ea18640456fbac523c79d6deae6f45cf1cec85a76de77a1f8861f358",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -575,9 +575,9 @@
         "pianoSizeBytes": 1384,
         "pianoSha256": "caafc75d4a56da5159a37612b9d973123564a430eb4d969232f77c5197451d99",
         "transcribedMidiUrl": "audio/transcribed/t08.midi",
-        "transcribedSizeBytes": 1464,
-        "transcribedSha256": "2fab87be4ff6934e6a71c3e432b56d57081ba01e1e0854059fbd7029b5efd608",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 1628,
+        "transcribedSha256": "36f622456cff079d3a5fd2d1a6d87129a9b381ae75dddea5ca317403301822bf",
+        "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -618,8 +618,8 @@
         "pianoSizeBytes": 949,
         "pianoSha256": "1be41a46b235267b163ef2218deeffb3ed64e5184f2525c8e8855d89c92637f3",
         "transcribedMidiUrl": "audio/transcribed/t09.midi",
-        "transcribedSizeBytes": 1304,
-        "transcribedSha256": "aa895056cf5ced5f9db7b9ffad0d3e5e961f8bbf0d2cc82586bb30fcd250340a",
+        "transcribedSizeBytes": 1675,
+        "transcribedSha256": "3095a02add05c8eb1c550cefaf0c42e8860236c1104f6caf715ae8458f2e55e3",
         "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
@@ -661,9 +661,9 @@
         "pianoSizeBytes": 1337,
         "pianoSha256": "ce5cd7ea0456f7efcda8b8d85a3984424fbd22685b4bb571e93b3e225a97f9c3",
         "transcribedMidiUrl": "audio/transcribed/t10.midi",
-        "transcribedSizeBytes": 1579,
-        "transcribedSha256": "74cc5672a30ac5cb07103bdce7ef60ad096fbe9e994d1d69b74964b923b93735",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 1599,
+        "transcribedSha256": "a87fa3b6bbf7ac27e0830eb220d8d2e06610f4d899b7ec3b0432d1c4242c6cb4",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -704,8 +704,8 @@
         "pianoSizeBytes": 1028,
         "pianoSha256": "c27efa77c405b6559a958015d69b5d8da9f110e95e07ee2a2c03f7407576bfca",
         "transcribedMidiUrl": "audio/transcribed/t11.midi",
-        "transcribedSizeBytes": 2948,
-        "transcribedSha256": "b28c608dc4dd1611dea1f55d9d13792df0bef3cc405c1a0bc82da5d8c4837c62",
+        "transcribedSizeBytes": 3196,
+        "transcribedSha256": "489e13cdec4755ec083eed9e603c89d71c2bbcd14d48e61b87827e35797ec3dc",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -747,9 +747,9 @@
         "pianoSizeBytes": 1011,
         "pianoSha256": "d9f920fa730ccf933de7fed1aaa89a7e9b637c7ff8f7844766faeae81e2f9572",
         "transcribedMidiUrl": "audio/transcribed/t11b.midi",
-        "transcribedSizeBytes": 1925,
-        "transcribedSha256": "4d745ec70fccf04e6ba56bf7ec7ed0088b8cab928bdca66935ab360524113312",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 2015,
+        "transcribedSha256": "8d13b8c5ea20b9a883257259466e7d1bc135b7914764db6246586283d1ac986e",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -790,8 +790,8 @@
         "pianoSizeBytes": 1361,
         "pianoSha256": "f319fef93571afbbacc607c9f21b6a8438188b90c7828912968d64c570addb07",
         "transcribedMidiUrl": "audio/transcribed/t12.midi",
-        "transcribedSizeBytes": 2512,
-        "transcribedSha256": "3c97c86a719754cb7cd4bb7d091b629b731f262db6810abefcc9c932529b33b6",
+        "transcribedSizeBytes": 2910,
+        "transcribedSha256": "15e6fa4e6fa48d5755d41c162baacc20ce757b371323ef950717dc84def70109",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -950,9 +950,9 @@
         "pianoSizeBytes": 1380,
         "pianoSha256": "a7b945add99ed380101f8fba231b2d6a9ed949fcaac301b48ff54fe12702a7fa",
         "transcribedMidiUrl": "audio/transcribed/t15.midi",
-        "transcribedSizeBytes": 1364,
-        "transcribedSha256": "8623b270e182e5856143191baa827921029a768ca72452ed3f042900f857e0f6",
-        "transcribedConfidence": "low",
+        "transcribedSizeBytes": 2205,
+        "transcribedSha256": "805d311a043fb0f8a854be19f0f6a97067823dbc9bdabfbe34a4cb02f9ff90e5",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1041,8 +1041,8 @@
         "pianoSizeBytes": 1161,
         "pianoSha256": "28e8414cef8afd131ee6b085ea871fbdd2b21483e3fc69bf49b035c36bee64fd",
         "transcribedMidiUrl": "audio/transcribed/s02.midi",
-        "transcribedSizeBytes": 1481,
-        "transcribedSha256": "c36f8bc49f173478f3a6c4a50451b129e94e96f011c2b3c40e84c7f40256a626",
+        "transcribedSizeBytes": 2906,
+        "transcribedSha256": "b90f3cff0b1c753b8da494c0e0b1f17a1f3744e1664ad53661f493f742bacb55",
         "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
@@ -1084,9 +1084,9 @@
         "pianoSizeBytes": 1740,
         "pianoSha256": "c7bbe4c58358e859795d490e8e23250c2ddae6a488c308090a0ff8dadee2dd86",
         "transcribedMidiUrl": "audio/transcribed/s03.midi",
-        "transcribedSizeBytes": 2062,
-        "transcribedSha256": "c921025a5607fb3776259dd900e5c3daa0a74e90bab3b734cd353c12dae2077f",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 2070,
+        "transcribedSha256": "92ccd7d6c9f5c80923d8b3549c79a849a06a7ef96ef80a4700cbba7e5736d830",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1127,9 +1127,9 @@
         "pianoSizeBytes": 1153,
         "pianoSha256": "61f898eba2a1058051a4f6af80006d1900bffdc71405e97a78ebdd294b360079",
         "transcribedMidiUrl": "audio/transcribed/s04.midi",
-        "transcribedSizeBytes": 3146,
-        "transcribedSha256": "03ef4e7eab4bab024d2b2518d6f414d624a9677fba573b650b7eeb0828060d23",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 2332,
+        "transcribedSha256": "ad11e735dd76eb752c1d9b0993be6fcc7cac126fefe7f44c826c0886a978ae36",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1170,9 +1170,9 @@
         "pianoSizeBytes": 1374,
         "pianoSha256": "23d030814df5e6490bf394480051cbf826a079de9dab83ae6d1b22a7ca293e58",
         "transcribedMidiUrl": "audio/transcribed/s05.midi",
-        "transcribedSizeBytes": 2052,
-        "transcribedSha256": "d695dbd8e83f91e8edb2590ef9579a0579e1ffde2c70008f7dc9862d122b3a80",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2368,
+        "transcribedSha256": "a9011133e887852f5f9c586d772206aa5084ed218c29bf8f624a91a1b6f9af0e",
+        "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1213,8 +1213,8 @@
         "pianoSizeBytes": 1341,
         "pianoSha256": "905496ad362e075e7c0bd4265a9c93962abee06d3cff580593109463664749ae",
         "transcribedMidiUrl": "audio/transcribed/s06.midi",
-        "transcribedSizeBytes": 1483,
-        "transcribedSha256": "0de03e45d017864315745b0ae39ea9e06e69b62ac5e1a0fe77e1cdd06fe983c5",
+        "transcribedSizeBytes": 1575,
+        "transcribedSha256": "3987f850e6f5e2bc3e8e46f073c97993935fd593e765d1cdecb9b006a93dd845",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -1256,8 +1256,8 @@
         "pianoSizeBytes": 1515,
         "pianoSha256": "b34f6f532989a9319739d5d7777669b15c8c424467b31ba5cd629eda11c0c119",
         "transcribedMidiUrl": "audio/transcribed/s06b.midi",
-        "transcribedSizeBytes": 3362,
-        "transcribedSha256": "a3e9325c9912440a7ffec268b2f68f24247d6205484c3e3013411497f8a8307b",
+        "transcribedSizeBytes": 2338,
+        "transcribedSha256": "7fb472ecf3f96aadc1d073108a77863dd2a0561b182e645b96e8697a1995db2b",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -1299,8 +1299,8 @@
         "pianoSizeBytes": 1375,
         "pianoSha256": "9ea1591a2aee6155f279130e54a3935c0b6d16d1941952b49eba9f896d8455ac",
         "transcribedMidiUrl": "audio/transcribed/s07.midi",
-        "transcribedSizeBytes": 2155,
-        "transcribedSha256": "65760935aba40e8c5edee11bbd70b2875dc12f4673df22f1753c6185be14ee65",
+        "transcribedSizeBytes": 2081,
+        "transcribedSha256": "904d493a4a76501f6c990c703d396f84dcf5eff96585992b34ff4b63208ad499",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -1342,9 +1342,9 @@
         "pianoSizeBytes": 1643,
         "pianoSha256": "ec60682aa9bda000f02050987b422a50e839c03f3dd8459054dffad2b312f60b",
         "transcribedMidiUrl": "audio/transcribed/s08.midi",
-        "transcribedSizeBytes": 3050,
-        "transcribedSha256": "d9d5961b742c67aecfda9781f5973bab29a4dac690001142cab17da284df1dda",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 3601,
+        "transcribedSha256": "59f191184216973b12774e4e8993001c67575818940f2792f42597d1aa1d21f9",
+        "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1385,9 +1385,9 @@
         "pianoSizeBytes": 1362,
         "pianoSha256": "cc249898656c7ccd165c17b936cd5e06381719f4231089c380d2400899a6a57d",
         "transcribedMidiUrl": "audio/transcribed/s09.midi",
-        "transcribedSizeBytes": 2098,
-        "transcribedSha256": "8d9bc60ad9671e0119d9c8e889a66e1180cc9cc98478759888cbc01239805072",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2285,
+        "transcribedSha256": "2fcdf13a3735c46f50d86b69ff27e00748a29d5b9f935baf21540d0364896484",
+        "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1428,8 +1428,8 @@
         "pianoSizeBytes": 1014,
         "pianoSha256": "af1f3f91f8a6b704959d303fd7dca8c371ac0cdfaeaf70e58bbf5191d00eea2a",
         "transcribedMidiUrl": "audio/transcribed/s10.midi",
-        "transcribedSizeBytes": 2015,
-        "transcribedSha256": "6afcc4ee5c3330e5076dd3db116bbbc5cb70c224e5e0ff3f557e37cff6745bfb",
+        "transcribedSizeBytes": 2124,
+        "transcribedSha256": "7a84ae5a00daa3ecd81550dbcd5a1fee6ca879c5fb65ed5c07ef943b40d25db6",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -1471,9 +1471,9 @@
         "pianoSizeBytes": 1581,
         "pianoSha256": "68b69f242e20825b1c3ff89cc27874e8ae016a7c5fe47cd6c7f47051463b297f",
         "transcribedMidiUrl": "audio/transcribed/s11.midi",
-        "transcribedSizeBytes": 1100,
-        "transcribedSha256": "0e84dfc660147c1460a23675e26824451b3b53e516228737a2fd6972d839f94b",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 968,
+        "transcribedSha256": "1d4e45e718ee204c35c5d6189653394656b68d2642a796971a738a12b177d68f",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1514,9 +1514,9 @@
         "pianoSizeBytes": 1760,
         "pianoSha256": "3268fe64d38ebb04b90d8d2ead13a1eb5afb3bc3c8d65a4ac1ae496284cfb720",
         "transcribedMidiUrl": "audio/transcribed/s12.midi",
-        "transcribedSizeBytes": 1948,
-        "transcribedSha256": "d0300b43d7eed42bbae6cf3d53f43fa822d305c7cd6930842f10707073827139",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 1957,
+        "transcribedSha256": "a6306ad23be202492ad0137d57860e5e3c44d12131a663f4cbfefb7eb1208b76",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1557,9 +1557,9 @@
         "pianoSizeBytes": 946,
         "pianoSha256": "742102a8adb0545043be697300cad3eecfd2939c86d1c27716f511c9310a2c30",
         "transcribedMidiUrl": "audio/transcribed/s12b.midi",
-        "transcribedSizeBytes": 2416,
-        "transcribedSha256": "5561047cbcdf1fd644ccc57b6be452d7601a26c39b1ef060304a9966d2946a25",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 2009,
+        "transcribedSha256": "6ff677258b02c27d2c8a737d6dcd75d6c58e22572a81fd82f1372e53983980cc",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1600,9 +1600,9 @@
         "pianoSizeBytes": 1072,
         "pianoSha256": "8036cb878dc7ae8fb0ee8d547ccbadf1963475966764cd9f38dee6e13d654db4",
         "transcribedMidiUrl": "audio/transcribed/s13.midi",
-        "transcribedSizeBytes": 2740,
-        "transcribedSha256": "3d384f61a0ebc218fda1889549af4ab1211eb7c6cd3d642322db62e23b280157",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 2044,
+        "transcribedSha256": "83ea41b4f9b0a9c872c8fd28d439fc8c93d5ef71d39d5c482a6517180108edc0",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1643,9 +1643,9 @@
         "pianoSizeBytes": 1164,
         "pianoSha256": "f62becc564a1279e112632741767cd5f2a182a0274eea901be3476e58cac11df",
         "transcribedMidiUrl": "audio/transcribed/s14.midi",
-        "transcribedSizeBytes": 2078,
-        "transcribedSha256": "a96eecb4247f473b7bbdc2e41cb2274c02755c0c6e637f25b8660af761aee26d",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 1984,
+        "transcribedSha256": "24ae0aa0ebff1519a3b27a0953895edc78b71711199bbb599998a90accb87555",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1685,9 +1685,9 @@
         "pianoSizeBytes": 1359,
         "pianoSha256": "ebabee2b6785d719f50fb1b82a15a027817697550cbb86ddb8c733a375d79a42",
         "transcribedMidiUrl": "audio/transcribed/s15.midi",
-        "transcribedSizeBytes": 2256,
-        "transcribedSha256": "e9c007517fcd0dde6f593d9fe4ab78943d6484431ac3c0098776ba13c6bcfd54",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2410,
+        "transcribedSha256": "bcb963cf2a1fc9bf531059ca5008601a9ff09cd856dee3ec08fb0b89a36b5660",
+        "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1728,8 +1728,8 @@
         "pianoSizeBytes": 2246,
         "pianoSha256": "ba1c417c432b9e085453f0ebbc75108d3521021dd5bc2399ee41906ad8fed20c",
         "transcribedMidiUrl": "audio/transcribed/s16.midi",
-        "transcribedSizeBytes": 1778,
-        "transcribedSha256": "e7e93352814a0aeb6cbe9f594f35b9c1b2b491fcd9704ee13b44bb7c57e7be9e",
+        "transcribedSizeBytes": 1404,
+        "transcribedSha256": "8b0808fdd3260a8ba3130979b57a42f0394e08b0c3546f5f3cf01228ee30f3e0",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -1771,8 +1771,8 @@
         "pianoSizeBytes": 1782,
         "pianoSha256": "dd02cca629c8fbbb4dee9f84420e5fbef77417c09a4f74f7029cefe58b859fa6",
         "transcribedMidiUrl": "audio/transcribed/s17.midi",
-        "transcribedSizeBytes": 3404,
-        "transcribedSha256": "2855396b133bd62713b7068a312ea93f5185295128a41c9c60049a3607456673",
+        "transcribedSizeBytes": 3341,
+        "transcribedSha256": "7b13dfb5aa5cfaba121c2fba052de230e10cda005503d9532c3a6ac92e52594a",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -1814,9 +1814,9 @@
         "pianoSizeBytes": 1664,
         "pianoSha256": "8cd0e5e69e34e29944b0121b20be76b8d4af1da11d8a8974d9ae1872aa8f40b5",
         "transcribedMidiUrl": "audio/transcribed/s17b.midi",
-        "transcribedSizeBytes": 2840,
-        "transcribedSha256": "71226091936c4f223c9a6e0ccc0381b63c5a6011ac69b8cf7d4ab63e120163fb",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 1872,
+        "transcribedSha256": "dc25b2e2882ca4855e95ba9107ba9ffbf3bf4d01f8991647e5c88d61704f2c78",
+        "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -1857,8 +1857,8 @@
         "pianoSizeBytes": 1384,
         "pianoSha256": "5ad74c374387b4d971878b126e21db6d6460b456e7415adb9504c86fcd556849",
         "transcribedMidiUrl": "audio/transcribed/s18.midi",
-        "transcribedSizeBytes": 2607,
-        "transcribedSha256": "7e0752cd77bc84f987bc4d95eb444514245921665e49ffe59b746df3a684f375",
+        "transcribedSizeBytes": 2450,
+        "transcribedSha256": "b31b3654792adea1d5f425eae9dc1d989a99e2ad4db468d618be06157424604c",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -1900,8 +1900,8 @@
         "pianoSizeBytes": 1496,
         "pianoSha256": "983453073b3dca10aea1372f5843b3a637f89d191eb1402d02f69cc5db92a757",
         "transcribedMidiUrl": "audio/transcribed/s19.midi",
-        "transcribedSizeBytes": 2512,
-        "transcribedSha256": "a524cefd0fd18cfeb5f11badfe6ed880fbb8ce5318fc45a854df9b7afc5457db",
+        "transcribedSizeBytes": 2498,
+        "transcribedSha256": "37e2c16fa269e5df26cf8b286f737e7fe84ec0b2a1d79d6a74177340019445da",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -1943,8 +1943,8 @@
         "pianoSizeBytes": 1449,
         "pianoSha256": "d46ed2e797848b1a0513b59b58d7b4fc761d23239f749fc7f829d4edb2a85282",
         "transcribedMidiUrl": "audio/transcribed/s20.midi",
-        "transcribedSizeBytes": 1693,
-        "transcribedSha256": "137d033af2bc553ccc3139a407e1b9da1f3551daa9e557721c80189478f474a0",
+        "transcribedSizeBytes": 1535,
+        "transcribedSha256": "f5aee8cffb8d5e49be35ec1a6426cf78469c862e706a6a740b53e5175f18a66b",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -1986,8 +1986,8 @@
         "pianoSizeBytes": 3773,
         "pianoSha256": "36704c3d8c6a4cf8d5211d73f781b27e347b3c463bbd2ed0e14396b7200fc433",
         "transcribedMidiUrl": "audio/transcribed/s21.midi",
-        "transcribedSizeBytes": 3273,
-        "transcribedSha256": "fb1c29816bbd79391433e0538a326a0f240aec91185979545f020d2ff1313761",
+        "transcribedSizeBytes": 2342,
+        "transcribedSha256": "5467c1c1a87e8f8c5a50aff146afd3344e7937e190b5467dd5d97f47549f6e2f",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -2032,8 +2032,8 @@
         "pianoSizeBytes": 1704,
         "pianoSha256": "567ec7c6addec625ca74a0f20dc451dbaa9f2cc14cc73ea22244c4cdadc28f31",
         "transcribedMidiUrl": "audio/transcribed/s22.midi",
-        "transcribedSizeBytes": 2386,
-        "transcribedSha256": "72ff24ff1f2360c60d85736c5ebec689bee67a0c9ecc1b93831cbe436cfaa22e",
+        "transcribedSizeBytes": 1814,
+        "transcribedSha256": "1aedae3b3df6963d922459bce0c7defd36415fec55398a9e5fae52f16140d605",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -2075,9 +2075,9 @@
         "pianoSizeBytes": 1391,
         "pianoSha256": "8805864d8c84882d8e63853cd287df272d0b3ab721c6544d74f399ed3a3ed205",
         "transcribedMidiUrl": "audio/transcribed/s22b.midi",
-        "transcribedSizeBytes": 2567,
-        "transcribedSha256": "6a5361189d496df4f08f4da1c90b20e1cf71c2e964e5a555b1161ede33bc5ac0",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 2461,
+        "transcribedSha256": "187093275d8a14fcdf0fc05c768d0e07e7571795ab51e1e45b83aa562be138f7",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -2118,8 +2118,8 @@
         "pianoSizeBytes": 1381,
         "pianoSha256": "282fd70e6c5dc33263bf1303c99443808b2049156df84f14e859aefb8d321a3d",
         "transcribedMidiUrl": "audio/transcribed/s23.midi",
-        "transcribedSizeBytes": 1744,
-        "transcribedSha256": "055691e2d01224db387bb04d7dfa279b53581a368980eceaf4ed66ea7570619c",
+        "transcribedSizeBytes": 1642,
+        "transcribedSha256": "ea5006073f490faf15e94efc973abdd731edfcf55aedc5d67112027ab23b28a3",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -2161,9 +2161,9 @@
         "pianoSizeBytes": 1461,
         "pianoSha256": "8347aabe6c68a754a211f26fea7a6f78749492faf6db51a8c6ded28134785111",
         "transcribedMidiUrl": "audio/transcribed/s23b.midi",
-        "transcribedSizeBytes": 1855,
-        "transcribedSha256": "d284e5bbe398db75515028d158f1b32c815b4ec714c433081a282cf2e57708e0",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 1035,
+        "transcribedSha256": "832da912bb43c3b1cbf1e18c7b3d0d8ba30d03597f99b5396b6585be05b63cfb",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -2204,8 +2204,8 @@
         "pianoSizeBytes": 1419,
         "pianoSha256": "f52b9a871fd1304b612f69f829e7c4ecdc5d908ea09efe3480f110e05be91588",
         "transcribedMidiUrl": "audio/transcribed/s24.midi",
-        "transcribedSizeBytes": 2603,
-        "transcribedSha256": "b4378995f70a2bb1b4702c19d6abe163abbbe2d23dbec998ecf3378591fc681f",
+        "transcribedSizeBytes": 2230,
+        "transcribedSha256": "7eb196ff20e82b671a4e73643e6e110f3f20c14c3c72871e99c56d0da0fd6e38",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -2247,8 +2247,8 @@
         "pianoSizeBytes": 1686,
         "pianoSha256": "9506ad1a7077fd5b2d406b1cf4202f5a99886872b00df7e53166bef7c621a07f",
         "transcribedMidiUrl": "audio/transcribed/s25.midi",
-        "transcribedSizeBytes": 1171,
-        "transcribedSha256": "3bc7fbf160957a9a4fe565ce94ce9dfe96836afc76f1469578138dce3e49cb40",
+        "transcribedSizeBytes": 989,
+        "transcribedSha256": "4baab9c288b5aeb544b7121015765b8a4a3c0fece5d0a8ef2446a35984eef161",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -2290,8 +2290,8 @@
         "pianoSizeBytes": 1691,
         "pianoSha256": "ebf840ea188f5a0310e608cf75a30392e5fdde020f61dab867565e7c877cbdc9",
         "transcribedMidiUrl": "audio/transcribed/s26.midi",
-        "transcribedSizeBytes": 2724,
-        "transcribedSha256": "204fd7702494f09d77e6f9999112159a0faea05e0d69dc4b867a32b96268f756",
+        "transcribedSizeBytes": 2669,
+        "transcribedSha256": "d7d22e0c98ae3e9222ee3a5eb2f1911854ec43540198e010a1f76a1a2769c86b",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -2333,8 +2333,8 @@
         "pianoSizeBytes": 2111,
         "pianoSha256": "8a4b491b77c62f151148b08d75939fd5f990419f840fc824042cc3366f53f579",
         "transcribedMidiUrl": "audio/transcribed/s27.midi",
-        "transcribedSizeBytes": 1440,
-        "transcribedSha256": "802b2e5787e4b01b9a964afb7e2a1efb2f48d9e7ff3468662ff008752b4aae2d",
+        "transcribedSizeBytes": 1198,
+        "transcribedSha256": "045e4de0772e0fe83152f37f08ba64f674c90677b7d7d7e06c13bc6dfea56d0c",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -2376,8 +2376,8 @@
         "pianoSizeBytes": 1901,
         "pianoSha256": "c00dfabb751545797c9299d609b344bbaf04003d987f83354108f75e5ba2c29c",
         "transcribedMidiUrl": "audio/transcribed/s28.midi",
-        "transcribedSizeBytes": 2605,
-        "transcribedSha256": "710eecf2da0b506da17b71ea08b415c4785c5ec4c1006d47cbe1c9366810d932",
+        "transcribedSizeBytes": 2095,
+        "transcribedSha256": "1e0194f0ce408c07ce50260e63e9d32ed3f84f2734c9abd2024a322cf06fceed",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -2419,8 +2419,8 @@
         "pianoSizeBytes": 1418,
         "pianoSha256": "efc764ec8720a0ebc3e173d8409a640f8f57f65be7c70c9aa4ed3c346f0952ef",
         "transcribedMidiUrl": "audio/transcribed/s30.midi",
-        "transcribedSizeBytes": 1994,
-        "transcribedSha256": "253978b7f3293c67de46daa240b5a8189b774495219b96b080d2a26f567a8825",
+        "transcribedSizeBytes": 1875,
+        "transcribedSha256": "84e670c65e77e7cf8275bbf35bb20189fb541cfe06253705a7fce526244951d9",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -2461,8 +2461,8 @@
         "pianoSizeBytes": 765,
         "pianoSha256": "168e0ade64a27f4389365a4b2821f505172ec4f3af2a73e05c5e7d0434f992e8",
         "transcribedMidiUrl": "audio/transcribed/s32.midi",
-        "transcribedSizeBytes": 2116,
-        "transcribedSha256": "2fa8f8f83757124e455a19bdd1da0237ce8af92765f469d8bc0ec0e1b7da3a06",
+        "transcribedSizeBytes": 2306,
+        "transcribedSha256": "484c0ea670f4591061ef67e3ee6bca7857a37b7d0a41dc0b1ba03254d675239d",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -2504,9 +2504,9 @@
         "pianoSizeBytes": 1126,
         "pianoSha256": "0e8b610b9ff8d83906f8bd4232279579b01cedc2c54f3490ef33cab03a4e58b5",
         "transcribedMidiUrl": "audio/transcribed/s32b.midi",
-        "transcribedSizeBytes": 2565,
-        "transcribedSha256": "f08c919b5642756ed5068d0d36976c1988f27e7b9241e16d665e604e289d1329",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2193,
+        "transcribedSha256": "a21f4dd9082466867a36b7587556557aced36da3a36cfe0c000eb503b14757e2",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -2547,8 +2547,8 @@
         "pianoSizeBytes": 1225,
         "pianoSha256": "16a7352ce188b6707f7b582d31116e06f42f013f3538ea363715d26391493806",
         "transcribedMidiUrl": "audio/transcribed/s33.midi",
-        "transcribedSizeBytes": 3095,
-        "transcribedSha256": "6f538a184bc5f806e6e99a092bbd1d0742afb7b4ab88ed9fd987e6023cba90f9",
+        "transcribedSizeBytes": 2679,
+        "transcribedSha256": "07d41a050894a7859529968bf3d355395cb1a4ef80b681943a6075d2ae6a292e",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -2590,8 +2590,8 @@
         "pianoSizeBytes": 1342,
         "pianoSha256": "3666cf63abc11f3d667bc05053fe47d8cbc1abc62b15718835835baf2e863620",
         "transcribedMidiUrl": "audio/transcribed/s34.midi",
-        "transcribedSizeBytes": 959,
-        "transcribedSha256": "2f8babb9cbc598fa21b421bae6483c02786456b9e7177d7bb28c591afa9f988a",
+        "transcribedSizeBytes": 944,
+        "transcribedSha256": "123cb5cd1692ed2487529767b5a9b33b292b8ab36d05b0d76a047ccc4e69224a",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -2633,8 +2633,8 @@
         "pianoSizeBytes": 3422,
         "pianoSha256": "0d635bbdfe13237a241bffdb927e20340024ae0d5ce8a01d8a5ac578e9d08aca",
         "transcribedMidiUrl": "audio/transcribed/s35.midi",
-        "transcribedSizeBytes": 1992,
-        "transcribedSha256": "007e24c9cd80858cf78dce9f75e1d6af9e7393071e133343be9f28daffa4f03c",
+        "transcribedSizeBytes": 2070,
+        "transcribedSha256": "a64954a3498f5eb7bfc8b54c93e7aba9003eb8d6feb71e4d5eafe44847a6d82c",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -2676,9 +2676,9 @@
         "pianoSizeBytes": 2032,
         "pianoSha256": "ea77f8058dccee61f944b8fe7564648a202847b1413bd81a5631c6f409ae7331",
         "transcribedMidiUrl": "audio/transcribed/s36.midi",
-        "transcribedSizeBytes": 1020,
-        "transcribedSha256": "792de0decf1fe26496195f0b856b99ea3c615b7f6e73a52b44d6dca510d7dd49",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 1201,
+        "transcribedSha256": "f8138df677b405eede7e97932c4ef7c5510c76543343ddf90c096b40fe84dfcc",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -2719,9 +2719,9 @@
         "pianoSizeBytes": 1253,
         "pianoSha256": "3044d810aa3755a9a4e20e3b83dca9aaf28aaa0f9d3dfc0031e88700c5869d7c",
         "transcribedMidiUrl": "audio/transcribed/s37.midi",
-        "transcribedSizeBytes": 2197,
-        "transcribedSha256": "d587bc91d3fde4d217ab2cbda0fa00d12401d258ea81b2f6c79e0f2424caf9f4",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2175,
+        "transcribedSha256": "a1afa1d4b057f417a53f502df7e435af67081b575ff56c2ca317ae28b6c4e94a",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -2762,8 +2762,8 @@
         "pianoSizeBytes": 1260,
         "pianoSha256": "f91ceceb5ee33b612767a425ec82735b1d31dfb24a3e6c3587adfa355bda1fa7",
         "transcribedMidiUrl": "audio/transcribed/s38.midi",
-        "transcribedSizeBytes": 3642,
-        "transcribedSha256": "c4c0dba5ce94e36fa7a32f0938bbe026450920cb51456d3f57e8b199315a44dc",
+        "transcribedSizeBytes": 2571,
+        "transcribedSha256": "5edafad25ccd31f8c3efdcb5ec0168d51925fa36b34aca0ca93decc19b33dc43",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -2804,8 +2804,8 @@
         "pianoSizeBytes": 5308,
         "pianoSha256": "c58aa7128e74d4b1cb4d9a3692fda34ad62a3797bcf64305ede4cc2a88dc8416",
         "transcribedMidiUrl": "audio/transcribed/s39.midi",
-        "transcribedSizeBytes": 3122,
-        "transcribedSha256": "96b674aab43bfdf768c8b6fe1ea4f424ab0d57a04abc6adff2c8da1b15fc0508",
+        "transcribedSizeBytes": 2921,
+        "transcribedSha256": "0692da10d53d27079b59b2ed7997b66cf7e357abd2079ea7bcd99273f4819dde",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -2850,8 +2850,8 @@
         "pianoSizeBytes": 1210,
         "pianoSha256": "52ec1820fe380d29074ebbfcf77deb9dcc23e9e86027800ef710478b19e90e2a",
         "transcribedMidiUrl": "audio/transcribed/s40.midi",
-        "transcribedSizeBytes": 1379,
-        "transcribedSha256": "9ca985ab1c1fb643eb0bc90a7bcfd7e77e6dbdef227e6933ea5dddd564bfc7a2",
+        "transcribedSizeBytes": 1276,
+        "transcribedSha256": "3f6528360d65e597c33be74de3a5d701f1e7f33412264e22c8182f326a8a5518",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -2893,9 +2893,9 @@
         "pianoSizeBytes": 1347,
         "pianoSha256": "011cf4a01cf395002710878dbaea9faea3a755ba05b1eb71cb69ed85b672081c",
         "transcribedMidiUrl": "audio/transcribed/s41.midi",
-        "transcribedSizeBytes": 2641,
-        "transcribedSha256": "774534dfcaa07d77ef778d29bb0238f6ebc52f26b1dd89dff824f33287a72593",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2550,
+        "transcribedSha256": "49a31db89bdf68f102594965cb73995709a29439f4226f4d51ab31f6ff076330",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -2936,9 +2936,9 @@
         "pianoSizeBytes": 1341,
         "pianoSha256": "2d93b66c8f75cf29cdd5552f833a6bb6190e42ac2a7dea21b6c3a381ba4aa456",
         "transcribedMidiUrl": "audio/transcribed/s42.midi",
-        "transcribedSizeBytes": 2420,
-        "transcribedSha256": "0a36d887157f593a3bdcc9be2331a22378ae22f6f938c5e3e27853efe03e2827",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 2197,
+        "transcribedSha256": "12bed75c9482a4abea780aa8b335272ed0d5b74ec5bb84ad1995d9d11a4c89d3",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -2979,8 +2979,8 @@
         "pianoSizeBytes": 1761,
         "pianoSha256": "f593974dbb0824f809957fd97a9b7c4a8f0afec6d17e253231972f4314a95fa0",
         "transcribedMidiUrl": "audio/transcribed/s42b.midi",
-        "transcribedSizeBytes": 2428,
-        "transcribedSha256": "107025c6f7955d16309b3dd7e33f1dbbff9adf5d4eb0640def06f55b1e89a9f8",
+        "transcribedSizeBytes": 2105,
+        "transcribedSha256": "4f931e1dc3f3936e4ae7a96b7088e2f07519f9d0cc4174e58a4bbbf33af316b7",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -3022,8 +3022,8 @@
         "pianoSizeBytes": 2494,
         "pianoSha256": "0c043fd9ab516c2e9033423fd33d77f518b75a461b346d8d58148a63cd27dde2",
         "transcribedMidiUrl": "audio/transcribed/s43.midi",
-        "transcribedSizeBytes": 1945,
-        "transcribedSha256": "0a49584543c2858c862293cbd2087d7868069802e53e6db64dd8cd3b23270781",
+        "transcribedSizeBytes": 1879,
+        "transcribedSha256": "908105f0e387a752a746b8ff4949f62ac44655de305047cbda7bcc9a7c6c64a1",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -3065,8 +3065,8 @@
         "pianoSizeBytes": 1722,
         "pianoSha256": "d017955676e28dd078e553135f8bcf8dc91733810261525c9524a7fba3acc81d",
         "transcribedMidiUrl": "audio/transcribed/s44.midi",
-        "transcribedSizeBytes": 1516,
-        "transcribedSha256": "eaf81130fae44362284b784d61589345c90151059bdbbaae4e2a73708e7fa26a",
+        "transcribedSizeBytes": 1238,
+        "transcribedSha256": "d9c0ad9e3b25d3580e5c838e6327a555d062e599c818618d44c929cbf3ca283e",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -3108,8 +3108,8 @@
         "pianoSizeBytes": 1320,
         "pianoSha256": "b64a040076fd85aee2d37a7f65bd8b7e0bdc257b3305c19784f23752948be0db",
         "transcribedMidiUrl": "audio/transcribed/s45.midi",
-        "transcribedSizeBytes": 2726,
-        "transcribedSha256": "16246563fb8f6227e3d56b132a411ebceadb14af49b11b37fa1c47a445a57db4",
+        "transcribedSizeBytes": 2386,
+        "transcribedSha256": "3250504396c0dfebcc46697c8b5e8303ce31fe87630045ab9ab271f63a11cac9",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -3150,8 +3150,8 @@
         "pianoSizeBytes": 2027,
         "pianoSha256": "92175e180ec1be9bcde0cd0c3069bdbe2a566a72530f476621d97d742d350c41",
         "transcribedMidiUrl": "audio/transcribed/s46.midi",
-        "transcribedSizeBytes": 2362,
-        "transcribedSha256": "5a27c8e10dd300d95c9b004bf5b74a62d29942b80e70e158a821bf4e8312e1e1",
+        "transcribedSizeBytes": 2078,
+        "transcribedSha256": "11df806c263a5021110bb27d7be26f7b2bc14fa2cdc91768ba8b9b78170354c7",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -3193,8 +3193,8 @@
         "pianoSizeBytes": 1071,
         "pianoSha256": "943196b660199c3a5ad5b28fc074e23e550d087e665627c3228ae30ff7323682",
         "transcribedMidiUrl": "audio/transcribed/s47.midi",
-        "transcribedSizeBytes": 1653,
-        "transcribedSha256": "9400cfd9b3ab1d2b198ed5d9830635b264ebab15a8c66ad0aa74a099022e70af",
+        "transcribedSizeBytes": 1216,
+        "transcribedSha256": "7d8fe9d6d0f9d61baa849106fba4f48cfa923f5565d8177a26a82985689757ed",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -3236,8 +3236,8 @@
         "pianoSizeBytes": 1166,
         "pianoSha256": "67b1eeaee07247d56b9fd7c3b185336110c0625e279b21208750cb458409c507",
         "transcribedMidiUrl": "audio/transcribed/s48.midi",
-        "transcribedSizeBytes": 1741,
-        "transcribedSha256": "b1d9c6f1163ea0a061619ef7fa820baf47873a7cd23b24c8116b3811eb15dd2d",
+        "transcribedSizeBytes": 2024,
+        "transcribedSha256": "f820b7b31ad3fc8d89f2b88ddc8a3956e7335472cf7cab3cc576623d93963c10",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -3278,8 +3278,8 @@
         "pianoSizeBytes": 1623,
         "pianoSha256": "42e02e86c68cfc9bb74cb36f9f7461c8e682364ebfd37dda2ac58de16623378f",
         "transcribedMidiUrl": "audio/transcribed/s49.midi",
-        "transcribedSizeBytes": 2817,
-        "transcribedSha256": "4123977491ad7e87233d1c036eb232ed8c87c14c0334ca251e17dfd6d1db3bf6",
+        "transcribedSizeBytes": 2134,
+        "transcribedSha256": "27678e2fde375a47d4c480f790465dfc56f51796cbe63e49fa78052b43a0da63",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -3330,9 +3330,9 @@
           }
         ],
         "transcribedMidiUrl": "audio/transcribed/s50.midi",
-        "transcribedSizeBytes": 858,
-        "transcribedSha256": "09da91d261fdc95a97fed3ae20a3e1203778d0d0881743d6831bd79f1d37b1d1",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 1151,
+        "transcribedSha256": "9df39737cb32bd444849258bb5f8d68983d78349f46f8d9c60d986c600a5a1b0",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -3373,9 +3373,9 @@
         "pianoSizeBytes": 2021,
         "pianoSha256": "c14360bbdab2698b00db399059f5f2a99bda0da66b995ee9e8fee6aaa9a40523",
         "transcribedMidiUrl": "audio/transcribed/s51.midi",
-        "transcribedSizeBytes": 1861,
-        "transcribedSha256": "8cadab39673bbeab4a2bfc68bf407063ce0f89c62a02f10f912fb97657b15892",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2171,
+        "transcribedSha256": "68f5cbb38aeeac3bc5690c34c719b11b86f58c1a61de26f6f535e346e7d39804",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -3416,8 +3416,8 @@
         "pianoSizeBytes": 2387,
         "pianoSha256": "d182d451e0be554fbb39b670a4d491ec1b51e765520bbeaa68b4c10b50ca1d64",
         "transcribedMidiUrl": "audio/transcribed/s52.midi",
-        "transcribedSizeBytes": 915,
-        "transcribedSha256": "c85f4f50b3a159b98acd307ee1db686b969fca9913367858a8c124edd2bb725d",
+        "transcribedSizeBytes": 846,
+        "transcribedSha256": "2defba2196a29c36027e8af12b5cf9751fec5ecd4d9de8afb682a0ea78b527fd",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -3458,9 +3458,9 @@
         "pianoSizeBytes": 3022,
         "pianoSha256": "e0255246735685eadb87c95728f3c7dcedb0a418fe2a48c983a4077cef7a3abc",
         "transcribedMidiUrl": "audio/transcribed/s53.midi",
-        "transcribedSizeBytes": 2049,
-        "transcribedSha256": "d26d507bdc8fd77ebe6bdbef70c0c58db67a4ae9cfad4f7c295b6f8784dc1129",
-        "transcribedConfidence": "low",
+        "transcribedSizeBytes": 2832,
+        "transcribedSha256": "708c55637f21e8c6b0d76832a3b63bdd88ab6b649daceb904b0710707ff2329d",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -3501,8 +3501,8 @@
         "pianoSizeBytes": 2443,
         "pianoSha256": "3233ea2e5c3d4c9dd345b513bcd32f8eeb01f48ad863ae312002d0e1218493c9",
         "transcribedMidiUrl": "audio/transcribed/s53b.midi",
-        "transcribedSizeBytes": 2618,
-        "transcribedSha256": "35459e179cf2e98c1bcb853191167fbcf95c9cf6ecc3464c3ece8909bde2cde8",
+        "transcribedSizeBytes": 3449,
+        "transcribedSha256": "33f9c96860d30f1b111e146c14a5f4516249f1898bb2d1a892332515d298a962",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -3544,8 +3544,8 @@
         "pianoSizeBytes": 1677,
         "pianoSha256": "a6d844d2c34fe01b410de7dca82ab9c26b778a6b06494b424bb83eef0b06d47e",
         "transcribedMidiUrl": "audio/transcribed/s54.midi",
-        "transcribedSizeBytes": 3533,
-        "transcribedSha256": "8f8f7289ad6453ae91cfdc8409c8a8d757cd4921af0a5718ac48ab884ce95762",
+        "transcribedSizeBytes": 3765,
+        "transcribedSha256": "4c641d30b4818a3e55a59ec7a9db33140b03c9cc18059c32d2f039de6cba502f",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -3587,8 +3587,8 @@
         "pianoSizeBytes": 1763,
         "pianoSha256": "03dfe60c02349a5a42b3a93f09c4202e44c1c9ba5f07c95408f5c8e308719811",
         "transcribedMidiUrl": "audio/transcribed/s55.midi",
-        "transcribedSizeBytes": 1436,
-        "transcribedSha256": "a0f72af316eca37d826779ffe3acf233091ed235fdfc262ab36fbf9c42ae681f",
+        "transcribedSizeBytes": 2373,
+        "transcribedSha256": "52304fc9ec8780f4cd1e6fce8b01070742a3f1833b6755eedf79063dbd55e4cf",
         "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
@@ -3630,9 +3630,9 @@
         "pianoSizeBytes": 2353,
         "pianoSha256": "71c8fc0b8fbc643326e06685cd351a654a869b18bb939f8636186365f414969a",
         "transcribedMidiUrl": "audio/transcribed/s56.midi",
-        "transcribedSizeBytes": 2713,
-        "transcribedSha256": "0165905a8b4560b6f2472f93420229281c2d9fe166e4df3df84bf4f940a9a238",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 2544,
+        "transcribedSha256": "58c9a3cff3d4b13c648a58374c0ce0b051378cae43ce67de5bbacf5272ee45bd",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -3673,8 +3673,8 @@
         "pianoSizeBytes": 1486,
         "pianoSha256": "9c59d7c0af3bdb45a7bebca683284370b2a53fb663e4b8168491c1bebcfb009b",
         "transcribedMidiUrl": "audio/transcribed/s57.midi",
-        "transcribedSizeBytes": 2394,
-        "transcribedSha256": "049c7f4dd67311334423695584117d5e6865843a87f87d99c9f0a4167084d4af",
+        "transcribedSizeBytes": 2853,
+        "transcribedSha256": "4d125ccd2410d617bc6820857b51a3a57e15966969b1088911c0ddcfccc773ee",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -3716,8 +3716,8 @@
         "pianoSizeBytes": 1745,
         "pianoSha256": "96c5b6b64e5d381bacd3ab65a3e1c607b79af638479aec7d6c700b471d931039",
         "transcribedMidiUrl": "audio/transcribed/s57b.midi",
-        "transcribedSizeBytes": 3207,
-        "transcribedSha256": "4a8ddab80eb19de9f8ebf99170bdb2546484dd5e5e5171a3d41e29af5128bab6",
+        "transcribedSizeBytes": 2720,
+        "transcribedSha256": "61a3936252c075b340fe3d3d57bf4d0ec61b12a3cec49d1178bc8dc91200b619",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -3759,8 +3759,8 @@
         "pianoSizeBytes": 1276,
         "pianoSha256": "788c2a343bb2338c4a36c13cf180cc2382a19f0e46daf9e05a984c7ba838018c",
         "transcribedMidiUrl": "audio/transcribed/s58.midi",
-        "transcribedSizeBytes": 1929,
-        "transcribedSha256": "ebd405f733a4db2bee68225f702ba844ecd6fdd7453d4dd1021c8524c0a95744",
+        "transcribedSizeBytes": 2623,
+        "transcribedSha256": "8252ad4ad6de6373d635964989613a92b493f39a642bb8d18004355f8e929450",
         "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
@@ -3802,8 +3802,8 @@
         "pianoSizeBytes": 2335,
         "pianoSha256": "94de472cf4ac242c0397754c0e579c276eef7acd2b0d1353be518761e1940768",
         "transcribedMidiUrl": "audio/transcribed/s58b.midi",
-        "transcribedSizeBytes": 3825,
-        "transcribedSha256": "91836952309780db374075f4c170b7ade22afdd57535e396f27e050569ce7ee4",
+        "transcribedSizeBytes": 2530,
+        "transcribedSha256": "fb89879245888421cc0ab33b627a527d1f537a1528864d0a41abf83398be1e61",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -3845,8 +3845,8 @@
         "pianoSizeBytes": 1462,
         "pianoSha256": "1749cbb0ff5d2b5c9a9a0b0a0526d9f0bc4f82905ef2d8aa7901f732ab5cbb41",
         "transcribedMidiUrl": "audio/transcribed/s59.midi",
-        "transcribedSizeBytes": 2553,
-        "transcribedSha256": "e1414b4d853aa043438286161f1474d06e2305a0d443a726264779290e92f046",
+        "transcribedSizeBytes": 2472,
+        "transcribedSha256": "f30c5f5848a4e2786a151f615c520044039164d7d2c004d8242f4e253799b4a2",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -3888,8 +3888,8 @@
         "pianoSizeBytes": 1675,
         "pianoSha256": "58bdec73e3db6a2af156875c1419281b0e51f5a2ac389f357476d5808381e8c9",
         "transcribedMidiUrl": "audio/transcribed/s60.midi",
-        "transcribedSizeBytes": 5528,
-        "transcribedSha256": "1099e548490f350f320696fb2f211b6e2b255a2060453018a0fe99d96a25eccd",
+        "transcribedSizeBytes": 4436,
+        "transcribedSha256": "6f8853f4249accf3846b83371b731327d2d5865b654a6072bf8a8877c8aeb227",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -3931,9 +3931,9 @@
         "pianoSizeBytes": 972,
         "pianoSha256": "ae80003c15dd785cd1c881f1bf6aea23773c39281a9cf09650454ad376ca6e7c",
         "transcribedMidiUrl": "audio/transcribed/s61.midi",
-        "transcribedSizeBytes": 1716,
-        "transcribedSha256": "3cd6f83eb47613c5853ac48cc5047cc414b74338222763df587bc57a49475024",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2041,
+        "transcribedSha256": "9617eaa41cd99d74b416c8564d2a97708e8408f985ab6303a1b59e1913291759",
+        "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -3974,8 +3974,8 @@
         "pianoSizeBytes": 1977,
         "pianoSha256": "134bfdf789a7bd317c4cd619de6b3744230b3e9cc0a5aa95acc19fb590ed5cd1",
         "transcribedMidiUrl": "audio/transcribed/s62.midi",
-        "transcribedSizeBytes": 3960,
-        "transcribedSha256": "503c4d5387de6eb84920fccb22973614e0e798442bb7ce92063e82ddca1b4aac",
+        "transcribedSizeBytes": 4396,
+        "transcribedSha256": "73dc699ec165155de72748888ecee54888a03f3651d3097ce8e645f5c7c3b66a",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -4017,9 +4017,9 @@
         "pianoSizeBytes": 1141,
         "pianoSha256": "9c05115f91689a1a5690a7d3c47248faf8b96e958938564f20ab39b949581dd4",
         "transcribedMidiUrl": "audio/transcribed/h01.midi",
-        "transcribedSizeBytes": 1242,
-        "transcribedSha256": "e51407b0b2e7e8e6015e265454afb938fef4ae9591a9c8bee9b440bda4ad2565",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 1265,
+        "transcribedSha256": "be84ca103eeba7b890e00bfbfdc7f740e6d6f769f2f856d4e201e01f74a4edb6",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -4060,8 +4060,8 @@
         "pianoSizeBytes": 1623,
         "pianoSha256": "a07c4ce04033f3c6cda68e246007998c4f03ed4cd9ead4cb3aab8a8c9c2e4c7f",
         "transcribedMidiUrl": "audio/transcribed/h02.midi",
-        "transcribedSizeBytes": 3020,
-        "transcribedSha256": "a27570efe41d58853eaf291dc702d161297844ea720c499cc1dd5c464f350526",
+        "transcribedSizeBytes": 3109,
+        "transcribedSha256": "4d0f168049c2862fec8ff1b3bb87b75231ff839fde534048ad6f9f606ff9f1f5",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -4102,8 +4102,8 @@
         "pianoSizeBytes": 2141,
         "pianoSha256": "8b8499cd2b7d85a97346bd31deffbe344a5415a39c7691cb210312d709a02b04",
         "transcribedMidiUrl": "audio/transcribed/h03.midi",
-        "transcribedSizeBytes": 1397,
-        "transcribedSha256": "127d1e2add7b5379020e82de56ec6354d824fa3e4899b793edee6ed7127eb15e",
+        "transcribedSizeBytes": 1231,
+        "transcribedSha256": "87762e40d7e241bcf9734256cf4fa75aa146e0911bdfbff673e0df4ec4863e32",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -4144,9 +4144,9 @@
         "pianoSizeBytes": 1085,
         "pianoSha256": "82c0489cf7e3c106ba931117ccb246c11c7d93cc5d631e203fcd6ad590283a77",
         "transcribedMidiUrl": "audio/transcribed/h04.midi",
-        "transcribedSizeBytes": 2186,
-        "transcribedSha256": "57e68edacab305c66ea2e1378c2875440239a5d888a9c2d91d057d8922d22352",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2271,
+        "transcribedSha256": "e6231e2be342297b872a49faee18cefc5df223b62e5d923664dda561de40f89c",
+        "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -4187,8 +4187,8 @@
         "pianoSizeBytes": 1145,
         "pianoSha256": "229e4e189f1b845fabed065954faa723228846dec943f4a11fc970ba6801bfb1",
         "transcribedMidiUrl": "audio/transcribed/h05.midi",
-        "transcribedSizeBytes": 1944,
-        "transcribedSha256": "8c115d118865102e4bf738822aa836b1525ffcef643740709906cb12d848554d",
+        "transcribedSizeBytes": 2537,
+        "transcribedSha256": "0f94a8b4a066dfabfef3f3b247c998a3f8d44d77c3239e3d3927b5d69fb7ccf8",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -4230,8 +4230,8 @@
         "pianoSizeBytes": 1688,
         "pianoSha256": "2b9a146feaffe0ebf942e7fd709f4ad2392681fa5b3abc8a11d515d685c34be3",
         "transcribedMidiUrl": "audio/transcribed/h07.midi",
-        "transcribedSizeBytes": 1900,
-        "transcribedSha256": "da4a3bdcd7cbfb6e7b6961cc9db4c90a8f297c296c91571063aa51bb52a2eeed",
+        "transcribedSizeBytes": 1805,
+        "transcribedSha256": "493023fddfd850700d6e8102028e5b57f27814468b2484aa03124d0cb45267b7",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -4273,9 +4273,9 @@
         "pianoSizeBytes": 1487,
         "pianoSha256": "e6679e8bb6dd2bd4c886f145618dbfdb3f16a4adacecea57ee9b0171ba0d1157",
         "transcribedMidiUrl": "audio/transcribed/h08.midi",
-        "transcribedSizeBytes": 1173,
-        "transcribedSha256": "5d21f96496c6b781e772959a0000f0cd5d4209738232a9d59a4848075f9f1c73",
-        "transcribedConfidence": "low",
+        "transcribedSizeBytes": 2126,
+        "transcribedSha256": "f98924ed7b490c0e139ebb59b50cf360c66f770fca0d17047d6b4b99920fdd52",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -4316,8 +4316,8 @@
         "pianoSizeBytes": 9198,
         "pianoSha256": "eea09abe45c918d5a2d9c25190abea4d2227919924cf02eb1308a537d2168c13",
         "transcribedMidiUrl": "audio/transcribed/h09.midi",
-        "transcribedSizeBytes": 2966,
-        "transcribedSha256": "cb9c52a532a9bc2462c88361c1571a13b38c43356cd7cf0834cb88768221aeba",
+        "transcribedSizeBytes": 2630,
+        "transcribedSha256": "0dd25544af971c94fe78141079e4e0e6552163a6ec2b7d6abe205f508a005992",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -4404,9 +4404,9 @@
         "pianoSizeBytes": 1069,
         "pianoSha256": "0745368eac145288eecb8162d3684b6b530447095c70db063354d45adc41479d",
         "transcribedMidiUrl": "audio/transcribed/h10b.midi",
-        "transcribedSizeBytes": 2063,
-        "transcribedSha256": "846d146bab0d0028c0d0007a9be0a03b3027a02a3795bc197c1e0c35e4590d82",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2353,
+        "transcribedSha256": "937183ccaecba3aeeb029d685ec7badd2a072c286c9d2e94d1df568507e0eab1",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -4447,8 +4447,8 @@
         "pianoSizeBytes": 2152,
         "pianoSha256": "8ebc85ed212314ec55eb3a0d6acd608603f255c873c4d4884b1c1b711f1dcf41",
         "transcribedMidiUrl": "audio/transcribed/h11.midi",
-        "transcribedSizeBytes": 2809,
-        "transcribedSha256": "eb97d8f04005b01717c4e8c11bbdecbc48f4876611efe520fcfd995366040659",
+        "transcribedSizeBytes": 2431,
+        "transcribedSha256": "cb24eba7224c3dac3561751d95c3d4d2fe1d3a3bc38781288f2802c90d441a81",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -4490,9 +4490,9 @@
         "pianoSizeBytes": 1930,
         "pianoSha256": "ec92c250a338baf5ac9efca28f6718d124999b7cc3be12e31423818bf2ea9d91",
         "transcribedMidiUrl": "audio/transcribed/h12.midi",
-        "transcribedSizeBytes": 2697,
-        "transcribedSha256": "0d32f57762393185fb997bba0e6c45594d90fe24001c0782aa9ba0185dc2a0cf",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 2889,
+        "transcribedSha256": "ececd91efbc0eba9eb28e820e073e93e92a4ff4c95601fe9f4ab91ffdaf9c806",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -4533,9 +4533,9 @@
         "pianoSizeBytes": 1590,
         "pianoSha256": "b76efba26471ec48e7c2f38158221a46494ad514129e60abf2161506739f48ac",
         "transcribedMidiUrl": "audio/transcribed/h14.midi",
-        "transcribedSizeBytes": 2416,
-        "transcribedSha256": "7817763f7ef949ad77a7ccfe39bf26dfbc399d2d1695354cf0789a5d3f3124e7",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 2542,
+        "transcribedSha256": "b90b1bd13f488f35e5224d5edfc6944ca6bb9d9a34779fe4c2842bbf3b3e3cf0",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -4576,9 +4576,9 @@
         "pianoSizeBytes": 1543,
         "pianoSha256": "08b7a14d1d307c3a3f0b0aa9ed397b7332e4b0e567f911180b14986be98dd652",
         "transcribedMidiUrl": "audio/transcribed/h15.midi",
-        "transcribedSizeBytes": 2389,
-        "transcribedSha256": "3aa162e75f452d2d990cae924a276d6cb7280199ca4e9699c466f866cc379b47",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 2972,
+        "transcribedSha256": "091ac54b2279cd23910bb0f0b27ace8632743c892a2bb7a8ade69a3e3755bb25",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -4619,8 +4619,8 @@
         "pianoSizeBytes": 3835,
         "pianoSha256": "004ca4e6552eadc61ffb126151658c8d68258fc68b22d8ddcb2c14b6a4ea9d84",
         "transcribedMidiUrl": "audio/transcribed/h16.midi",
-        "transcribedSizeBytes": 4447,
-        "transcribedSha256": "567f87974e4c1acc146fd7d5314550cbd86a3af3e92ef8aad18b19ae8729a9d9",
+        "transcribedSizeBytes": 4415,
+        "transcribedSha256": "a5879eb342e2e70a85afd02a639932105f8c92ce882aaef05abd58e18548d13a",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -4662,9 +4662,9 @@
         "pianoSizeBytes": 1861,
         "pianoSha256": "e4538cd26132c4b1544729082ec29ea8a0f911cd1e767918c8477fcd8ee27cb7",
         "transcribedMidiUrl": "audio/transcribed/h17.midi",
-        "transcribedSizeBytes": 2465,
-        "transcribedSha256": "8ee456377c5978140ff8ffcb50fda054aab6bf2fa034483daf6151db99593f57",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2566,
+        "transcribedSha256": "474f0bf2e472e2797354fadc18fd07c32e3c158a16e6e6c7fee2f9888e0ffc4f",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -4705,9 +4705,9 @@
         "pianoSizeBytes": 1341,
         "pianoSha256": "c517e663fe72feb409ae5575ac2555031077ff23ffd8908102c510c23a38deee",
         "transcribedMidiUrl": "audio/transcribed/h18.midi",
-        "transcribedSizeBytes": 1935,
-        "transcribedSha256": "27b43abff31359ba0e91f37396e334c4d942725f17ff1e033f84ba994f638781",
-        "transcribedConfidence": "low",
+        "transcribedSizeBytes": 2403,
+        "transcribedSha256": "36eb69e8586d899530b41160034241941f32c98105a2b6415f7dc15df45b2017",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -4748,8 +4748,8 @@
         "pianoSizeBytes": 1560,
         "pianoSha256": "3a34b72f3216cb4af9de7455b38d27f8cdb2032dc6625439dddfdb388adeed68",
         "transcribedMidiUrl": "audio/transcribed/h19.midi",
-        "transcribedSizeBytes": 1351,
-        "transcribedSha256": "f27575d0ec3e23c9aa83345957424473a4a04b0f4f51837395ec5535c233873d",
+        "transcribedSizeBytes": 2521,
+        "transcribedSha256": "46e024b4bd54884b0bfbda5557a538976effccf5804034b0d53e46f7f94ce35a",
         "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
@@ -4790,8 +4790,8 @@
         "pianoSizeBytes": 1241,
         "pianoSha256": "99a32d4c5d29a0aba98585abf2f3bb99b10e1d751b61f1a6e18952c896306ff3",
         "transcribedMidiUrl": "audio/transcribed/h20.midi",
-        "transcribedSizeBytes": 2476,
-        "transcribedSha256": "8bc4298c3084a72804b6896bb4639e2ba6c965db16ae72e0c3fdea81b73a6c40",
+        "transcribedSizeBytes": 2899,
+        "transcribedSha256": "fc28e8c96b458f82ae843568920f479ad643252f6701e40911dbb90b0e9add2e",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -4871,8 +4871,8 @@
         "pianoSizeBytes": 1136,
         "pianoSha256": "65ead62700d6053b830d5ea09a4361354e4827096ab44fcf2095621f6c0e6d1c",
         "transcribedMidiUrl": "audio/transcribed/h21.midi",
-        "transcribedSizeBytes": 2320,
-        "transcribedSha256": "37ffcb0375994ef95d56d5aa0df9e68ab65f2bd2fa2ab98bf4d0b8309cd3c74d",
+        "transcribedSizeBytes": 1835,
+        "transcribedSha256": "2804b7f5f1f0b814bc41cf64ef960a51c6d911c8c6d887d539c94252e788c743",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -4922,9 +4922,9 @@
           }
         ],
         "transcribedMidiUrl": "audio/transcribed/h22.midi",
-        "transcribedSizeBytes": 1512,
-        "transcribedSha256": "8f4b3cbd2f4e63c5de74661d2bbcf9ef13ddbf95b8ace40d9dd1288e2c3b9326",
-        "transcribedConfidence": "low",
+        "transcribedSizeBytes": 1993,
+        "transcribedSha256": "60b4032060a974cf7153bc074e6dd41b93a8199c8f0cd67c6dfa71cbded7e49f",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -4974,8 +4974,8 @@
           }
         ],
         "transcribedMidiUrl": "audio/transcribed/h23.midi",
-        "transcribedSizeBytes": 3188,
-        "transcribedSha256": "69cfcd716a551bb398768c3c6fbe0d8ca6c6f1a3857e490c9cf1670921b80bcd",
+        "transcribedSizeBytes": 4353,
+        "transcribedSha256": "712e18be00d4026089a799ce12ed9ae54380df8d43d1e1cf0fb44b903a989e8d",
         "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
@@ -5015,6 +5015,10 @@
         "pianoMp3Url": "audio/piano/h24.midi",
         "pianoSizeBytes": 4019,
         "pianoSha256": "b5c7d0a7512087fc77721fb2e61caf64e4321f544334b141cbdd4a8da1cda744",
+        "transcribedMidiUrl": "audio/transcribed/h24.midi",
+        "transcribedSizeBytes": 4459,
+        "transcribedSha256": "829d6c9d747b8ea84264a01801fd8a89c5b795a5c77df7fc1b8de2c04302e65b",
+        "transcribedConfidence": "low",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -5055,9 +5059,9 @@
         "pianoSizeBytes": 1330,
         "pianoSha256": "c9f6960004838f75bf612b4d87ccf7ced3cd56ea2303540649fe276a21a0c6a4",
         "transcribedMidiUrl": "audio/transcribed/h25.midi",
-        "transcribedSizeBytes": 2509,
-        "transcribedSha256": "cdc4d14f51f426718b18a4f79fef478491c28a28dbb87f2b79dd4132fe74a845",
-        "transcribedConfidence": "high",
+        "transcribedSizeBytes": 2125,
+        "transcribedSha256": "8d0562242822133c5b23fc80ed6a9f0b1db20986cbb020a9040af38d04de1895",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -5097,8 +5101,8 @@
         "pianoSizeBytes": 2270,
         "pianoSha256": "46dd019101df5d772265f01a5623be7512c58b995181f2567d6c3af24d4b4dc7",
         "transcribedMidiUrl": "audio/transcribed/h25b.midi",
-        "transcribedSizeBytes": 3022,
-        "transcribedSha256": "72f5ec6650926e4f363cc3eb1046b5b51069638b1ecfbb506bb737004e36735b",
+        "transcribedSizeBytes": 2425,
+        "transcribedSha256": "37028cca775dd6b1ffae03438465ee5c3472aae220ca8c6cac58ae31a360efb2",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -5176,9 +5180,9 @@
         "pianoSizeBytes": 1205,
         "pianoSha256": "0261f637705f1d8e74df563d279b26d6757532bb28e42bae654150e5bcefe847",
         "transcribedMidiUrl": "audio/transcribed/h27.midi",
-        "transcribedSizeBytes": 1190,
-        "transcribedSha256": "a0f7f31bbad2c370e54f5b1cff590892052c1f4915d3fad7486c55d767c2e720",
-        "transcribedConfidence": "low",
+        "transcribedSizeBytes": 2023,
+        "transcribedSha256": "0fade229beb14401f73657609f41423eb2e288440094ddb8325b9d19a8a973ef",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -5217,6 +5221,10 @@
         "pianoMp3Url": "audio/piano/h28.midi",
         "pianoSizeBytes": 1449,
         "pianoSha256": "bd19951f3f0d81cc6f1c7c0324d9c836bb5be95d1ab455bc908cd3c9f3f72b6d",
+        "transcribedMidiUrl": "audio/transcribed/h28.midi",
+        "transcribedSizeBytes": 2265,
+        "transcribedSha256": "e7357eb24db2788cd851c147897fd40958b7d6da4b19550a8b22e27a7798edb3",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -5257,9 +5265,9 @@
         "pianoSizeBytes": 1580,
         "pianoSha256": "712c556376ee05590ac21265aee8305253f372a0fdfaa8faf8f9ba20585bceb6",
         "transcribedMidiUrl": "audio/transcribed/h29.midi",
-        "transcribedSizeBytes": 1379,
-        "transcribedSha256": "3044be16b108d6da0a312a1a4b40f1e6935a906dcac1d12760c6d134a25d656a",
-        "transcribedConfidence": "low",
+        "transcribedSizeBytes": 2470,
+        "transcribedSha256": "f21a86b077d1e1da4966d02cd855a73afb79d88d73b7da6f9440ff11a90702ab",
+        "transcribedConfidence": "medium",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -5334,9 +5342,9 @@
         "pianoSizeBytes": 1477,
         "pianoSha256": "7b0af6264af7b619dc284a4afbe32f6c7ad1e2905890e22364ed7f84531b7025",
         "transcribedMidiUrl": "audio/transcribed/h30b.midi",
-        "transcribedSizeBytes": 1738,
-        "transcribedSha256": "b8cefb320f78befae6a3554af841870214a834d2854722b024fca9505b99a2ae",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 1703,
+        "transcribedSha256": "bba2a4fc25b5b0afb6515941a8f7ed18b1593deeaada47258105a3b789c46329",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -5377,9 +5385,9 @@
         "pianoSizeBytes": 1358,
         "pianoSha256": "4149fed6328588d0cf2b9a3b5b8f7cbb60e72ed2c94f94fe7e0da84fcebc02ec",
         "transcribedMidiUrl": "audio/transcribed/r01.midi",
-        "transcribedSizeBytes": 1745,
-        "transcribedSha256": "ef772efb83538be59dd119bd7034761c1ebfba9e3be0348e5f098cd252ddd1af",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2146,
+        "transcribedSha256": "4a5947ad9935d2c7d4ab54721b6ff4173712914774f9b950672ea2c1a72795b6",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {
@@ -5564,8 +5572,8 @@
         "pianoSizeBytes": 2615,
         "pianoSha256": "52a922d235847de94c26b75b4f931e0f0e1e851ac90a20f9d1d11ff6634514f9",
         "transcribedMidiUrl": "audio/transcribed/a000.midi",
-        "transcribedSizeBytes": 4230,
-        "transcribedSha256": "a7f1df87f3b372f8266211f9979b175336a52dc477a45da43a0d9ba0674d6de5",
+        "transcribedSizeBytes": 2988,
+        "transcribedSha256": "5c612a68d2147d55c01e2c799731c413986a3d48ac1340895f892b12598f0bf1",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },

@@ -2,9 +2,10 @@
  1. MIDI ファイルを読み（採譜プログラムとは別の読み取り）、音にする（倍音つきの単純な音）。
  2. その音の高さを、歌と同じ測定器（pYIN）で測り直す。→ ファイルの中身が意図した音になっているかの確認。
  3. 測り直した高さを、元の歌の高さと同じ時刻どうしで比べる（MIDI で詰めた時間は元に戻す）。
-    オクターブ上げと、歌の「半音の目盛りからのずれ」を差し引いたうえで、±0.5 半音以内の時間の割合を出す。
+    オクターブ上げと、歌の「半音の目盛りからのずれ」を差し引いたうえで、±0.5 半音以内・±1 半音以内の時間の割合を出す
+    （オクターブの違いは問わない）。
  -l を付けると、聴き比べ用の音（左＝歌、右＝MIDI）を out/listen/<ID>.mp3 に書く（歌の時間に合わせてある）。
-出力: out/verify.json
+出力: 1曲ごとに out/verify/<ID>.json
 """
 import os, sys, glob, json
 import numpy as np
@@ -55,7 +56,7 @@ def check(sid, listen=False):
     # 3: 元の歌と比べる。MIDI の時刻 → 歌の時刻（詰めたぶんを戻す）
     z = np.load('/work/out/f0/%s.npz' % sid)
     sung = z['midi'].astype(float)
-    tune = np.load('/work/out/notes/%s.tune.npy' % sid)
+    tune = np.load('/work/out/%s/%s.tune.npy' % ('guided' if idx['basis'] == 'score' else 'notes', sid))
     tm = idx['time_map']
 
     def to_song(t):
@@ -72,6 +73,7 @@ def check(sid, listen=False):
     v = ~np.isnan(sung[:n])
     inn = ~np.isnan(roll)
     d = sung[:n] - tune[:n] - roll
+    d = d - 12 * np.round(d / 12)                      # 歌の測定は1オクターブ取り違えることがあるので、オクターブの違いは問わない
     close = np.abs(d) < 0.5
     near = np.abs(d) < 1.0
     res = dict(id=sid, n=len(notes), file_exact=round(file_ok, 4), file_measured=round(file_cov, 3),
@@ -94,6 +96,7 @@ if __name__ == '__main__':
     args = [a for a in args if a != '-l']
     INDEX = {i['id']: i for i in json.load(open(os.path.join(MID, 'index.json'))) if 'skipped' not in i}
     ids = args or sorted(INDEX)
+    os.makedirs('/work/out/verify', exist_ok=True)
     rows = []
     for sid in ids:
         try:
@@ -103,10 +106,9 @@ if __name__ == '__main__':
             print(sid, '失敗', repr(e), traceback.format_exc().splitlines()[-3:], flush=True)
             continue
         rows.append(r)
+        json.dump(r, open('/work/out/verify/%s.json' % sid, 'w'), ensure_ascii=False)
         print('%-6s 音符 %4d  ファイルの音が意図どおり %.1f%%  歌と±0.5半音以内 %.1f%%（±1以内 %.1f%%）' % (
             sid, r['n'], 100 * r['file_exact'], 100 * r['sung_within_half'], 100 * r['sung_within_one']), flush=True)
-    if not args:
-        json.dump(rows, open('/work/out/verify.json', 'w'), ensure_ascii=False, indent=1)
     if rows:
         print('合計 %d  ファイルの音が意図どおり: 最小 %.1f%% 中央値 %.1f%%  ｜ 歌と±0.5半音以内: 最小 %.1f%% 中央値 %.1f%%' % (
             len(rows), 100 * min(r['file_exact'] for r in rows), 100 * np.median([r['file_exact'] for r in rows]),

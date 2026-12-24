@@ -1,1092 +1,1221 @@
 {
-  "about": "Melodies transcribed automatically from the vocal recordings. Uncertain by nature. See docs/transcribed-melody.md.",
-  "method": "pyin-viterbi-v1",
+  "about": "Melodies of the vocal recordings: the notes of the score fitted to the singing automatically, and changed where the singing clearly differs. Uncertain by nature. See docs/transcribed-melody.md.",
+  "method": "score-fitted-v2",
   "songs": {
     "a000": {
       "confidence": "high",
-      "coverage": 0.83,
-      "notes": 435,
+      "basis": "score",
+      "coverage": 0.96,
+      "notes": 307,
       "seconds": 323.1,
       "octaveShift": 12,
       "songStartInRecording": 12.02,
-      "agreesWithRecording": 0.87
+      "agreesWithRecording": 0.95
     },
     "h01": {
-      "confidence": "medium",
-      "coverage": 0.74,
-      "notes": 117,
-      "seconds": 70.0,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.91,
+      "notes": 121,
+      "seconds": 69.9,
       "octaveShift": 12,
       "songStartInRecording": 13.31,
-      "agreesWithRecording": 0.84
+      "agreesWithRecording": 0.95
     },
     "h02": {
       "confidence": "medium",
-      "coverage": 0.68,
-      "notes": 305,
-      "seconds": 184.1,
+      "basis": "score",
+      "coverage": 0.89,
+      "notes": 326,
+      "seconds": 184.2,
       "octaveShift": 12,
       "songStartInRecording": 12.16,
-      "agreesWithRecording": 0.85
+      "agreesWithRecording": 0.93
     },
     "h03": {
       "confidence": "high",
-      "coverage": 0.75,
-      "notes": 135,
-      "seconds": 80.8,
+      "basis": "score",
+      "coverage": 0.91,
+      "notes": 117,
+      "seconds": 79.2,
       "octaveShift": 12,
       "songStartInRecording": 15.2,
-      "agreesWithRecording": 0.85
+      "agreesWithRecording": 0.96
     },
     "h04": {
-      "confidence": "medium",
-      "coverage": 0.62,
-      "notes": 218,
-      "seconds": 102.8,
+      "confidence": "low",
+      "basis": "score",
+      "coverage": 0.81,
+      "notes": 238,
+      "seconds": 93.7,
       "octaveShift": 12,
       "songStartInRecording": 13.65,
-      "agreesWithRecording": 0.74
+      "agreesWithRecording": 0.88
     },
     "h05": {
       "confidence": "medium",
-      "coverage": 0.62,
-      "notes": 191,
-      "seconds": 93.1,
+      "basis": "score",
+      "coverage": 0.87,
+      "notes": 267,
+      "seconds": 95.0,
       "octaveShift": 12,
       "songStartInRecording": 12.86,
-      "agreesWithRecording": 0.8
+      "agreesWithRecording": 0.89
     },
     "h07": {
       "confidence": "high",
-      "coverage": 0.77,
-      "notes": 189,
-      "seconds": 113.8,
+      "basis": "score",
+      "coverage": 0.89,
+      "notes": 180,
+      "seconds": 109.0,
       "octaveShift": 12,
       "songStartInRecording": 13.52,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.95
     },
     "h08": {
-      "confidence": "low",
-      "coverage": 0.53,
-      "notes": 107,
-      "seconds": 74.7,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.83,
+      "notes": 225,
+      "seconds": 79.7,
       "octaveShift": 12,
       "songStartInRecording": 20.4,
-      "agreesWithRecording": 0.84
+      "agreesWithRecording": 0.92
     },
     "h09": {
       "confidence": "medium",
-      "coverage": 0.71,
-      "notes": 304,
-      "seconds": 173.1,
+      "basis": "score",
+      "coverage": 0.89,
+      "notes": 278,
+      "seconds": 175.3,
       "octaveShift": 12,
       "songStartInRecording": 20.56,
-      "agreesWithRecording": 0.88
+      "agreesWithRecording": 0.91
     },
     "h10b": {
-      "confidence": "medium",
-      "coverage": 0.73,
-      "notes": 206,
-      "seconds": 124.6,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.89,
+      "notes": 242,
+      "seconds": 122.5,
       "octaveShift": 12,
       "songStartInRecording": 16.94,
-      "agreesWithRecording": 0.83
+      "agreesWithRecording": 0.96
     },
     "h11": {
       "confidence": "medium",
-      "coverage": 0.71,
-      "notes": 286,
-      "seconds": 136.1,
+      "basis": "score",
+      "coverage": 0.88,
+      "notes": 253,
+      "seconds": 133.4,
       "octaveShift": 12,
       "songStartInRecording": 13.3,
-      "agreesWithRecording": 0.79
+      "agreesWithRecording": 0.89
     },
     "h12": {
-      "confidence": "high",
-      "coverage": 0.79,
-      "notes": 275,
-      "seconds": 145.4,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.93,
+      "notes": 310,
+      "seconds": 142.8,
       "octaveShift": 12,
       "songStartInRecording": 11.1,
-      "agreesWithRecording": 0.82
+      "agreesWithRecording": 0.93
     },
     "h14": {
-      "confidence": "high",
-      "coverage": 0.78,
-      "notes": 246,
-      "seconds": 127.3,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.91,
+      "notes": 264,
+      "seconds": 125.3,
       "octaveShift": 12,
       "songStartInRecording": 11.46,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.93
     },
     "h15": {
-      "confidence": "high",
-      "coverage": 0.75,
-      "notes": 243,
-      "seconds": 128.0,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.91,
+      "notes": 325,
+      "seconds": 136.3,
       "octaveShift": 12,
       "songStartInRecording": 10.46,
-      "agreesWithRecording": 0.82
+      "agreesWithRecording": 0.88
     },
     "h16": {
       "confidence": "high",
-      "coverage": 0.86,
-      "notes": 469,
-      "seconds": 251.0,
+      "basis": "score",
+      "coverage": 0.95,
+      "notes": 470,
+      "seconds": 251.6,
       "octaveShift": 12,
       "songStartInRecording": 14.77,
-      "agreesWithRecording": 0.85
+      "agreesWithRecording": 0.95
     },
     "h17": {
-      "confidence": "medium",
-      "coverage": 0.72,
-      "notes": 250,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.88,
+      "notes": 265,
       "seconds": 143.4,
       "octaveShift": 12,
       "songStartInRecording": 13.65,
-      "agreesWithRecording": 0.85
+      "agreesWithRecording": 0.94
     },
     "h18": {
-      "confidence": "low",
-      "coverage": 0.57,
-      "notes": 191,
-      "seconds": 102.3,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.81,
+      "notes": 251,
+      "seconds": 105.1,
       "octaveShift": 12,
       "songStartInRecording": 15.44,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.94
     },
     "h19": {
       "confidence": "low",
-      "coverage": 0.47,
-      "notes": 128,
-      "seconds": 72.8,
-      "octaveShift": 0,
+      "basis": "score",
+      "coverage": 0.76,
+      "notes": 272,
+      "seconds": 72.5,
+      "octaveShift": 12,
       "songStartInRecording": 13.6,
-      "agreesWithRecording": 0.71
+      "agreesWithRecording": 0.86
     },
     "h20": {
       "confidence": "medium",
-      "coverage": 0.63,
-      "notes": 252,
+      "basis": "score",
+      "coverage": 0.78,
+      "notes": 303,
       "seconds": 110.4,
       "octaveShift": 12,
       "songStartInRecording": 14.02,
-      "agreesWithRecording": 0.74
+      "agreesWithRecording": 0.91
     },
     "h21": {
       "confidence": "high",
-      "coverage": 0.81,
-      "notes": 235,
-      "seconds": 161.3,
+      "basis": "score",
+      "coverage": 0.91,
+      "notes": 182,
+      "seconds": 161.2,
       "octaveShift": 12,
       "songStartInRecording": 14.46,
-      "agreesWithRecording": 0.88
+      "agreesWithRecording": 0.97
     },
     "h22": {
-      "confidence": "low",
-      "coverage": 0.57,
-      "notes": 147,
-      "seconds": 68.4,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.8,
+      "notes": 210,
+      "seconds": 71.6,
       "octaveShift": 12,
       "songStartInRecording": 17.57,
-      "agreesWithRecording": 0.73
+      "agreesWithRecording": 0.94
     },
     "h23": {
       "confidence": "medium",
-      "coverage": 0.6,
-      "notes": 329,
-      "seconds": 181.7,
+      "basis": "score",
+      "coverage": 0.79,
+      "notes": 472,
+      "seconds": 193.3,
       "octaveShift": 12,
       "songStartInRecording": 27.79,
-      "agreesWithRecording": 0.79
+      "agreesWithRecording": 0.9
+    },
+    "h24": {
+      "confidence": "low",
+      "basis": "score",
+      "coverage": 0.44,
+      "notes": 509,
+      "seconds": 139.2,
+      "octaveShift": 12,
+      "songStartInRecording": 0.0,
+      "agreesWithRecording": 0.94
     },
     "h25": {
-      "confidence": "high",
-      "coverage": 0.81,
-      "notes": 255,
-      "seconds": 134.7,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.95,
+      "notes": 217,
+      "seconds": 134.4,
       "octaveShift": 12,
       "songStartInRecording": 12.22,
-      "agreesWithRecording": 0.76
+      "agreesWithRecording": 0.89
     },
     "h25b": {
       "confidence": "high",
-      "coverage": 0.88,
-      "notes": 313,
-      "seconds": 208.1,
+      "basis": "score",
+      "coverage": 0.96,
+      "notes": 248,
+      "seconds": 202.0,
       "octaveShift": 12,
       "songStartInRecording": 11.36,
-      "agreesWithRecording": 0.84
+      "agreesWithRecording": 0.94
     },
     "h27": {
-      "confidence": "low",
-      "coverage": 0.44,
-      "notes": 110,
-      "seconds": 57.0,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.71,
+      "notes": 212,
+      "seconds": 64.0,
       "octaveShift": 12,
       "songStartInRecording": 11.7,
-      "agreesWithRecording": 0.7
+      "agreesWithRecording": 0.92
+    },
+    "h28": {
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.74,
+      "notes": 237,
+      "seconds": 68.6,
+      "octaveShift": 12,
+      "songStartInRecording": 24.05,
+      "agreesWithRecording": 0.93
     },
     "h29": {
-      "confidence": "low",
-      "coverage": 0.43,
-      "notes": 131,
-      "seconds": 95.1,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.66,
+      "notes": 262,
+      "seconds": 104.7,
       "octaveShift": 12,
       "songStartInRecording": 12.72,
-      "agreesWithRecording": 0.77
+      "agreesWithRecording": 0.92
     },
     "h30b": {
-      "confidence": "medium",
-      "coverage": 0.73,
-      "notes": 169,
-      "seconds": 106.0,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.88,
+      "notes": 168,
+      "seconds": 105.9,
       "octaveShift": 12,
       "songStartInRecording": 12.11,
-      "agreesWithRecording": 0.65
+      "agreesWithRecording": 0.97
     },
     "m40": {
-      "confidence": "low",
-      "coverage": 0.49,
+      "confidence": "medium",
+      "basis": "recording",
+      "coverage": 0.55,
       "notes": 145,
       "seconds": 79.3,
       "octaveShift": 12,
       "songStartInRecording": 13.14,
-      "agreesWithRecording": 0.69
+      "agreesWithRecording": 0.96
     },
     "m41": {
       "confidence": "low",
-      "coverage": 0.53,
-      "notes": 194,
-      "seconds": 111.3,
+      "basis": "score",
+      "coverage": 0.76,
+      "notes": 318,
+      "seconds": 109.5,
       "octaveShift": 12,
       "songStartInRecording": 11.65,
-      "agreesWithRecording": 0.7
+      "agreesWithRecording": 0.85
     },
     "m42": {
       "confidence": "medium",
-      "coverage": 0.65,
-      "notes": 134,
-      "seconds": 67.5,
+      "basis": "score",
+      "coverage": 0.89,
+      "notes": 183,
+      "seconds": 73.1,
       "octaveShift": 12,
       "songStartInRecording": 14.77,
-      "agreesWithRecording": 0.76
+      "agreesWithRecording": 0.91
     },
     "m43": {
       "confidence": "low",
-      "coverage": 0.45,
-      "notes": 131,
-      "seconds": 88.0,
+      "basis": "score",
+      "coverage": 0.69,
+      "notes": 219,
+      "seconds": 79.6,
       "octaveShift": 12,
       "songStartInRecording": 13.17,
-      "agreesWithRecording": 0.7
+      "agreesWithRecording": 0.88
     },
     "m44": {
       "confidence": "high",
-      "coverage": 0.82,
-      "notes": 406,
-      "seconds": 275.7,
+      "basis": "score",
+      "coverage": 0.92,
+      "notes": 310,
+      "seconds": 275.9,
       "octaveShift": 12,
       "songStartInRecording": 13.57,
-      "agreesWithRecording": 0.86
+      "agreesWithRecording": 0.96
     },
     "m45": {
-      "confidence": "low",
-      "coverage": 0.59,
-      "notes": 146,
-      "seconds": 115.6,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.88,
+      "notes": 158,
+      "seconds": 115.2,
       "octaveShift": 12,
       "songStartInRecording": 53.97,
-      "agreesWithRecording": 0.77
+      "agreesWithRecording": 0.94
     },
     "r01": {
-      "confidence": "medium",
-      "coverage": 0.64,
-      "notes": 171,
-      "seconds": 86.0,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.85,
+      "notes": 222,
+      "seconds": 86.6,
       "octaveShift": 12,
       "songStartInRecording": 11.2,
-      "agreesWithRecording": 0.76
+      "agreesWithRecording": 0.94
     },
     "s02": {
       "confidence": "low",
-      "coverage": 0.42,
-      "notes": 139,
-      "seconds": 96.5,
+      "basis": "score",
+      "coverage": 0.69,
+      "notes": 319,
+      "seconds": 98.5,
       "octaveShift": 12,
       "songStartInRecording": 14.91,
-      "agreesWithRecording": 0.68
+      "agreesWithRecording": 0.89
     },
     "s03": {
-      "confidence": "high",
-      "coverage": 0.78,
-      "notes": 206,
-      "seconds": 128.7,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 211,
+      "seconds": 135.5,
       "octaveShift": 12,
       "songStartInRecording": 14.06,
-      "agreesWithRecording": 0.84
+      "agreesWithRecording": 0.92
     },
     "s04": {
-      "confidence": "high",
-      "coverage": 0.77,
-      "notes": 320,
-      "seconds": 238.1,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 235,
+      "seconds": 236.8,
       "octaveShift": 12,
       "songStartInRecording": 14.86,
-      "agreesWithRecording": 0.87
+      "agreesWithRecording": 0.94
     },
     "s05": {
-      "confidence": "medium",
-      "coverage": 0.67,
-      "notes": 204,
+      "confidence": "low",
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 247,
       "seconds": 81.2,
       "octaveShift": 12,
       "songStartInRecording": 11.23,
-      "agreesWithRecording": 0.67
+      "agreesWithRecording": 0.82
     },
     "s06": {
       "confidence": "medium",
-      "coverage": 0.63,
-      "notes": 141,
-      "seconds": 92.1,
+      "basis": "score",
+      "coverage": 0.82,
+      "notes": 156,
+      "seconds": 87.1,
       "octaveShift": 12,
       "songStartInRecording": 16.08,
-      "agreesWithRecording": 0.8
+      "agreesWithRecording": 0.91
     },
     "s06b": {
       "confidence": "high",
-      "coverage": 0.82,
-      "notes": 347,
-      "seconds": 260.1,
+      "basis": "score",
+      "coverage": 0.96,
+      "notes": 235,
+      "seconds": 262.1,
       "octaveShift": 12,
       "songStartInRecording": 22.45,
-      "agreesWithRecording": 0.91
+      "agreesWithRecording": 0.98
     },
     "s07": {
       "confidence": "high",
-      "coverage": 0.79,
-      "notes": 216,
-      "seconds": 127.7,
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 210,
+      "seconds": 125.6,
       "octaveShift": 12,
       "songStartInRecording": 12.7,
-      "agreesWithRecording": 0.85
+      "agreesWithRecording": 0.96
     },
     "s08": {
-      "confidence": "medium",
-      "coverage": 0.67,
-      "notes": 311,
-      "seconds": 134.9,
+      "confidence": "low",
+      "basis": "score",
+      "coverage": 0.89,
+      "notes": 386,
+      "seconds": 139.1,
       "octaveShift": 12,
       "songStartInRecording": 13.36,
-      "agreesWithRecording": 0.65
+      "agreesWithRecording": 0.82
     },
     "s09": {
-      "confidence": "medium",
-      "coverage": 0.7,
-      "notes": 210,
-      "seconds": 86.9,
+      "confidence": "low",
+      "basis": "score",
+      "coverage": 0.89,
+      "notes": 240,
+      "seconds": 86.5,
       "octaveShift": 12,
       "songStartInRecording": 13.49,
-      "agreesWithRecording": 0.7
+      "agreesWithRecording": 0.82
     },
     "s10": {
       "confidence": "medium",
-      "coverage": 0.7,
-      "notes": 199,
-      "seconds": 117.5,
+      "basis": "score",
+      "coverage": 0.88,
+      "notes": 216,
+      "seconds": 114.5,
       "octaveShift": 12,
       "songStartInRecording": 15.79,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.94
     },
     "s11": {
-      "confidence": "medium",
-      "coverage": 0.73,
-      "notes": 102,
-      "seconds": 89.5,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.96,
+      "notes": 88,
+      "seconds": 89.1,
       "octaveShift": 12,
       "songStartInRecording": 33.66,
-      "agreesWithRecording": 0.85
+      "agreesWithRecording": 0.95
     },
     "s12": {
-      "confidence": "medium",
-      "coverage": 0.74,
-      "notes": 194,
-      "seconds": 120.0,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 197,
+      "seconds": 119.9,
       "octaveShift": 12,
       "songStartInRecording": 14.58,
-      "agreesWithRecording": 0.79
+      "agreesWithRecording": 0.94
     },
     "s12b": {
-      "confidence": "high",
-      "coverage": 0.77,
-      "notes": 245,
-      "seconds": 134.0,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.91,
+      "notes": 204,
+      "seconds": 130.5,
       "octaveShift": 12,
       "songStartInRecording": 14.53,
-      "agreesWithRecording": 0.83
+      "agreesWithRecording": 0.93
     },
     "s13": {
-      "confidence": "high",
-      "coverage": 0.86,
-      "notes": 280,
-      "seconds": 189.7,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.96,
+      "notes": 206,
+      "seconds": 188.8,
       "octaveShift": 12,
       "songStartInRecording": 13.01,
-      "agreesWithRecording": 0.85
+      "agreesWithRecording": 0.91
     },
     "s14": {
-      "confidence": "high",
-      "coverage": 0.77,
-      "notes": 206,
-      "seconds": 119.7,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.91,
+      "notes": 201,
+      "seconds": 120.3,
       "octaveShift": 12,
       "songStartInRecording": 14.45,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.92
     },
     "s15": {
-      "confidence": "medium",
-      "coverage": 0.66,
-      "notes": 226,
-      "seconds": 91.5,
+      "confidence": "low",
+      "basis": "score",
+      "coverage": 0.88,
+      "notes": 252,
+      "seconds": 93.3,
       "octaveShift": 12,
       "songStartInRecording": 13.07,
-      "agreesWithRecording": 0.77
+      "agreesWithRecording": 0.81
     },
     "s16": {
       "confidence": "high",
-      "coverage": 0.84,
-      "notes": 175,
+      "basis": "score",
+      "coverage": 0.96,
+      "notes": 134,
       "seconds": 137.4,
       "octaveShift": 12,
       "songStartInRecording": 13.3,
-      "agreesWithRecording": 0.88
+      "agreesWithRecording": 0.95
     },
     "s17": {
       "confidence": "high",
-      "coverage": 0.81,
-      "notes": 351,
+      "basis": "score",
+      "coverage": 0.95,
+      "notes": 352,
       "seconds": 210.0,
       "octaveShift": 12,
       "songStartInRecording": 14.54,
-      "agreesWithRecording": 0.84
+      "agreesWithRecording": 0.94
     },
     "s17b": {
-      "confidence": "medium",
-      "coverage": 0.75,
-      "notes": 289,
+      "confidence": "low",
+      "basis": "score",
+      "coverage": 0.96,
+      "notes": 188,
       "seconds": 115.7,
       "octaveShift": 12,
       "songStartInRecording": 14.82,
-      "agreesWithRecording": 0.82
+      "agreesWithRecording": 0.83
     },
     "s18": {
       "confidence": "high",
-      "coverage": 0.82,
-      "notes": 265,
-      "seconds": 170.1,
+      "basis": "score",
+      "coverage": 0.92,
+      "notes": 250,
+      "seconds": 169.5,
       "octaveShift": 12,
       "songStartInRecording": 15.17,
-      "agreesWithRecording": 0.83
+      "agreesWithRecording": 0.95
     },
     "s19": {
       "confidence": "high",
-      "coverage": 0.78,
-      "notes": 253,
-      "seconds": 156.6,
+      "basis": "score",
+      "coverage": 0.92,
+      "notes": 256,
+      "seconds": 156.4,
       "octaveShift": 12,
       "songStartInRecording": 13.44,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.94
     },
     "s20": {
       "confidence": "medium",
-      "coverage": 0.75,
-      "notes": 166,
-      "seconds": 96.3,
+      "basis": "score",
+      "coverage": 0.86,
+      "notes": 150,
+      "seconds": 92.0,
       "octaveShift": 12,
       "songStartInRecording": 13.42,
-      "agreesWithRecording": 0.8
+      "agreesWithRecording": 0.95
     },
     "s21": {
       "confidence": "high",
-      "coverage": 0.9,
-      "notes": 339,
-      "seconds": 264.5,
+      "basis": "score",
+      "coverage": 0.95,
+      "notes": 240,
+      "seconds": 260.7,
       "octaveShift": 12,
       "songStartInRecording": 14.02,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.94
     },
     "s22": {
       "confidence": "high",
-      "coverage": 0.86,
-      "notes": 242,
-      "seconds": 182.3,
+      "basis": "score",
+      "coverage": 0.94,
+      "notes": 180,
+      "seconds": 180.8,
       "octaveShift": 12,
       "songStartInRecording": 15.74,
-      "agreesWithRecording": 0.75
+      "agreesWithRecording": 0.95
     },
     "s22b": {
-      "confidence": "high",
-      "coverage": 0.75,
-      "notes": 260,
-      "seconds": 150.3,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.93,
+      "notes": 254,
+      "seconds": 150.9,
       "octaveShift": 12,
       "songStartInRecording": 18.54,
-      "agreesWithRecording": 0.7
+      "agreesWithRecording": 0.9
     },
     "s23": {
       "confidence": "medium",
-      "coverage": 0.69,
-      "notes": 170,
-      "seconds": 101.7,
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 163,
+      "seconds": 102.0,
       "octaveShift": 12,
       "songStartInRecording": 15.63,
-      "agreesWithRecording": 0.68
+      "agreesWithRecording": 0.91
     },
     "s23b": {
-      "confidence": "high",
-      "coverage": 0.79,
-      "notes": 184,
-      "seconds": 116.1,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 95,
+      "seconds": 111.1,
       "octaveShift": 12,
       "songStartInRecording": 12.78,
-      "agreesWithRecording": 0.64
+      "agreesWithRecording": 0.95
     },
     "s24": {
       "confidence": "high",
-      "coverage": 0.85,
-      "notes": 265,
-      "seconds": 191.0,
+      "basis": "score",
+      "coverage": 0.96,
+      "notes": 225,
+      "seconds": 190.2,
       "octaveShift": 12,
       "songStartInRecording": 15.94,
-      "agreesWithRecording": 0.89
+      "agreesWithRecording": 0.95
     },
     "s25": {
       "confidence": "medium",
-      "coverage": 0.67,
-      "notes": 108,
-      "seconds": 73.4,
+      "basis": "score",
+      "coverage": 0.86,
+      "notes": 90,
+      "seconds": 73.1,
       "octaveShift": 12,
       "songStartInRecording": 19.26,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.93
     },
     "s26": {
       "confidence": "high",
-      "coverage": 0.8,
-      "notes": 278,
-      "seconds": 156.5,
+      "basis": "score",
+      "coverage": 0.92,
+      "notes": 276,
+      "seconds": 153.1,
       "octaveShift": 12,
       "songStartInRecording": 11.54,
-      "agreesWithRecording": 0.84
+      "agreesWithRecording": 0.95
     },
     "s27": {
       "confidence": "high",
-      "coverage": 0.82,
-      "notes": 139,
-      "seconds": 94.0,
+      "basis": "score",
+      "coverage": 0.94,
+      "notes": 113,
+      "seconds": 91.0,
       "octaveShift": 12,
       "songStartInRecording": 13.5,
-      "agreesWithRecording": 0.8
+      "agreesWithRecording": 0.94
     },
     "s28": {
       "confidence": "high",
-      "coverage": 0.84,
-      "notes": 266,
-      "seconds": 180.6,
+      "basis": "score",
+      "coverage": 0.97,
+      "notes": 212,
+      "seconds": 184.0,
       "octaveShift": 12,
       "songStartInRecording": 19.76,
-      "agreesWithRecording": 0.86
+      "agreesWithRecording": 0.95
     },
     "s30": {
       "confidence": "high",
-      "coverage": 0.78,
-      "notes": 200,
+      "basis": "score",
+      "coverage": 0.96,
+      "notes": 188,
       "seconds": 100.0,
       "octaveShift": 12,
       "songStartInRecording": 13.23,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.94
     },
     "s32": {
       "confidence": "medium",
-      "coverage": 0.72,
-      "notes": 210,
-      "seconds": 101.1,
+      "basis": "score",
+      "coverage": 0.93,
+      "notes": 241,
+      "seconds": 108.7,
       "octaveShift": 12,
       "songStartInRecording": 14.75,
-      "agreesWithRecording": 0.74
+      "agreesWithRecording": 0.9
     },
     "s32b": {
-      "confidence": "medium",
-      "coverage": 0.71,
-      "notes": 258,
-      "seconds": 128.4,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.94,
+      "notes": 226,
+      "seconds": 130.1,
       "octaveShift": 12,
       "songStartInRecording": 18.78,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.93
     },
     "s33": {
       "confidence": "high",
-      "coverage": 0.83,
-      "notes": 317,
-      "seconds": 207.3,
+      "basis": "score",
+      "coverage": 0.95,
+      "notes": 274,
+      "seconds": 206.9,
       "octaveShift": 12,
       "songStartInRecording": 16.19,
-      "agreesWithRecording": 0.83
+      "agreesWithRecording": 0.94
     },
     "s34": {
       "confidence": "medium",
-      "coverage": 0.7,
-      "notes": 86,
-      "seconds": 53.8,
+      "basis": "score",
+      "coverage": 0.86,
+      "notes": 85,
+      "seconds": 53.5,
       "octaveShift": 12,
       "songStartInRecording": 10.94,
-      "agreesWithRecording": 0.84
+      "agreesWithRecording": 0.92
     },
     "s35": {
       "confidence": "high",
-      "coverage": 0.82,
-      "notes": 199,
+      "basis": "score",
+      "coverage": 0.94,
+      "notes": 210,
       "seconds": 114.6,
       "octaveShift": 12,
       "songStartInRecording": 13.01,
-      "agreesWithRecording": 0.84
+      "agreesWithRecording": 0.95
     },
     "s36": {
-      "confidence": "medium",
-      "coverage": 0.6,
-      "notes": 92,
-      "seconds": 65.9,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.85,
+      "notes": 113,
+      "seconds": 73.8,
       "octaveShift": 12,
       "songStartInRecording": 23.55,
-      "agreesWithRecording": 0.78
+      "agreesWithRecording": 0.92
     },
     "s37": {
-      "confidence": "medium",
-      "coverage": 0.74,
-      "notes": 220,
-      "seconds": 129.2,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.89,
+      "notes": 222,
+      "seconds": 128.6,
       "octaveShift": 12,
       "songStartInRecording": 14.08,
-      "agreesWithRecording": 0.83
+      "agreesWithRecording": 0.94
     },
     "s38": {
       "confidence": "high",
-      "coverage": 0.88,
-      "notes": 379,
-      "seconds": 287.4,
+      "basis": "score",
+      "coverage": 0.98,
+      "notes": 263,
+      "seconds": 288.1,
       "octaveShift": 12,
       "songStartInRecording": 17.34,
-      "agreesWithRecording": 0.9
+      "agreesWithRecording": 0.96
     },
     "s39": {
       "confidence": "high",
-      "coverage": 0.81,
-      "notes": 319,
-      "seconds": 218.3,
+      "basis": "score",
+      "coverage": 0.93,
+      "notes": 303,
+      "seconds": 215.1,
       "octaveShift": 12,
       "songStartInRecording": 16.02,
-      "agreesWithRecording": 0.87
+      "agreesWithRecording": 0.96
     },
     "s40": {
       "confidence": "high",
-      "coverage": 0.85,
-      "notes": 133,
-      "seconds": 95.8,
+      "basis": "score",
+      "coverage": 0.94,
+      "notes": 122,
+      "seconds": 95.5,
       "octaveShift": 12,
       "songStartInRecording": 11.9,
-      "agreesWithRecording": 0.85
+      "agreesWithRecording": 0.95
     },
     "s41": {
-      "confidence": "medium",
-      "coverage": 0.71,
-      "notes": 270,
-      "seconds": 151.9,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.95,
+      "notes": 263,
+      "seconds": 151.5,
       "octaveShift": 12,
       "songStartInRecording": 45.79,
-      "agreesWithRecording": 0.77
+      "agreesWithRecording": 0.94
     },
     "s42": {
-      "confidence": "high",
-      "coverage": 0.81,
-      "notes": 245,
-      "seconds": 157.9,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.92,
+      "notes": 225,
+      "seconds": 153.1,
       "octaveShift": 12,
       "songStartInRecording": 14.38,
-      "agreesWithRecording": 0.85
+      "agreesWithRecording": 0.93
     },
     "s42b": {
       "confidence": "medium",
-      "coverage": 0.68,
-      "notes": 243,
-      "seconds": 121.8,
+      "basis": "score",
+      "coverage": 0.87,
+      "notes": 214,
+      "seconds": 124.1,
       "octaveShift": 12,
       "songStartInRecording": 14.06,
-      "agreesWithRecording": 0.64
+      "agreesWithRecording": 0.94
     },
     "s43": {
       "confidence": "high",
-      "coverage": 0.81,
-      "notes": 194,
-      "seconds": 125.0,
+      "basis": "score",
+      "coverage": 0.91,
+      "notes": 188,
+      "seconds": 121.5,
       "octaveShift": 12,
       "songStartInRecording": 14.9,
-      "agreesWithRecording": 0.83
+      "agreesWithRecording": 0.95
     },
     "s44": {
       "confidence": "high",
-      "coverage": 0.8,
-      "notes": 147,
-      "seconds": 92.3,
+      "basis": "score",
+      "coverage": 0.91,
+      "notes": 117,
+      "seconds": 87.3,
       "octaveShift": 12,
       "songStartInRecording": 11.89,
-      "agreesWithRecording": 0.79
+      "agreesWithRecording": 0.95
     },
     "s45": {
       "confidence": "high",
-      "coverage": 0.87,
-      "notes": 280,
-      "seconds": 197.6,
+      "basis": "score",
+      "coverage": 0.96,
+      "notes": 244,
+      "seconds": 197.7,
       "octaveShift": 12,
       "songStartInRecording": 13.78,
-      "agreesWithRecording": 0.88
+      "agreesWithRecording": 0.97
     },
     "s46": {
       "confidence": "high",
-      "coverage": 0.83,
-      "notes": 239,
-      "seconds": 153.9,
+      "basis": "score",
+      "coverage": 0.94,
+      "notes": 210,
+      "seconds": 149.3,
       "octaveShift": 12,
       "songStartInRecording": 15.78,
-      "agreesWithRecording": 0.83
+      "agreesWithRecording": 0.95
     },
     "s47": {
       "confidence": "high",
-      "coverage": 0.82,
-      "notes": 162,
-      "seconds": 120.5,
+      "basis": "score",
+      "coverage": 0.92,
+      "notes": 114,
+      "seconds": 116.5,
       "octaveShift": 12,
       "songStartInRecording": 15.26,
-      "agreesWithRecording": 0.88
+      "agreesWithRecording": 0.96
     },
     "s48": {
       "confidence": "medium",
-      "coverage": 0.63,
-      "notes": 170,
-      "seconds": 78.1,
+      "basis": "score",
+      "coverage": 0.88,
+      "notes": 208,
+      "seconds": 80.9,
       "octaveShift": 12,
       "songStartInRecording": 12.78,
-      "agreesWithRecording": 0.76
+      "agreesWithRecording": 0.89
     },
     "s49": {
       "confidence": "high",
-      "coverage": 0.87,
-      "notes": 288,
-      "seconds": 238.1,
+      "basis": "score",
+      "coverage": 0.96,
+      "notes": 213,
+      "seconds": 238.0,
       "octaveShift": 12,
       "songStartInRecording": 15.34,
-      "agreesWithRecording": 0.87
+      "agreesWithRecording": 0.97
     },
     "s50": {
-      "confidence": "medium",
-      "coverage": 0.74,
-      "notes": 75,
-      "seconds": 51.5,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.91,
+      "notes": 112,
+      "seconds": 50.0,
       "octaveShift": 12,
       "songStartInRecording": 12.66,
-      "agreesWithRecording": 0.84
+      "agreesWithRecording": 0.94
     },
     "s51": {
-      "confidence": "medium",
-      "coverage": 0.7,
-      "notes": 183,
-      "seconds": 97.3,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 223,
+      "seconds": 97.4,
       "octaveShift": 12,
       "songStartInRecording": 12.85,
-      "agreesWithRecording": 0.82
+      "agreesWithRecording": 0.96
     },
     "s52": {
       "confidence": "high",
-      "coverage": 0.77,
-      "notes": 81,
-      "seconds": 68.2,
+      "basis": "score",
+      "coverage": 0.92,
+      "notes": 75,
+      "seconds": 64.7,
       "octaveShift": 12,
       "songStartInRecording": 15.12,
-      "agreesWithRecording": 0.89
+      "agreesWithRecording": 0.96
     },
     "s53": {
-      "confidence": "low",
-      "coverage": 0.55,
-      "notes": 201,
-      "seconds": 123.5,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.74,
+      "notes": 296,
+      "seconds": 136.2,
       "octaveShift": 12,
       "songStartInRecording": 12.48,
-      "agreesWithRecording": 0.8
+      "agreesWithRecording": 0.89
     },
     "s53b": {
       "confidence": "medium",
-      "coverage": 0.65,
-      "notes": 266,
-      "seconds": 126.4,
+      "basis": "score",
+      "coverage": 0.82,
+      "notes": 371,
+      "seconds": 144.5,
       "octaveShift": 12,
       "songStartInRecording": 15.47,
-      "agreesWithRecording": 0.78
+      "agreesWithRecording": 0.91
     },
     "s54": {
       "confidence": "high",
-      "coverage": 0.76,
-      "notes": 362,
-      "seconds": 206.1,
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 399,
+      "seconds": 200.9,
       "octaveShift": 12,
       "songStartInRecording": 12.37,
-      "agreesWithRecording": 0.84
+      "agreesWithRecording": 0.95
     },
     "s55": {
       "confidence": "low",
-      "coverage": 0.43,
-      "notes": 136,
-      "seconds": 79.3,
+      "basis": "score",
+      "coverage": 0.74,
+      "notes": 250,
+      "seconds": 81.2,
       "octaveShift": 0,
       "songStartInRecording": 36.66,
-      "agreesWithRecording": 0.72
+      "agreesWithRecording": 0.87
     },
     "s56": {
-      "confidence": "high",
-      "coverage": 0.79,
-      "notes": 276,
-      "seconds": 163.9,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.88,
+      "notes": 260,
+      "seconds": 160.9,
       "octaveShift": 12,
       "songStartInRecording": 12.8,
-      "agreesWithRecording": 0.83
+      "agreesWithRecording": 0.94
     },
     "s57": {
       "confidence": "medium",
-      "coverage": 0.7,
-      "notes": 238,
-      "seconds": 116.9,
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 300,
+      "seconds": 120.5,
       "octaveShift": 12,
       "songStartInRecording": 14.66,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.91
     },
     "s57b": {
       "confidence": "high",
-      "coverage": 0.83,
-      "notes": 330,
-      "seconds": 228.9,
+      "basis": "score",
+      "coverage": 0.94,
+      "notes": 279,
+      "seconds": 228.7,
       "octaveShift": 12,
       "songStartInRecording": 13.33,
-      "agreesWithRecording": 0.89
+      "agreesWithRecording": 0.97
     },
     "s58": {
       "confidence": "low",
-      "coverage": 0.49,
-      "notes": 189,
-      "seconds": 85.1,
+      "basis": "score",
+      "coverage": 0.86,
+      "notes": 281,
+      "seconds": 85.9,
       "octaveShift": 12,
       "songStartInRecording": 37.57,
-      "agreesWithRecording": 0.69
+      "agreesWithRecording": 0.85
     },
     "s58b": {
       "confidence": "high",
-      "coverage": 0.81,
-      "notes": 398,
-      "seconds": 228.8,
+      "basis": "score",
+      "coverage": 0.93,
+      "notes": 258,
+      "seconds": 223.3,
       "octaveShift": 12,
       "songStartInRecording": 12.7,
-      "agreesWithRecording": 0.88
+      "agreesWithRecording": 0.95
     },
     "s59": {
       "confidence": "medium",
-      "coverage": 0.69,
+      "basis": "score",
+      "coverage": 0.9,
       "notes": 259,
-      "seconds": 124.1,
+      "seconds": 121.4,
       "octaveShift": 0,
       "songStartInRecording": 18.46,
-      "agreesWithRecording": 0.77
+      "agreesWithRecording": 0.91
     },
     "s60": {
       "confidence": "high",
-      "coverage": 0.85,
-      "notes": 583,
-      "seconds": 372.2,
+      "basis": "score",
+      "coverage": 0.95,
+      "notes": 465,
+      "seconds": 371.7,
       "octaveShift": 12,
       "songStartInRecording": 15.79,
-      "agreesWithRecording": 0.88
+      "agreesWithRecording": 0.96
     },
     "s61": {
-      "confidence": "medium",
-      "coverage": 0.61,
-      "notes": 167,
-      "seconds": 74.2,
+      "confidence": "low",
+      "basis": "score",
+      "coverage": 0.85,
+      "notes": 209,
+      "seconds": 72.4,
       "octaveShift": 12,
       "songStartInRecording": 16.83,
-      "agreesWithRecording": 0.73
+      "agreesWithRecording": 0.85
     },
     "s62": {
       "confidence": "medium",
-      "coverage": 0.6,
-      "notes": 403,
+      "basis": "score",
+      "coverage": 0.85,
+      "notes": 474,
       "seconds": 192.9,
       "octaveShift": 12,
       "songStartInRecording": 14.96,
-      "agreesWithRecording": 0.74
+      "agreesWithRecording": 0.88
     },
     "t02": {
       "confidence": "medium",
-      "coverage": 0.73,
-      "notes": 151,
-      "seconds": 90.5,
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 185,
+      "seconds": 92.0,
       "octaveShift": 12,
       "songStartInRecording": 11.18,
-      "agreesWithRecording": 0.77
+      "agreesWithRecording": 0.92
     },
     "t03": {
       "confidence": "medium",
-      "coverage": 0.63,
-      "notes": 243,
-      "seconds": 128.9,
+      "basis": "score",
+      "coverage": 0.84,
+      "notes": 348,
+      "seconds": 133.7,
       "octaveShift": 12,
       "songStartInRecording": 12.46,
-      "agreesWithRecording": 0.7
+      "agreesWithRecording": 0.91
     },
     "t04": {
       "confidence": "medium",
-      "coverage": 0.75,
-      "notes": 240,
-      "seconds": 137.3,
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 272,
+      "seconds": 136.1,
       "octaveShift": 12,
       "songStartInRecording": 12.53,
-      "agreesWithRecording": 0.79
+      "agreesWithRecording": 0.93
     },
     "t05": {
       "confidence": "medium",
-      "coverage": 0.64,
-      "notes": 174,
-      "seconds": 98.7,
+      "basis": "score",
+      "coverage": 0.83,
+      "notes": 255,
+      "seconds": 102.6,
       "octaveShift": 12,
       "songStartInRecording": 12.16,
-      "agreesWithRecording": 0.76
+      "agreesWithRecording": 0.89
     },
     "t05b": {
       "confidence": "medium",
-      "coverage": 0.7,
-      "notes": 307,
-      "seconds": 167.0,
+      "basis": "score",
+      "coverage": 0.88,
+      "notes": 381,
+      "seconds": 169.7,
       "octaveShift": 12,
       "songStartInRecording": 12.13,
-      "agreesWithRecording": 0.72
+      "agreesWithRecording": 0.9
     },
     "t06": {
       "confidence": "high",
-      "coverage": 0.82,
-      "notes": 256,
-      "seconds": 183.7,
+      "basis": "score",
+      "coverage": 0.93,
+      "notes": 160,
+      "seconds": 178.4,
       "octaveShift": 12,
       "songStartInRecording": 13.79,
-      "agreesWithRecording": 0.88
+      "agreesWithRecording": 0.96
     },
     "t07": {
-      "confidence": "low",
-      "coverage": 0.43,
-      "notes": 65,
-      "seconds": 40.7,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.69,
+      "notes": 111,
+      "seconds": 42.1,
       "octaveShift": 12,
       "songStartInRecording": 13.84,
-      "agreesWithRecording": 0.71
+      "agreesWithRecording": 0.93
     },
     "t08": {
-      "confidence": "medium",
-      "coverage": 0.63,
-      "notes": 140,
-      "seconds": 77.5,
+      "confidence": "low",
+      "basis": "score",
+      "coverage": 0.78,
+      "notes": 162,
+      "seconds": 73.6,
       "octaveShift": 12,
       "songStartInRecording": 12.21,
-      "agreesWithRecording": 0.76
+      "agreesWithRecording": 0.91
     },
     "t09": {
       "confidence": "low",
-      "coverage": 0.53,
-      "notes": 121,
-      "seconds": 63.7,
+      "basis": "score",
+      "coverage": 0.78,
+      "notes": 169,
+      "seconds": 65.1,
       "octaveShift": 12,
       "songStartInRecording": 13.66,
-      "agreesWithRecording": 0.61
+      "agreesWithRecording": 0.84
     },
     "t10": {
-      "confidence": "medium",
-      "coverage": 0.69,
-      "notes": 152,
-      "seconds": 105.8,
+      "confidence": "high",
+      "basis": "score",
+      "coverage": 0.86,
+      "notes": 156,
+      "seconds": 106.0,
       "octaveShift": 12,
       "songStartInRecording": 15.46,
-      "agreesWithRecording": 0.79
+      "agreesWithRecording": 0.94
     },
     "t11": {
       "confidence": "medium",
-      "coverage": 0.72,
-      "notes": 302,
-      "seconds": 165.4,
+      "basis": "score",
+      "coverage": 0.89,
+      "notes": 336,
+      "seconds": 165.2,
       "octaveShift": 12,
       "songStartInRecording": 13.95,
-      "agreesWithRecording": 0.76
+      "agreesWithRecording": 0.89
     },
     "t11b": {
-      "confidence": "high",
-      "coverage": 0.75,
-      "notes": 192,
-      "seconds": 102.9,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.9,
+      "notes": 204,
+      "seconds": 103.6,
       "octaveShift": 12,
       "songStartInRecording": 14.19,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.92
     },
     "t12": {
       "confidence": "medium",
-      "coverage": 0.64,
-      "notes": 253,
-      "seconds": 151.0,
+      "basis": "score",
+      "coverage": 0.83,
+      "notes": 304,
+      "seconds": 158.7,
       "octaveShift": 12,
       "songStartInRecording": 15.22,
-      "agreesWithRecording": 0.81
+      "agreesWithRecording": 0.93
     },
     "t15": {
-      "confidence": "low",
-      "coverage": 0.5,
-      "notes": 127,
-      "seconds": 81.5,
+      "confidence": "medium",
+      "basis": "score",
+      "coverage": 0.74,
+      "notes": 231,
+      "seconds": 82.8,
       "octaveShift": 12,
       "songStartInRecording": 16.5,
-      "agreesWithRecording": 0.77
+      "agreesWithRecording": 0.93
     }
   },
   "skipped": {
     "h10": {
-      "coverage": 0.39,
+      "coverage": 0.49,
       "reason": "too little of the singing could be turned into notes"
     },
     "h20b": {
-      "coverage": 0.15,
-      "reason": "too little of the singing could be turned into notes"
-    },
-    "h24": {
-      "coverage": 0.16,
-      "reason": "too little of the singing could be turned into notes"
-    },
-    "h28": {
-      "coverage": 0.4,
+      "coverage": 0.18,
       "reason": "too little of the singing could be turned into notes"
     },
     "t13": {
-      "coverage": 0.33,
-      "reason": "too little of the singing could be turned into notes"
-    },
-    "t14": {
-      "coverage": 0.3,
-      "reason": "too little of the singing could be turned into notes"
-    },
-    "t14b": {
       "coverage": 0.37,
       "reason": "too little of the singing could be turned into notes"
     },
+    "t14": {
+      "coverage": 0.34,
+      "reason": "too little of the singing could be turned into notes"
+    },
+    "t14b": {
+      "coverage": 0.42,
+      "reason": "too little of the singing could be turned into notes"
+    },
     "t15b": {
-      "coverage": 0.4,
+      "coverage": 0.55,
       "reason": "too little of the singing could be turned into notes"
     }
   }

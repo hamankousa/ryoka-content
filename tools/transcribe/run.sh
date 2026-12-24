@@ -12,5 +12,6 @@ image="${RYOKA_TRANSCRIBE_IMAGE:-ryoka-transcribe:local}"
 script="$1"; shift
 docker run --rm --network none --memory 6g --cpus "${CPUS:-3}" --user "$(id -u):$(id -g)" \
   -v "$content":/data:ro -v "$here":/tool:ro -v "$work":/work/out \
-  -e NUMBA_NUM_THREADS=1 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1 \
+  -e GUIDE_P="${GUIDE_P:-{\}}" -e GUIDE_OUT="${GUIDE_OUT:-/work/out/guided}" \
+  -e NUMBA_CACHE_DIR=/tmp -e NUMBA_NUM_THREADS=1 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1 \
   "$image" python "/tool/$script" "$@"
