@@ -3621,18 +3621,18 @@
         "山根誠君 作歌",
         "長谷部健君 作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.116Z",
+      "updatedAt": "2026-12-24T12:40:22.577Z",
       "audio": {
         "vocalMp3Url": "audio/vocal/s56.mp3",
         "vocalSizeBytes": 3033161,
         "vocalSha256": "3ba0cd8c2407a8b98b55c6fc433c4af11e9eeb08182c1b3cd92f0145ee4ef356",
         "pianoMp3Url": "audio/piano/s56.midi",
         "pianoSizeBytes": 2353,
-        "pianoSha256": "71c8fc0b8fbc643326e06685cd351a654a869b18bb939f8636186365f414969a",
+        "pianoSha256": "47f9522de76f8d5b9f6263317d45cef76b5f4ffc688aa7286a1eead4c85da22a",
         "transcribedMidiUrl": "audio/transcribed/s56.midi",
-        "transcribedSizeBytes": 2544,
-        "transcribedSha256": "58c9a3cff3d4b13c648a58374c0ce0b051378cae43ce67de5bbacf5272ee45bd",
-        "transcribedConfidence": "medium",
+        "transcribedSizeBytes": 2536,
+        "transcribedSha256": "ea398e2df7df1c72efb16ea7600f912a64aa616038bcbda442b65075f997dc44",
+        "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
       "lyrics": {

@@ -963,14 +963,14 @@
       "agreesWithRecording": 0.87
     },
     "s56": {
-      "confidence": "medium",
+      "confidence": "high",
       "basis": "score",
-      "coverage": 0.88,
+      "coverage": 0.91,
       "notes": 260,
-      "seconds": 160.9,
+      "seconds": 162.6,
       "octaveShift": 12,
       "songStartInRecording": 12.8,
-      "agreesWithRecording": 0.94
+      "agreesWithRecording": 0.95
     },
     "s57": {
       "confidence": "medium",
