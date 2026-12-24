@@ -3269,17 +3269,17 @@
       "credits": [
         "大森秀治君 作歌・作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.108Z",
+      "updatedAt": "2026-12-24T14:37:44.173Z",
       "audio": {
         "vocalMp3Url": "audio/vocal/s49.mp3",
         "vocalSizeBytes": 4171264,
         "vocalSha256": "ee08857e85103ead2d0079b5c7b836d628534e2afb862204688d37abe4d7a71c",
         "pianoMp3Url": "audio/piano/s49.midi",
         "pianoSizeBytes": 1623,
-        "pianoSha256": "42e02e86c68cfc9bb74cb36f9f7461c8e682364ebfd37dda2ac58de16623378f",
+        "pianoSha256": "c612fc4c48adb45c2fcae5b8dc12ff2d7bc63406e44b34a170a59f893ff9b830",
         "transcribedMidiUrl": "audio/transcribed/s49.midi",
-        "transcribedSizeBytes": 2134,
-        "transcribedSha256": "27678e2fde375a47d4c480f790465dfc56f51796cbe63e49fa78052b43a0da63",
+        "transcribedSizeBytes": 2133,
+        "transcribedSha256": "4e9005c090590d6d4cb7ceeb3972d8a0d8e53efa229e1eedf7e2549d62049137",
         "transcribedConfidence": "high",
         "defaultSource": "vocal"
       },
@@ -3290,16 +3290,16 @@
       },
       "score": {
         "pdfUrl": "score/s49.pdf",
-        "sizeBytes": 132507,
-        "sha256": "07e03e2efc2a02ddd5c4ef6e3e2e00cdfc3c0a5960b6a1ad5f7e4cff3e9280d2",
+        "sizeBytes": 131758,
+        "sha256": "d55f0c0d87bd74e50d53f834cccf77448de51d7de7837d6e005147a7fc737604",
         "imageUrls": [
           "score/img/s49-1.png"
         ],
         "imageSizeBytes": [
-          41844
+          41846
         ],
         "imageSha256": [
-          "4c203796685ac473dc8f1bbb827bf4f86f51b77bf7388a8d5ae46aa4021414f9"
+          "63bf6bfe1fb5de2db4238424e2a6f2b5b913fe81345bd099a4999d935fab73e1"
         ]
       },
       "order": 77
