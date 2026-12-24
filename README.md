@@ -12,6 +12,8 @@
 - `manifest.v2.json`（アプリが読む曲一覧。実在するファイルだけを、大きさとハッシュ付きで載せる）
 - `manifest.json`（古い形式の曲一覧。すでに入っている古いアプリのために残す）
 - `rebuild-manifest.js`
+- `search-readings.json`（検索用の読みがな。曲名と、作者の名字。アプリの画面には出ない。名字はふつうの読み方からの推定で、本人に確かめたものではない）
+- `search-readings.js`（読みがなを `manifest.v2.json` に入れる処理）
 - `docs/lyrics-html-structure-v2.md`
 - `audio/vocal/<songId>.mp3`
 - `audio/vocal/<songId>__alt_<variant>.mp3`（任意、代替ボーカル）
@@ -51,6 +53,7 @@ node rebuild-manifest.js
   - 耳コピの追加・差し替えでは `updatedAt` は進まない（アプリは耳コピを端末に保存しないので、「更新あり」を出す必要がない）。
   - `manifest.json`（古いアプリ用）には足さない。
 - `manifest.json` は古いアプリ用。古いアプリは4つの URL（歌・ピアノ・歌詞・楽譜PDF）がそろっていないと曲一覧ごと読めなくなるため、ファイルがなくても URL を載せたままにする。
+- 曲を足したら `search-readings.json` に曲名の読み（`都[みやこ]ぞ弥生[やよい]`。別の読みは `|` で区切る）と、新しい作者の名字の読みを足す。足りないものは実行したときに一覧で表示される。`manifest.v2.json` の `titleRuby` と `searchKana` になり、ひらがなで検索できるようになる。
 - `updatedAt` は、その曲のファイル（追加・削除・中身の変化）が変わったときだけ、実行した時刻に進む。変わっていなければ前の値を保つ（取り直したばかりのフォルダで実行しても、全曲が「更新あり」にならない）。
 - `version` は、どちらかの一覧が変わったときだけ、実行した日付になる。
 - `title`: `body` の2行目

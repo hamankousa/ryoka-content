@@ -10,12 +10,16 @@
 //   URL (vocal, piano, lyrics, score PDF) on every song and stop loading the whole list when one
 //   is missing, so this file keeps naming them even when the file does not exist.
 //
+// Both the title and the people of a song also get their readings (titleRuby, searchKana, from
+// search-readings.json) in manifest.v2.json, so the app can find a song typed in hiragana.
+//
 // updatedAt of a song only moves when its files change (a file added, removed or with other
 // content), so rebuilding on a fresh checkout does not mark every song as updated in the app.
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 const { scoreImageUrls } = require('./score-images');
+const { loadReadings } = require('./search-readings');
 
 const root = __dirname;
 const manifestPath = path.join(root, 'manifest.json');
@@ -227,6 +231,8 @@ const describeFile = (relativePath) => {
   };
 };
 
+const readingsOf = loadReadings(root);
+const missingReadings = [];
 const missing = [];
 const describeOrNote = (id, relativePath) => {
   const info = describeFile(relativePath);
@@ -279,6 +285,9 @@ const songs = files.map((name, index) => {
   const title = v2 ? v2.title || v1.title : v1.title;
   const credits = v2 ? v2.credits : v1.credits;
 
+  const readings = readingsOf({ id, title, yearLabel, credits });
+  missingReadings.push(...readings.missing);
+
   const vocalUrl = currentAudio.vocalMp3Url || `audio/vocal/${id}.mp3`;
   const pianoUrl = currentAudio.pianoMp3Url || `audio/piano/${id}.midi`;
   const lyricsUrl = `lyrics/${id}.html`;
@@ -312,8 +321,10 @@ const songs = files.map((name, index) => {
   const v2Song = {
     id,
     title,
+    ...(readings.titleRuby ? { titleRuby: readings.titleRuby } : {}),
     yearLabel,
     credits,
+    searchKana: readings.searchKana,
     updatedAt: '',
     audio: {
       ...(vocal ? { vocalMp3Url: vocalUrl, vocalSizeBytes: vocal.sizeBytes, vocalSha256: vocal.sha256 } : {}),
@@ -387,4 +398,8 @@ console.log(`Songs with a transcribed melody: ${v2Songs.filter((song) => song.au
 if (missing.length > 0) {
   console.log(`Not in manifest.v2.json (no such file): ${missing.length}`);
   for (const line of missing) console.log(`  ${line}`);
+}
+if (missingReadings.length > 0) {
+  console.log(`No reading in search-readings.json (not found when typed in hiragana): ${missingReadings.length}`);
+  for (const line of missingReadings) console.log(`  ${line}`);
 }
