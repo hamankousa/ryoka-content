@@ -3222,7 +3222,7 @@
         "吉野萌君 作歌",
         "加納央都君 作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.043Z",
+      "updatedAt": "2026-12-24T08:18:07.392Z",
       "audio": {
         "vocalMp3Url": "audio/vocal/r03.mp3",
         "pianoMp3Url": "audio/piano/r03.midi",
@@ -3232,7 +3232,10 @@
         "htmlUrl": "lyrics/r03.html"
       },
       "score": {
-        "pdfUrl": "score/r03.pdf"
+        "pdfUrl": "score/r03.pdf",
+        "imageUrls": [
+          "score/img/r03-1.png"
+        ]
       },
       "order": 129
     },
@@ -3244,7 +3247,7 @@
         "上野颯太君 作歌",
         "渡辺麗菜君 作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.044Z",
+      "updatedAt": "2026-12-24T08:08:02.574Z",
       "audio": {
         "vocalMp3Url": "audio/vocal/r04.mp3",
         "pianoMp3Url": "audio/piano/r04.midi",
@@ -3254,7 +3257,10 @@
         "htmlUrl": "lyrics/r04.html"
       },
       "score": {
-        "pdfUrl": "score/r04.pdf"
+        "pdfUrl": "score/r04.pdf",
+        "imageUrls": [
+          "score/img/r04-1.png"
+        ]
       },
       "order": 130
     },
@@ -3266,7 +3272,7 @@
         "田中裕人君 作歌",
         "渡辺麗菜君 作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.045Z",
+      "updatedAt": "2026-12-24T08:08:02.574Z",
       "audio": {
         "vocalMp3Url": "audio/vocal/r05.mp3",
         "pianoMp3Url": "audio/piano/r05.midi",
@@ -3276,7 +3282,10 @@
         "htmlUrl": "lyrics/r05.html"
       },
       "score": {
-        "pdfUrl": "score/r05.pdf"
+        "pdfUrl": "score/r05.pdf",
+        "imageUrls": [
+          "score/img/r05-1.png"
+        ]
       },
       "order": 131
     },
@@ -3288,7 +3297,7 @@
         "島圭次郎君 作歌",
         "三石颯太君 作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.046Z",
+      "updatedAt": "2026-12-24T08:08:02.574Z",
       "audio": {
         "vocalMp3Url": "audio/vocal/r06.mp3",
         "pianoMp3Url": "audio/piano/r06.midi",
@@ -3298,9 +3307,61 @@
         "htmlUrl": "lyrics/r06.html"
       },
       "score": {
-        "pdfUrl": "score/r06.pdf"
+        "pdfUrl": "score/r06.pdf",
+        "imageUrls": [
+          "score/img/r06-1.png"
+        ]
       },
       "order": 132
+    },
+    {
+      "id": "r07",
+      "title": "朝",
+      "yearLabel": "令和7年度寮歌",
+      "credits": [
+        "小田恵大君 作歌・作曲"
+      ],
+      "updatedAt": "2026-12-24T08:18:07.392Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/r07.mp3",
+        "pianoMp3Url": "audio/piano/r07.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r07.html"
+      },
+      "score": {
+        "pdfUrl": "score/r07.pdf",
+        "imageUrls": [
+          "score/img/r07-1.png"
+        ]
+      },
+      "order": 133
+    },
+    {
+      "id": "r08",
+      "title": "跳躍の先は",
+      "yearLabel": "令和8年度寮歌",
+      "credits": [
+        "古野雄大君 作歌",
+        "渡辺麗菜君 作曲"
+      ],
+      "updatedAt": "2026-12-24T08:08:02.574Z",
+      "audio": {
+        "vocalMp3Url": "audio/vocal/r08.mp3",
+        "pianoMp3Url": "audio/piano/r08.midi",
+        "defaultSource": "vocal"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r08.html"
+      },
+      "score": {
+        "pdfUrl": "score/r08.pdf",
+        "imageUrls": [
+          "score/img/r08-1.png"
+        ]
+      },
+      "order": 134
     },
     {
       "id": "a000",
@@ -3326,7 +3387,7 @@
           "score/img/a000-1.png"
         ]
       },
-      "order": 133
+      "order": 135
     },
     {
       "id": "a001",
@@ -3351,7 +3412,7 @@
           "score/img/a001-1.png"
         ]
       },
-      "order": 134
+      "order": 136
     },
     {
       "id": "a002",
@@ -3376,7 +3437,7 @@
           "score/img/a002-1.png"
         ]
       },
-      "order": 135
+      "order": 137
     },
     {
       "id": "a003",
@@ -3401,7 +3462,7 @@
           "score/img/a003-1.png"
         ]
       },
-      "order": 136
+      "order": 138
     },
     {
       "id": "a004",
@@ -3423,7 +3484,7 @@
           "score/img/a004-1.png"
         ]
       },
-      "order": 137
+      "order": 139
     },
     {
       "id": "a005",
@@ -3448,7 +3509,7 @@
           "score/img/a005-1.png"
         ]
       },
-      "order": 138
+      "order": 140
     },
     {
       "id": "a006",
@@ -3470,7 +3531,7 @@
           "score/img/a006-1.png"
         ]
       },
-      "order": 139
+      "order": 141
     },
     {
       "id": "a007",
@@ -3495,7 +3556,7 @@
           "score/img/a007-1.png"
         ]
       },
-      "order": 140
+      "order": 142
     },
     {
       "id": "a008",
@@ -3520,7 +3581,7 @@
           "score/img/a008-1.png"
         ]
       },
-      "order": 141
+      "order": 143
     },
     {
       "id": "a009",
@@ -3544,7 +3605,7 @@
           "score/img/a009-1.png"
         ]
       },
-      "order": 142
+      "order": 144
     },
     {
       "id": "a010",
@@ -3563,7 +3624,7 @@
       "score": {
         "pdfUrl": "score/a010.pdf"
       },
-      "order": 143
+      "order": 145
     },
     {
       "id": "a011",
@@ -3587,7 +3648,7 @@
           "score/img/a011-1.png"
         ]
       },
-      "order": 144
+      "order": 146
     },
     {
       "id": "a012",
@@ -3611,7 +3672,7 @@
           "score/img/a012-1.png"
         ]
       },
-      "order": 145
+      "order": 147
     },
     {
       "id": "a013",
@@ -3633,7 +3694,7 @@
           "score/img/a013-1.png"
         ]
       },
-      "order": 146
+      "order": 148
     },
     {
       "id": "a022",
@@ -3658,7 +3719,7 @@
           "score/img/a022-1.png"
         ]
       },
-      "order": 147
+      "order": 149
     },
     {
       "id": "a023",
@@ -3682,7 +3743,7 @@
           "score/img/a023-1.png"
         ]
       },
-      "order": 148
+      "order": 150
     },
     {
       "id": "a025",
@@ -3707,7 +3768,7 @@
           "score/img/a025-1.png"
         ]
       },
-      "order": 149
+      "order": 151
     },
     {
       "id": "a026",
@@ -3731,7 +3792,7 @@
           "score/img/a026-1.png"
         ]
       },
-      "order": 150
+      "order": 152
     },
     {
       "id": "a029",
@@ -3753,7 +3814,7 @@
           "score/img/a029-1.png"
         ]
       },
-      "order": 151
+      "order": 153
     },
     {
       "id": "a054",
@@ -3775,7 +3836,7 @@
           "score/img/a054-1.png"
         ]
       },
-      "order": 152
+      "order": 154
     }
   ]
 }

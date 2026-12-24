@@ -5490,14 +5490,32 @@
         "吉野萌君 作歌",
         "加納央都君 作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.043Z",
-      "audio": {},
+      "updatedAt": "2026-12-24T08:18:07.392Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/r03.midi",
+        "pianoSizeBytes": 3277,
+        "pianoSha256": "e06053324c45b499a9c3090e122e506910d838aca480297ce1e0bd9164ebf0f0",
+        "defaultSource": "piano"
+      },
       "lyrics": {
         "htmlUrl": "lyrics/r03.html",
-        "sizeBytes": 8069,
-        "sha256": "276efd9d79954d29eb7014801af997f3c9da3d305cc7afff28fcce093d3b2328"
+        "sizeBytes": 8060,
+        "sha256": "6c25740202b2b3b4330fa95aff6bbe15ee2b04af987219743f5cd239701efa59"
       },
-      "score": {},
+      "score": {
+        "pdfUrl": "score/r03.pdf",
+        "sizeBytes": 449140,
+        "sha256": "8f2b36b5c5241ce0df8c160c84bc5b248f5f8b4fd878cb2becc70b73fce738f6",
+        "imageUrls": [
+          "score/img/r03-1.png"
+        ],
+        "imageSizeBytes": [
+          202195
+        ],
+        "imageSha256": [
+          "db24a85daeb11cf694674a15624e22478bb3b82ac88c704a62827da24d5aa48d"
+        ]
+      },
       "order": 129
     },
     {
@@ -5508,14 +5526,32 @@
         "上野颯太君 作歌",
         "渡辺麗菜君 作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.044Z",
-      "audio": {},
+      "updatedAt": "2026-12-24T08:08:02.574Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/r04.midi",
+        "pianoSizeBytes": 3992,
+        "pianoSha256": "8610061e50a0578fb5267ed3f2f1120e1561584af0bb1d7456603b811d0ea796",
+        "defaultSource": "piano"
+      },
       "lyrics": {
         "htmlUrl": "lyrics/r04.html",
         "sizeBytes": 7827,
-        "sha256": "8561a9312aac852ff6f5d5ff033e84670996e4b96b95aee891570fcca6015dee"
+        "sha256": "33ff87a927e83eaffb20b123c91e5c3d01464e91b7be1e72af4380c91570dfef"
       },
-      "score": {},
+      "score": {
+        "pdfUrl": "score/r04.pdf",
+        "sizeBytes": 470489,
+        "sha256": "a545295bd597e783b33a8499ab625e4b4a446ef87e9a302e28b15d077b6f8892",
+        "imageUrls": [
+          "score/img/r04-1.png"
+        ],
+        "imageSizeBytes": [
+          288585
+        ],
+        "imageSha256": [
+          "d4a099e23fabea5558860500d65ae8f8bfe202c675aa626f2647453da6d4448b"
+        ]
+      },
       "order": 130
     },
     {
@@ -5526,14 +5562,32 @@
         "田中裕人君 作歌",
         "渡辺麗菜君 作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.045Z",
-      "audio": {},
+      "updatedAt": "2026-12-24T08:08:02.574Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/r05.midi",
+        "pianoSizeBytes": 3783,
+        "pianoSha256": "ad26b82dc922c21fd9a66dec18c6241e3b2d6d155cf96eac9f21872ac93a72c5",
+        "defaultSource": "piano"
+      },
       "lyrics": {
         "htmlUrl": "lyrics/r05.html",
         "sizeBytes": 7485,
         "sha256": "26d7c83126d40e662075b96b1ec99638cf29a080b0345e9107683c456301809c"
       },
-      "score": {},
+      "score": {
+        "pdfUrl": "score/r05.pdf",
+        "sizeBytes": 587894,
+        "sha256": "d388b7a199fffe1ead4b7da86f88cac1b60be35ba0d8232ebf7e3993bf206339",
+        "imageUrls": [
+          "score/img/r05-1.png"
+        ],
+        "imageSizeBytes": [
+          307280
+        ],
+        "imageSha256": [
+          "d5c847c508b14c25f3f73562f3c86427a8820b0bdc86b0bc84a917fb663e7e43"
+        ]
+      },
       "order": 131
     },
     {
@@ -5544,15 +5598,104 @@
         "島圭次郎君 作歌",
         "三石颯太君 作曲"
       ],
-      "updatedAt": "2026-02-16T14:33:00.046Z",
-      "audio": {},
+      "updatedAt": "2026-12-24T08:08:02.574Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/r06.midi",
+        "pianoSizeBytes": 1361,
+        "pianoSha256": "3e20831f2af8a805953b7080108b182e9721e55660de345c6bdac2918e81aed9",
+        "defaultSource": "piano"
+      },
       "lyrics": {
         "htmlUrl": "lyrics/r06.html",
-        "sizeBytes": 9635,
-        "sha256": "74728257b2f5a1befeef3c4479c171a2cff8d2ed0e0572ab4e3742a93af82227"
+        "sizeBytes": 9632,
+        "sha256": "c558de5fed99715d629feb819382184fd6d96c51d68927a67490abeb8d3d60a3"
       },
-      "score": {},
+      "score": {
+        "pdfUrl": "score/r06.pdf",
+        "sizeBytes": 452042,
+        "sha256": "8b9b3050a7ac91e87a8337dc599ce063db5447085329934a5fe76590997bed44",
+        "imageUrls": [
+          "score/img/r06-1.png"
+        ],
+        "imageSizeBytes": [
+          188619
+        ],
+        "imageSha256": [
+          "c3eb0118349ccc9f494d8a6561c8a8c95940213da7526a29d63a5fb41b7d85ae"
+        ]
+      },
       "order": 132
+    },
+    {
+      "id": "r07",
+      "title": "朝",
+      "yearLabel": "令和7年度寮歌",
+      "credits": [
+        "小田恵大君 作歌・作曲"
+      ],
+      "updatedAt": "2026-12-24T08:18:07.392Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/r07.midi",
+        "pianoSizeBytes": 2163,
+        "pianoSha256": "01a44ccbd3644136fba1259ad10de1a4c1dc41fa72347fdcbd49b24183cadab4",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r07.html",
+        "sizeBytes": 7913,
+        "sha256": "a562baa37f7eda2cfc16768d67721220a332c018a3c27be22437213124800fd5"
+      },
+      "score": {
+        "pdfUrl": "score/r07.pdf",
+        "sizeBytes": 38350,
+        "sha256": "9f6c52017a3154a565cbef40bd562396e6915f65506990350a4d84e747a44662",
+        "imageUrls": [
+          "score/img/r07-1.png"
+        ],
+        "imageSizeBytes": [
+          37580
+        ],
+        "imageSha256": [
+          "facb9f57fb6a25327a855fdd95fa5d36df18dace129ea157d5aa01886d9d60a0"
+        ]
+      },
+      "order": 133
+    },
+    {
+      "id": "r08",
+      "title": "跳躍の先は",
+      "yearLabel": "令和8年度寮歌",
+      "credits": [
+        "古野雄大君 作歌",
+        "渡辺麗菜君 作曲"
+      ],
+      "updatedAt": "2026-12-24T08:08:02.574Z",
+      "audio": {
+        "pianoMp3Url": "audio/piano/r08.midi",
+        "pianoSizeBytes": 1676,
+        "pianoSha256": "5a27c554062664451bc56fa490d23b64d1f541fa0368cd8f95d15c2c2a57f8b6",
+        "defaultSource": "piano"
+      },
+      "lyrics": {
+        "htmlUrl": "lyrics/r08.html",
+        "sizeBytes": 10952,
+        "sha256": "78fa3027114a47e9665dbded8ad78e25485a84a0b4011b3f9d475cd86f336416"
+      },
+      "score": {
+        "pdfUrl": "score/r08.pdf",
+        "sizeBytes": 304272,
+        "sha256": "5def6bc82637189b61d755a30325e9dafac6bab97e0476e1fb5e1026c4232b29",
+        "imageUrls": [
+          "score/img/r08-1.png"
+        ],
+        "imageSizeBytes": [
+          81274
+        ],
+        "imageSha256": [
+          "badbd29a0d9bf85dacbe89b84d1589827e410fb2d6d89de8cf3c1001eb6d24ef"
+        ]
+      },
+      "order": 134
     },
     {
       "id": "a000",
@@ -5596,7 +5739,7 @@
           "5d6a0c699e433001f7845b97f0cbd453e8e0cd47edd0f18263e3ac07f7ef8ba1"
         ]
       },
-      "order": 133
+      "order": 135
     },
     {
       "id": "a001",
@@ -5632,7 +5775,7 @@
           "fe65328158aae9c14f9d403959e5b2c0da03d03f24cafcb75d1988a302351af4"
         ]
       },
-      "order": 134
+      "order": 136
     },
     {
       "id": "a002",
@@ -5668,7 +5811,7 @@
           "48cc8bdba2dd74795d6387d2a6a444f713cd8c107e338987779ae3a3ea4fc054"
         ]
       },
-      "order": 135
+      "order": 137
     },
     {
       "id": "a003",
@@ -5704,7 +5847,7 @@
           "716e137318bc3cdf55a76161fd97de2f27fe7d57aa96b5e0c919025dc252b074"
         ]
       },
-      "order": 136
+      "order": 138
     },
     {
       "id": "a004",
@@ -5737,7 +5880,7 @@
           "06c76d15a7c3b270cecd8791ddd0eb91fb259dd385035a7d7d6e2a3fdb2f778e"
         ]
       },
-      "order": 137
+      "order": 139
     },
     {
       "id": "a005",
@@ -5773,7 +5916,7 @@
           "dcfd62afb82daa7f3ee22f560798adb592dcf82dc1bebe2218674a9b8c588e77"
         ]
       },
-      "order": 138
+      "order": 140
     },
     {
       "id": "a006",
@@ -5806,7 +5949,7 @@
           "a0c92336e73ee9ad33d8973d9d804e328314c6d30c38047cb51a5a0862ee7389"
         ]
       },
-      "order": 139
+      "order": 141
     },
     {
       "id": "a007",
@@ -5842,7 +5985,7 @@
           "29f4f37c601366f98c6a8da18100c5c34fdb211786bbb9c4f950178fabade9e7"
         ]
       },
-      "order": 140
+      "order": 142
     },
     {
       "id": "a008",
@@ -5878,7 +6021,7 @@
           "3886252f1974c6e250c0b5c8595f6b150a7751dce011e0e1ca6fd3cb31d048bd"
         ]
       },
-      "order": 141
+      "order": 143
     },
     {
       "id": "a009",
@@ -5913,7 +6056,7 @@
           "62517d45b70720949bbabf51481835b623a2bae3fe8184184550d937ce277900"
         ]
       },
-      "order": 142
+      "order": 144
     },
     {
       "id": "a010",
@@ -5928,7 +6071,7 @@
         "sha256": "5555ca4a46cf80376863a5b97a8fc3f76efab1c348317a6623dc094602ef4f0f"
       },
       "score": {},
-      "order": 143
+      "order": 145
     },
     {
       "id": "a011",
@@ -5963,7 +6106,7 @@
           "056a8e8d64c69022cbea987c58d5db927b8832eeea4b4a945862e7c71dc568bd"
         ]
       },
-      "order": 144
+      "order": 146
     },
     {
       "id": "a012",
@@ -5998,7 +6141,7 @@
           "113e9f4450fad3e7be4c246e604cf2714bf06cc0e7249cd6b18f58c0e6726b80"
         ]
       },
-      "order": 145
+      "order": 147
     },
     {
       "id": "a013",
@@ -6031,7 +6174,7 @@
           "76c51686cda2b4a764207d8eb89e86dbf126131b81142d59ffeaf5529aad918a"
         ]
       },
-      "order": 146
+      "order": 148
     },
     {
       "id": "a022",
@@ -6067,7 +6210,7 @@
           "ff64c5fb2d9da81c8798e28a5e502344df9e115e87dbcfcf05c5b60a23682581"
         ]
       },
-      "order": 147
+      "order": 149
     },
     {
       "id": "a023",
@@ -6102,7 +6245,7 @@
           "fc9abfe16aba2a3109d73bec64b64096e7e98a92a974c94c6900eb0b34900a25"
         ]
       },
-      "order": 148
+      "order": 150
     },
     {
       "id": "a025",
@@ -6138,7 +6281,7 @@
           "335a2285501b9000a2daec4962dd4f01d9576e24fc1af2db825e69e0a1e85c7f"
         ]
       },
-      "order": 149
+      "order": 151
     },
     {
       "id": "a026",
@@ -6173,7 +6316,7 @@
           "505638b79b4e3c5c5123749564e9dd4c3fb3cb8a7ff978b94467bf797966d0c7"
         ]
       },
-      "order": 150
+      "order": 152
     },
     {
       "id": "a029",
@@ -6206,7 +6349,7 @@
           "66439b7c6da1c499faa1451ee9f3d3966a7f8dbff5a395da65a5040f834b0552"
         ]
       },
-      "order": 151
+      "order": 153
     },
     {
       "id": "a054",
@@ -6239,7 +6382,7 @@
           "9be9db79de678c1e7e7ee07c7c6935304dedd5b959dc843aa7efe63411bf2669"
         ]
       },
-      "order": 152
+      "order": 154
     }
   ]
 }
